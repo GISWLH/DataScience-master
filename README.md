@@ -1178,7 +1178,7 @@ flowchart LR
 ### 6.9 论文绘图工具
 
 - [Visio2016](https://msdn.itellyou.cn/)
-- [Matplotlib](#Python可视化)
+- [Matplotlib](#63-python-可视化)
 
 ### 6.10 论文写作教程
 
