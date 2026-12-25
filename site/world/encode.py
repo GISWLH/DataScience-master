@@ -1,22 +1,28 @@
-"""Turn shoot.mjs frames into WebP: python encode.py QUALITY OUT.webp frame.png [frame.png ...]   (needs Pillow)
+"""Turn shoot.mjs frames into the pictures the README uses. Needs Pillow; clips also need ffmpeg with SVT-AV1.
 
-One frame makes a still, several make a loop at 12 frames a second; repeated frames are stored once.
+    python encode.py still QUALITY OUT.webp FRAME.png
+    python encode.py row   QUALITY OUT_PREFIX COUNT ROW.png     one shelf, cut into a picture per book
+    python encode.py clip  CRF     OUT.avif FRAMES_PREFIX       PREFIX-000.png onwards, 12 frames a second
 """
+import subprocess
 import sys
 from pathlib import Path
 
-from PIL import Image, ImageChops
+from PIL import Image
 
-quality, out, *frames = sys.argv[1:]
-images, times, last = [], [], None
-for i, name in enumerate(sorted(frames)):
-    image, ms = Image.open(name).convert("RGB"), round((i + 1) * 1000 / 12) - round(i * 1000 / 12)
-    if last is not None and ImageChops.difference(image, last).getbbox() is None:
-        times[-1] += ms
-    else:
-        images.append(image)
-        times.append(ms)
-        last = image
-extra = dict(save_all=True, append_images=images[1:], duration=times, loop=0) if len(images) > 1 else {}
-images[0].save(out, quality=int(quality), method=4 if extra else 6, **extra)
-print(Path(out).name, f"{len(images)}/{len(frames)} frames,", f"{Path(out).stat().st_size / 1e3:.0f} KB")
+kind, quality, out, *rest = sys.argv[1:]
+if kind == "clip":
+    # The background is written a shade over white, so that it is still pure white after compression.
+    look = "scale=out_color_matrix=bt709:out_range=tv,format=yuv420p10le,lutyuv=y='if(gt(val,926),min(val+8,1019),val)'"
+    tags = "-color_range tv -colorspace bt709 -color_primaries bt709 -color_trc iec61966-2-1".split()
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-framerate", "12", "-i", f"{rest[0]}-%03d.png", "-vf", look, *tags, "-c:v", "libsvtav1", "-preset", "4", "-crf", quality, "-g", "120", "-loop", "0", out], check=True, env={"SVT_LOG": "1", "PATH": __import__("os").environ["PATH"]})
+    made = [Path(out)]
+elif kind == "row":
+    image, made = Image.open(rest[1]).convert("RGB"), []
+    for i in range(int(rest[0])):
+        made.append(Path(f"{out}-{i + 1}.webp"))
+        image.crop((image.width * i // 4, 0, image.width * (i + 1) // 4, image.height)).save(made[-1], quality=int(quality), method=6)
+else:
+    Image.open(rest[0]).convert("RGB").save(out, quality=int(quality), method=6)
+    made = [Path(out)]
+print(", ".join(p.name for p in made), f"{sum(p.stat().st_size for p in made) / 1e3:.0f} KB")

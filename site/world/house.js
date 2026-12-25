@@ -30,6 +30,8 @@ export class House {
     const cs = ["red", "yellow", "blue", "green", "orange", "pink", "azure", "violet"], c = (this.party = new Kit()); this.bits = Array.from({ length: 150 }, (_, i) => Object.assign(c.add(["p1x1", "rt1", "cheese", "flower"][i % 4], cs[i % 8], 0, -99, 0, { s: 0.85 }), { a: rnd() * 6.28, v: 7 + rnd() * 17, u: 16 + rnd() * 17, sp: rnd() * 5, d: rnd() * 0.5 })); c.build(); this.group.add(c.group);
     this.robot = new Robot("azure"); this.group.add(this.robot.group); this.build(0);
   }
+  /** Clear the confetti away. */
+  calm() { this.bits.forEach((b) => { b.y = -99; place(b); }); }
   /** `n` rooms standing plus the next one on its way: build(2.4) is two rooms and the third 40% lowered.
       `party` counts seconds since the house was finished. */
   build(n, party = -1) {

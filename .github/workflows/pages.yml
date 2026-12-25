@@ -3,9 +3,9 @@ name: Site
 on:
   push:
     branches: [main]
-    paths: [site/**, docs/**, .github/workflows/pages.yml]
+    paths: [site/**, docs/**, README.md, .github/workflows/pages.yml]
   pull_request:
-    paths: [site/**, docs/**, .github/workflows/pages.yml]
+    paths: [site/**, docs/**, README.md, .github/workflows/pages.yml]
   workflow_dispatch:
 
 permissions:
@@ -29,6 +29,8 @@ jobs:
           python-version: "3.12"
       - run: pip install markdown-it-py==3.0.0
       - run: python site/build.py
+      - name: Is the README in step with docs/?
+        run: python site/readme.py --check || echo "::warning::README.md is behind docs/. Run python site/readme.py and commit the result."
       - if: github.ref == 'refs/heads/main'
         uses: actions/upload-pages-artifact@v5
         with:
