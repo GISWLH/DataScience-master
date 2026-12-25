@@ -1,0 +1,14 @@
+{
+  "name": "brick-world",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild main.js --bundle --minify --format=iife --target=es2022 --legal-comments=eof --outfile=../world.js",
+    "shoot": "esbuild shoot.js --bundle --format=iife --outfile=shoot.bundle.js"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "three": "0.188.0",
+    "puppeteer-core": "26.3.0"
+  }
+}

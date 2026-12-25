@@ -1,8 +1,8 @@
-<img src="../assets/readme/chapter-2.svg" width="100%" alt="第 2 章 编程与数据：让数据听话">
+<img src="../assets/readme/banner-2.webp" width="100%" alt="第 2 章 编程与数据：让数据听话，积木搭成的房间">
 
 # 2 · 编程与数据
 
-**Code & data** · 学完这一层：让数据听话
+**Code & data** · 学完这一章：让数据听话
 
 用 Python 或 R 读数据、清洗、画图，也包括地理与气象数据。
 
@@ -184,6 +184,6 @@
 - [数据集市](http://www.shujujishi.com/)
 - 医疗/医学图像数据集：[Medical Data for Machine Learning](https://github.com/beamandrew/medical-data) · [医疗领域图像挑战赛数据集](https://grand-challenge.org/challenges/) · [【医学影像系列：一】数据集合集 最新最全](https://blog.csdn.net/qq_31622015/article/details/90573874) · [medical-imaging-datasets](https://github.com/sfikas/medical-imaging-datasets) · [【数据集】一文道尽医学图像数据集与竞赛](https://zhuanlan.zhihu.com/p/50615907) · [医学图像数据集汇总](https://zhuanlan.zhihu.com/p/102855802)
 
-<p align="center"><img src="../assets/readme/step-2.svg" width="100%" alt="积木天文台盖到第 2 层，共 7 层"></p>
+<p align="center"><img src="../assets/readme/stage-2.webp" width="560" alt="积木楼盖到第 2 间房，共 7 间"></p>
 
 [← 数学与信号](1-math-signals.md) · [全部章节](../README.md#chapters) · [机器学习 →](3-machine-learning.md)

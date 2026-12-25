@@ -1,18 +1,15 @@
 <p align="center">
-<a href="#chapters"><picture><source media="(max-width: 640px)" srcset="assets/readme/hero-m.svg"><img src="assets/readme/hero.svg" width="100%" align="top" alt="Data Science Master，从矩阵到大模型的一张地图：同一片等高线地形，依次变成矩阵、数据密度、分类器、损失曲面和词义地图"></picture></a>
-<a href="docs/1-math-signals.md"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/readme/idea-eigen-still.webp"><source media="(max-width: 640px)" srcset="assets/readme/idea-eigen-m.svg"><img src="assets/readme/idea-eigen.svg" width="100%" align="top" alt="矩阵是一个动作：它把球拉成椭球，白色箭头都偏了方向，只有金色的特征向量还指着原处"></picture></a>
-<a href="docs/3-machine-learning.md"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/readme/idea-kernel-still.webp"><source media="(max-width: 640px)" srcset="assets/readme/idea-kernel-m.svg"><img src="assets/readme/idea-kernel.svg" width="100%" align="top" alt="换个维度，问题就简单了：没有直线能分开的两圈点，按 x²+y² 抬高后，一块平板就能分开"></picture></a>
-<a href="docs/4-deep-learning.md"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/readme/idea-descent-still.webp"><source media="(max-width: 640px)" srcset="assets/readme/idea-descent-m.svg"><img src="assets/readme/idea-descent.svg" width="100%" align="top" alt="训练就是下山：起点和学习率相同，SGD 停在浅坑，加上动量后到达谷底"></picture></a>
-<a href="docs/5-llm-agents.md"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/readme/idea-attention-still.webp"><source media="(max-width: 640px)" srcset="assets/readme/idea-attention-m.svg"><img src="assets/readme/idea-attention.svg" width="100%" align="top" alt="注意力就是“该看谁”：读到“它”时，最密的一束线连着“小猫”（示意数据）"></picture></a>
-<a id="chapters" href="#chapters"><picture><source media="(max-width: 640px)" srcset="assets/readme/route-m.svg"><img src="assets/readme/route.svg" width="100%" align="top" alt="七章，一层一层往下读。每一层点开就是一章，从你卡住的那一层挖起"></picture></a>
-<a href="docs/1-math-signals.md"><picture><source media="(max-width: 640px)" srcset="assets/readme/layer-1-m.svg"><img src="assets/readme/layer-1.svg" width="100%" align="top" alt="第 1 章 数学与信号：看懂公式"></picture></a>
-<a href="docs/2-code-data.md"><picture><source media="(max-width: 640px)" srcset="assets/readme/layer-2-m.svg"><img src="assets/readme/layer-2.svg" width="100%" align="top" alt="第 2 章 编程与数据：让数据听话"></picture></a>
-<a href="docs/3-machine-learning.md"><picture><source media="(max-width: 640px)" srcset="assets/readme/layer-3-m.svg"><img src="assets/readme/layer-3.svg" width="100%" align="top" alt="第 3 章 机器学习：从数据里找规律"></picture></a>
-<a href="docs/4-deep-learning.md"><picture><source media="(max-width: 640px)" srcset="assets/readme/layer-4-m.svg"><img src="assets/readme/layer-4.svg" width="100%" align="top" alt="第 4 章 深度学习：训练自己的网络"></picture></a>
-<a href="docs/5-llm-agents.md"><picture><source media="(max-width: 640px)" srcset="assets/readme/layer-5-m.svg"><img src="assets/readme/layer-5.svg" width="100%" align="top" alt="第 5 章 大模型与智能体：让模型读写和行动"></picture></a>
-<a href="docs/6-cloud-mlops.md"><picture><source media="(max-width: 640px)" srcset="assets/readme/layer-6-m.svg"><img src="assets/readme/layer-6.svg" width="100%" align="top" alt="第 6 章 云与工程化：把模型送上线"></picture></a>
-<a href="docs/7-research.md"><picture><source media="(max-width: 640px)" srcset="assets/readme/layer-7-m.svg"><img src="assets/readme/layer-7.svg" width="100%" align="top" alt="第 7 章 研究前沿：提出自己的问题"></picture></a>
-<a href="docs/1-math-signals.md"><picture><source media="(max-width: 640px)" srcset="assets/readme/tower-m.svg"><img src="assets/readme/tower.svg" width="100%" align="top" alt="每读完一章，天文台就高一层：用七层岩石的颜色逐层搭起一座积木天文台，完工后窗户亮灯，望远镜指向星空"></picture></a>
+<a href="#chapters"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/readme/hero-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/readme/hero-still.webp"><source media="(max-width: 640px)" srcset="assets/readme/hero-m.webp"><img src="assets/readme/hero.webp" width="100%" align="top" alt="Data Science Master，从矩阵到大模型，一块一块搭起来：同一片积木地形，依次拼成矩阵、数据的山丘、分类器、下山训练的山谷和词义地图"></picture></a>
+<a href="docs/1-math-signals.md"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/readme/eigen-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/readme/eigen-still.webp"><source media="(max-width: 640px)" srcset="assets/readme/eigen-m.webp"><img src="assets/readme/eigen.webp" width="100%" align="top" alt="矩阵是一个动作：一圈彩色积木被拉成椭圆，多数方向都偏了，只有黄砖铺的特征向量方向不变"></picture></a>
+<a href="docs/3-machine-learning.md"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/readme/kernel-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/readme/kernel-still.webp"><source media="(max-width: 640px)" srcset="assets/readme/kernel-m.webp"><img src="assets/readme/kernel.webp" width="100%" align="top" alt="换个维度，问题就简单了：没有直线能分开的红点和蓝点，按 x²+y² 垫高后，一块平板就能切开"></picture></a>
+<a href="docs/4-deep-learning.md"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/readme/descent-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/readme/descent-still.webp"><source media="(max-width: 640px)" srcset="assets/readme/descent-m.webp"><img src="assets/readme/descent.webp" width="100%" align="top" alt="训练就是下山：起点相同，没有动量的白球停在浅坑，带动量的橙球滚到谷底"></picture></a>
+<a href="docs/5-llm-agents.md"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/readme/attention-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/readme/attention-still.webp"><source media="(max-width: 640px)" srcset="assets/readme/attention-m.webp"><img src="assets/readme/attention.webp" width="100%" align="top" alt="注意力就是“该看谁”：读到“它”时，“小猫”身后的积木塔最高（示意数据）"></picture></a>
+<a id="chapters" href="#chapters"><picture><source media="(max-width: 640px)" srcset="assets/readme/heading-m.webp"><img src="assets/readme/heading.webp" width="100%" align="top" alt="七章，七个房间。不用从头读，从你卡住的那一章进去"></picture></a>
+<a href="docs/1-math-signals.md"><img src="assets/readme/card-1.webp" width="50%" align="top" alt="第 1 章 数学与信号：看懂公式"></a><a href="docs/2-code-data.md"><img src="assets/readme/card-2.webp" width="50%" align="top" alt="第 2 章 编程与数据：让数据听话"></a>
+<a href="docs/3-machine-learning.md"><img src="assets/readme/card-3.webp" width="50%" align="top" alt="第 3 章 机器学习：从数据里找规律"></a><a href="docs/4-deep-learning.md"><img src="assets/readme/card-4.webp" width="50%" align="top" alt="第 4 章 深度学习：训练自己的网络"></a>
+<a href="docs/5-llm-agents.md"><img src="assets/readme/card-5.webp" width="50%" align="top" alt="第 5 章 大模型与智能体：让模型读写和行动"></a><a href="docs/6-cloud-mlops.md"><img src="assets/readme/card-6.webp" width="50%" align="top" alt="第 6 章 云与工程化：把模型送上线"></a>
+<a href="docs/7-research.md"><img src="assets/readme/card-7.webp" width="100%" align="top" alt="第 7 章 研究前沿：提出自己的问题"></a>
+<a href="docs/1-math-signals.md"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/readme/house-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/readme/house-still.webp"><source media="(max-width: 640px)" srcset="assets/readme/house-m.webp"><img src="assets/readme/house.webp" width="100%" align="top" alt="每读完一章，多一间房：塔吊把七个房间一间一间吊上去，最后封顶，撒彩纸"></picture></a>
 </p>
 
 <p align="center">
@@ -21,7 +18,7 @@
 </p>
 
 <p align="center">
-  <a href="https://giswlh.github.io/DataScience-master/"><b>打开互动版</b></a>：地形可以点，实验可以动手做，全部资料可以搜索。
+  <a href="https://giswlh.github.io/DataScience-master/"><b>打开互动版</b></a>：积木地形可以点，实验可以动手做，全部资料可以搜索。你先读完哪一章，就先盖哪一间房。
 </p>
 
 <p align="center">
@@ -35,8 +32,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/GISWLH/DataScience-master/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/GISWLH/DataScience-master?style=flat-square&color=f2914d&labelColor=07131f"></a>
-  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-2b8f9b?style=flat-square&labelColor=07131f"></a>
+  <a href="https://github.com/GISWLH/DataScience-master/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/GISWLH/DataScience-master?style=flat-square&color=f47b20&labelColor=1d2227"></a>
+  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-0b62bd?style=flat-square&labelColor=1d2227"></a>
 </p>
 
 ## 把资料带走
@@ -59,8 +56,8 @@ python library/fetch.py llm agents
 docs/      七个章节，每章先给三份必读，再列完整资料
 library/   可转载的论文与报告，以及下载其余资料的脚本
 books/     早期收集的教材
-assets/    本页的图与动画，以及生成它们的源码
-site/      互动版网站的源码
+assets/    本页的图与动画
+site/      互动版网站，以及生成全部积木图的源码
 ```
 
 ## 一起完善

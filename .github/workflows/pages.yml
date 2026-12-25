@@ -3,9 +3,9 @@ name: Site
 on:
   push:
     branches: [main]
-    paths: [site/**, docs/**, assets/**, .github/workflows/pages.yml]
+    paths: [site/**, docs/**, .github/workflows/pages.yml]
   pull_request:
-    paths: [site/**, docs/**, assets/**, .github/workflows/pages.yml]
+    paths: [site/**, docs/**, .github/workflows/pages.yml]
   workflow_dispatch:
 
 permissions:
@@ -22,7 +22,6 @@ jobs:
       - uses: actions/checkout@v7
         with:
           sparse-checkout: |
-            assets
             docs
             site
       - uses: actions/setup-python@v7

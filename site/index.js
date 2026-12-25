@@ -1,8 +1,8 @@
-/* Chapter layers, resource search and the observatory. */
+/* The first three picks of each room, and the resource search. */
 (() => {
   const D = window.ATLAS, $ = (id) => document.getElementById(id);
 
-  document.querySelectorAll(".layer").forEach((layer) => {
+  document.querySelectorAll(".room").forEach((layer) => {
     const more = layer.querySelector(".more"), first = layer.querySelector(".first");
     first.inert = true;
     more.addEventListener("click", () => { const open = layer.classList.toggle("open"); more.setAttribute("aria-expanded", open); more.textContent = open ? "收起" : "先读这三份"; first.inert = !open; });
@@ -31,23 +31,4 @@
   rest.addEventListener("click", () => { shown += PAGE * 2; find(); });
   chips.forEach((b) => b.addEventListener("click", () => { const k = +b.dataset.chapter; only = only === k ? -1 : k; shown = PAGE; chips.forEach((c) => c.setAttribute("aria-pressed", +c.dataset.chapter === only)); find(); }));
   find();
-
-  // ---------------------------------------------------------------- observatory
-  const place = $("observatory"), floors = [...document.querySelectorAll(".floor")], ticks = [...document.querySelectorAll("[data-chapter][type=checkbox]")];
-  let near = false, demo = false;
-  function build() {
-    const n = demo ? 7 : Read.count();
-    const standing = floors.filter((f) => f.classList.contains("on")).length; // new storeys wait for the ones below
-    floors.forEach((f, i) => { f.style.setProperty("--wait", `${Math.max(0, i - standing) * 0.55}s`); f.classList.toggle("on", near && i < n); });
-    place.classList.toggle("night", near && n === 7);
-    ticks.forEach((t) => { t.checked = Read.has(+t.dataset.chapter); });
-    $("progress").textContent = demo ? "这是读完七章的样子。" : n === 0 ? "还是一块空地。读完一章，就在下面打个勾。" : n === 7 ? "七章都读完了。灯亮了，望远镜也架好了。" : `已读完 ${n} 章，天文台盖到第 ${n} 层。`;
-    $("demo").textContent = demo ? "回到我的进度" : "先看看完工的样子"; $("demo").setAttribute("aria-pressed", demo);
-  }
-  ticks.forEach((t) => t.addEventListener("change", () => { demo = false; Read.set(+t.dataset.chapter, t.checked); build(); }));
-  $("demo").addEventListener("click", () => { demo = !demo; build(); });
-  $("reset").addEventListener("click", () => { demo = false; Read.clear(); build(); });
-  new IntersectionObserver(([e]) => { if (e.isIntersecting && !near) { near = true; build(); } }, { threshold: 0.25 }).observe($("tower"));
-  addEventListener("pageshow", build);
-  build();
 })();

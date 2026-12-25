@@ -1,8 +1,8 @@
-<img src="../assets/readme/chapter-5.svg" width="100%" alt="第 5 章 大模型与智能体：让模型读写和行动">
+<img src="../assets/readme/banner-5.webp" width="100%" alt="第 5 章 大模型与智能体：让模型读写和行动，积木搭成的房间">
 
 # 5 · 大模型与智能体
 
-**LLMs & agents** · 学完这一层：让模型读写和行动
+**LLMs & agents** · 学完这一章：让模型读写和行动
 
 从 Transformer 到会用工具的智能体：奠基论文、最新技术报告和企业白皮书。
 
@@ -142,6 +142,6 @@
 | <img src="https://imagecollection.oss-cn-beijing.aliyuncs.com/legion/image-20230627170630848.png" width="80" alt=""> | **CS224N: NLP with Deep Learning**<br>Stanford | [课程主页](https://web.stanford.edu/class/cs224n/) | 斯坦福自然语言处理课程 |
 | <img src="https://imagecollection.oss-cn-beijing.aliyuncs.com/legion/image-20230627170723922.png" width="80" alt=""> | **NLP-Beginner**<br>FudanNLP | [GitHub](https://github.com/FudanNLP/nlp-beginner) | 自然语言处理入门练习 |
 
-<p align="center"><img src="../assets/readme/step-5.svg" width="100%" alt="积木天文台盖到第 5 层，共 7 层"></p>
+<p align="center"><img src="../assets/readme/stage-5.webp" width="560" alt="积木楼盖到第 5 间房，共 7 间"></p>
 
 [← 深度学习](4-deep-learning.md) · [全部章节](../README.md#chapters) · [云与工程化 →](6-cloud-mlops.md)

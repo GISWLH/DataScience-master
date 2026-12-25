@@ -3,9 +3,9 @@
     pip install markdown-it-py
     python site/build.py
 
-docs/*.md become the chapter pages and the search index; assets/src draws the textures
-and the tower. Everything loads through plain script tags, so dist/index.html also
-works when opened straight from disk.
+docs/*.md become the chapter pages and the search index. world.js and art/ are made from
+world/ (see README.md). Everything loads through plain script tags, so dist/index.html
+also works when opened straight from disk.
 """
 import html
 import json
@@ -20,15 +20,9 @@ from markdown_it import MarkdownIt
 SITE = Path(__file__).resolve().parent
 ROOT = SITE.parent
 DIST = SITE / "dist"
-sys.path.insert(0, str(ROOT / "assets" / "src"))
-sys.dont_write_bytecode = True
-
-import hero  # noqa: E402
-import ideas  # noqa: E402
-import strata  # noqa: E402
-import terrain  # noqa: E402
-import tower  # noqa: E402
-from atlas import CHAPTER, INK  # noqa: E402
+# One colour per chapter, and the ink that reads on it. Shared with world/rooms.js.
+CHAPTER = ["#0b62bd", "#1c86bd", "#23853a", "#fdc814", "#f47b20", "#d3201b", "#7a53a8"]
+ON = ["#fff", "#fff", "#fff", "#1d2227", "#1d2227", "#fff", "#fff"]
 
 REPO = "https://github.com/GISWLH/DataScience-master"
 FILES = sorted((ROOT / "docs").glob("[1-7]-*.md"))
@@ -70,10 +64,10 @@ def resolve(url):
 def read_chapter(path):
     text = path.read_text(encoding="utf-8")
     title = re.search(r"^# \d · (.+)$", text, re.M).group(1)
-    english, can = re.search(r"^\*\*(.+?)\*\* · 学完这一层：(.+)$", text, re.M).groups()
-    after = text[text.index(f"学完这一层：{can}") + len(f"学完这一层：{can}") :].strip()
+    english, can = re.search(r"^\*\*(.+?)\*\* · 学完这一章：(.+)$", text, re.M).groups()
+    after = text[text.index(f"学完这一章：{can}") + len(f"学完这一章：{can}") :].strip()
     body = text[text.index("\n## ") + 1 :]
-    body = body[: body.index('<p align="center"><img src="../assets/readme/step-')]
+    body = body[: body.index('<p align="center"><img src="../assets/readme/stage-')]
     return {"title": title, "english": english, "can": can, "about": after.split("\n\n")[0], "body": body, "page": path.stem + ".html"}
 
 
@@ -125,65 +119,6 @@ def picks(items):
     return [i for i in items if i[3] == "从这里开始"][:3]
 
 
-def texture(k):
-    """A layer's pattern on its own, fading out towards the text."""
-    w, h, c, rules = 760, 300, CHAPTER[k], {}
-    art = strata.TEXTURES[k](w - 60, h - 40, c, lambda name, rule: rules.setdefault(name, f"@keyframes {name}{{{rule}}}"))
-    css = "".join(rules.values())
-    if "swell" in rules:
-        css += ".swell circle{transform-box:fill-box;transform-origin:center;animation:swell 5s ease-in-out infinite}"
-    css += "@media (prefers-reduced-motion:reduce){*{animation:none!important}.go{display:none}}"
-    soft = "" if k in (1, 2, 3, 5) else ' mask="url(#m)"'
-    return (
-        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" preserveAspectRatio="xMaxYMid slice"><style>{css}</style>'
-        '<defs><linearGradient id="s"><stop offset=".04" stop-color="#000"/><stop offset=".28" stop-color="#fff"/></linearGradient>'
-        f'<linearGradient id="v" x2="0" y2="1"><stop offset=".8" stop-opacity="0"/><stop offset="1"/></linearGradient>'
-        f'<mask id="m" maskUnits="userSpaceOnUse" x="-20" y="-20" width="{w + 40}" height="{h + 40}"><rect x="-20" y="-20" width="{w + 40}" height="{h + 40}" fill="url(#s)"/><rect x="-20" width="{w + 40}" height="{h}" fill="url(#v)"/></mask></defs>'
-        f'<g{soft}><g transform="translate({40 if not soft else 60} 20)">{art}</g></g></svg>'
-    )
-
-
-def edge(k, colour):
-    """The wavy top of layer k, drawn over the layer above it."""
-    pts = strata.wave(k, 1280, 30, 15)
-    ink = strata.dark(CHAPTER[k], 0.5) if k < 7 else CHAPTER[6]
-    seams = "".join(
-        f'<path d="M{strata.line(pts, dy)}" fill="none" stroke="{ink}" stroke-width="{w}" stroke-opacity="{o}" vector-effect="non-scaling-stroke"/>'
-        for dy, w, o in ((9, 3.4, 0.55), (19, 1.8, 0.4), (33, 1.1, 0.3))
-    )
-    return f'<svg class="edge" viewBox="0 0 1280 90" preserveAspectRatio="none" aria-hidden="true"><path d="M{strata.line(pts)}V90H-20z" fill="{colour}"/>{seams}</svg>'
-
-
-def observatory():
-    """The tower as inline SVG, one group per storey, bricks numbered for the drop-in."""
-    U, W, H, oy = 22, 760, 860, 690
-    tower.symbols.clear()
-    floors = []
-    for lv in range(7):
-        mine = [b for b in tower.BRICKS if b[0] == lv]
-        per = max(1, -(-len(mine) // 14))
-        drops = ["".join(tower.use(U, *b) for b in mine[i : i + per]) for i in range(0, len(mine), per)]
-        if lv == 6:
-            drops += list(tower.dome(U))
-        floors.append(f'<g class="floor" data-floor="{lv + 1}">' + "".join(f'<g class="drop" style="--i:{i}">{d}</g>' for i, d in enumerate(drops)) + "</g>")
-    base = tower.use(U, 0, -tower.PLATE, tower.PLATE, -2, -2, 14, 14, tower.GROUND) + "".join(
-        tower.use(U, 0, 0, 0.12, 2, y, 2, 1, "#d9c9a0", studs=False) for y in (10, 11)
-    )
-    return (
-        f'<svg id="tower" viewBox="0 0 {W} {H}" role="img" aria-label="积木天文台"><defs>{tower.defs()}{tower.DOME_DEFS}</defs>'
-        f'<g transform="translate({W / 2:.0f} {oy})">{base}{"".join(floors)}</g></svg>'
-    )
-
-
-def landscape():
-    """The README's terrain without its lettering, for browsers that lack WebGL 2."""
-    drawn = []
-    keep, hero.save = hero.save, lambda name, svg: drawn.append(svg)
-    hero.build("landscape", 1280, 800, terrain.View(1280, far=384, near=850, cx=835, focus=505, ratio=1.9, relief=0.40, rows=66, cols=124), "", "")
-    hero.save = keep
-    return drawn[0]
-
-
 def fill(template, **values):
     return re.sub(r"\{\{(\w+)\}\}", lambda m: str(values[m.group(1)]), template)
 
@@ -192,58 +127,42 @@ def main():
     shutil.rmtree(DIST, ignore_errors=True)
     (DIST / "chapters").mkdir(parents=True)
     shutil.copytree(SITE / "fonts", DIST / "fonts")
-    for name in ("style.css", "shared.js", "terrain.js", "labs.js", "index.js"):
+    for name in ("style.css", "shared.js", "index.js", "world.js"):
         shutil.copy(SITE / name, DIST / name)
-    (DIST / "art").mkdir()
-    for k in range(7):
-        (DIST / "art" / f"layer-{k + 1}.svg").write_text(texture(k), encoding="utf-8")
-    (DIST / "art" / "landscape.svg").write_text(landscape(), encoding="utf-8")
+    shutil.copytree(SITE / "art", DIST / "art")
 
     chapters = [read_chapter(p) for p in FILES]
     items = [i for k, c in enumerate(chapters) for i in resources(c, k)]
 
-    line = max((run for run, _ in terrain.contour(terrain.decision, 0)), key=len)
-    data = {
-        "matrix": [[round(v, 3) for v in r] for r in terrain.MATRIX],
-        "points": terrain.DATA["points"],
-        "sv": terrain.DATA["sv"], "coef": terrain.DATA["coef"], "b": terrain.DATA["b"], "gamma": terrain.DATA["gamma"],
-        "boundary": [[round(x, 3), round(y, 3)] for x, y in line[::2]],
-        "places": terrain.PLACES,
-        "words": ideas.WORDS, "scores": ideas.SCORE,
-        "chapters": [{"title": c["title"], "page": f"chapters/{c['page']}", "colour": CHAPTER[k]} for k, c in enumerate(chapters)],
-        "items": items,
-    }
+    data = {"chapters": [{"title": c["title"], "page": f"chapters/{c['page']}", "colour": CHAPTER[k]} for k, c in enumerate(chapters)], "items": items}
     (DIST / "data.js").write_text("window.ATLAS=" + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";\n", encoding="utf-8")
 
-    bands = []
+    rooms = []
     for k, c in enumerate(chapters):
         mine = [i for i in items if i[2] == k]
         first = "".join(f'<li><a href="{html.escape(u)}" rel="noopener">{html.escape(t)}</a><p>{html.escape(note)}</p></li>' for t, u, _, _, note in picks(mine))
-        bands.append(
-            f'<article class="layer" style="--c:{CHAPTER[k]}">{edge(k, CHAPTER[k])}<img class="tex" src="art/layer-{k + 1}.svg" alt="" loading="lazy">'
-            f'<div class="wrap"><span class="no">{k + 1}</span><div class="what"><h3><a href="chapters/{c["page"]}">{c["title"]}</a></h3><p class="can">{c["can"]}</p>'
+        rooms.append(
+            f'<article class="room" style="--c:{CHAPTER[k]};--on:{ON[k]}"><a href="chapters/{c["page"]}" tabindex="-1" aria-hidden="true"><img src="art/room-{k + 1}.webp" width="1200" height="860" alt="" loading="lazy"></a>'
+            f'<div class="label"><span class="no">{k + 1}</span><div class="what"><h3><a href="chapters/{c["page"]}">{c["title"]}</a></h3><p class="can">{c["can"]}</p>'
             f'<p class="about">{html.escape(plain(c["about"]))}</p><div class="go"><a class="btn" href="chapters/{c["page"]}">打开这一章</a>'
-            f'<button class="more" aria-expanded="false" aria-controls="first-{k + 1}">先读这三份</button></div></div></div>'
-            f'<div class="first" id="first-{k + 1}"><div><ol class="wrap">{first}</ol></div></div></article>'
+            f'<button class="more" aria-expanded="false" aria-controls="first-{k + 1}">先读这三份</button></div></div>'
+            f'<div class="first" id="first-{k + 1}"><div><ol>{first}</ol></div></div></div></article>'
         )
     ticks = "".join(
-        f'<li><label style="--c:{CHAPTER[k]}"><input type="checkbox" data-chapter="{k + 1}"><span class="brick">{k + 1}</span><b>{c["title"]}</b><small>{c["can"]}</small></label></li>'
-        for k, c in reversed(list(enumerate(chapters)))
+        f'<li><label style="--c:{CHAPTER[k]};--on:{ON[k]}"><input type="checkbox" data-chapter="{k + 1}"><span class="brick">{k + 1}</span><b>{c["title"]}</b><small>{c["can"]}</small></label></li>'
+        for k, c in enumerate(chapters)
     )
-    chips = "".join(f'<button aria-pressed="false" data-chapter="{k}" style="--c:{CHAPTER[k]}">{c["title"]}</button>' for k, c in enumerate(chapters))
+    chips = "".join(f'<button aria-pressed="false" data-chapter="{k}" style="--c:{CHAPTER[k]};--on:{ON[k]}">{c["title"]}</button>' for k, c in enumerate(chapters))
     page = (SITE / "index.html").read_text(encoding="utf-8")
-    ridges = f'<svg class="ridges" viewBox="0 0 1280 300" preserveAspectRatio="none" aria-hidden="true">{tower.ridges(1280, 300, 150)}</svg>'
-    (DIST / "index.html").write_text(
-        fill(page, layers="".join(bands), ticks=ticks, chips=chips, count=len(items), tower=observatory(), ridges=ridges, bottom=edge(7, INK), repo=REPO), encoding="utf-8"
-    )
+    (DIST / "index.html").write_text(fill(page, rooms="".join(rooms), ticks=ticks, chips=chips, count=len(items), repo=REPO), encoding="utf-8")
 
     shell = (SITE / "chapter.html").read_text(encoding="utf-8")
     for k, c in enumerate(chapters):
         body, toc = render(c["body"])
         menu = "".join(f'<li class="{tag}"><a href="#{i}">{html.escape(t)}</a></li>' for tag, i, t in toc)
-        near = lambda j, label: "" if not 0 <= j < 7 else f'<a class="{label}" href="{chapters[j]["page"]}" style="--c:{CHAPTER[j]}"><small>{"上一章" if label == "prev" else "下一章"}</small>{j + 1} {chapters[j]["title"]}</a>'
+        near = lambda j, label: "" if not 0 <= j < 7 else f'<a class="btn {label}" href="{chapters[j]["page"]}" style="--c:{CHAPTER[j]};--on:{ON[j]}"><small>{"上一章" if label == "prev" else "下一章"}</small>{j + 1} {chapters[j]["title"]}</a>'
         (DIST / "chapters" / c["page"]).write_text(
-            fill(shell, n=k + 1, title=c["title"], can=c["can"], about=html.escape(plain(c["about"])), colour=CHAPTER[k], body=body, toc=menu, edge=edge((k + 1) % 7, INK), prev=near(k - 1, "prev"), next=near(k + 1, "next"), repo=REPO, source=FILES[k].name),
+            fill(shell, n=k + 1, title=c["title"], can=c["can"], about=html.escape(plain(c["about"])), colour=CHAPTER[k], on=ON[k], body=body, toc=menu, prev=near(k - 1, "prev"), next=near(k + 1, "next"), repo=REPO, source=FILES[k].name),
             encoding="utf-8",
         )
     size = sum(f.stat().st_size for f in DIST.rglob("*") if f.is_file())

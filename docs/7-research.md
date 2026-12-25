@@ -1,8 +1,8 @@
-<img src="../assets/readme/chapter-7.svg" width="100%" alt="第 7 章 研究前沿：提出自己的问题">
+<img src="../assets/readme/banner-7.webp" width="100%" alt="第 7 章 研究前沿：提出自己的问题，积木搭成的房间">
 
 # 7 · 研究前沿
 
-**Research frontier** · 学完这一层：提出自己的问题
+**Research frontier** · 学完这一章：提出自己的问题
 
 研究方向、AI 用于科学，以及读论文、写论文、投会议的工具。
 
@@ -219,6 +219,6 @@
 - [吐血推荐收藏的学位论文排版教程（完整版）](https://zhuanlan.zhihu.com/p/52495345)
 - [论文怎么写——如何修改毕业论文格式](https://zhuanlan.zhihu.com/p/35951260)
 
-<p align="center"><img src="../assets/readme/step-7.svg" width="100%" alt="积木天文台盖到第 7 层，共 7 层"></p>
+<p align="center"><img src="../assets/readme/stage-7.webp" width="560" alt="积木楼封顶，七间房都盖好了"></p>
 
 [← 云与工程化](6-cloud-mlops.md) · [全部章节](../README.md#chapters) · [回到首页 →](../README.md)

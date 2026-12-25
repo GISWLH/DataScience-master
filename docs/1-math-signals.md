@@ -1,10 +1,10 @@
-<img src="../assets/readme/chapter-1.svg" width="100%" alt="第 1 章 数学与信号：看懂公式">
+<img src="../assets/readme/banner-1.webp" width="100%" alt="第 1 章 数学与信号：看懂公式，积木搭成的房间">
 
 # 1 · 数学与信号
 
-**Maths & signals** · 学完这一层：看懂公式
+**Maths & signals** · 学完这一章：看懂公式
 
-线性代数、微积分、概率，加上傅里叶与小波。后面每一章都建在这一层上。
+线性代数、微积分、概率，加上傅里叶与小波。后面每一章都建在它上面。
 
 [← 首页](../README.md) · [全部章节](../README.md#chapters) · [编程与数据 →](2-code-data.md)
 
@@ -68,6 +68,6 @@
 - [（3）小波变换原理及应用](https://blog.csdn.net/hhaowang/article/details/82909332)
 - [图像处理-小波变换](https://blog.csdn.net/qq_30815237/article/details/89704855)
 
-<p align="center"><img src="../assets/readme/step-1.svg" width="100%" alt="积木天文台盖到第 1 层，共 7 层"></p>
+<p align="center"><img src="../assets/readme/stage-1.webp" width="560" alt="积木楼盖到第 1 间房，共 7 间"></p>
 
 [← 首页](../README.md) · [全部章节](../README.md#chapters) · [编程与数据 →](2-code-data.md)

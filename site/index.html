@@ -3,41 +3,41 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Data Science Master：从矩阵到大模型的一张地图</title>
-<meta name="description" content="一条从线性代数到大模型的中文学习路线。五片可以点击的地形、三个动手实验、七个章节和 {{count}} 份资料。">
-<meta name="theme-color" content="#07131f">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2307131f'/%3E%3Cpath d='M4 24c5 0 6-14 11-14s4 8 7 8 3 6 6 6' fill='none' stroke='%23f2914d' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<title>Data Science Master：从矩阵到大模型，一块一块搭起来</title>
+<meta name="description" content="一条从线性代数到大模型的中文学习路线。五片可以动手改的积木地形、三个实验、七个房间和 {{count}} 份资料。">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cg fill='%23d3201b'%3E%3Crect x='3' y='11' width='26' height='17' rx='2.5'/%3E%3Crect x='6' y='6' width='8' height='7' rx='1.5'/%3E%3Crect x='18' y='6' width='8' height='7' rx='1.5'/%3E%3C/g%3E%3Crect x='3' y='11' width='26' height='4' rx='2' fill='%23fff' opacity='.3'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <a class="skip" href="#chapters">跳到章节</a>
 <header class="top">
   <a class="brand" href="#atlas">Data Science Master</a>
-  <nav aria-label="页面"><a href="#labs">动手试</a><a href="#chapters">七章</a><a href="#search">找资料</a><a href="#observatory">天文台</a><a href="{{repo}}">GitHub</a></nav>
+  <nav aria-label="页面"><a href="#labs">动手试</a><a href="#chapters">七章</a><a href="#search">找资料</a><a href="#build">我的楼</a><a href="{{repo}}">GitHub</a></nav>
 </header>
 
 <main>
-<section id="atlas" class="atlas" aria-label="五片地形">
+<section id="atlas" class="atlas" aria-label="五片积木地形">
   <div class="view">
-    <canvas id="gl"></canvas><canvas id="over" aria-label="可以拖动旋转、点击互动的地形"></canvas>
+    <canvas id="world" role="img" aria-label="积木搭成的地形，可以拖动旋转、点击互动"></canvas>
     <ol class="rail">
-      <li><a href="#s1">线性代数</a></li><li><a href="#s2">数据科学</a></li><li><a href="#s3">机器学习</a></li><li><a href="#s4">深度学习</a></li><li><a href="#s5">大模型</a></li>
+      <li style="--b:var(--orange)"><a href="#s1">线性代数</a></li><li style="--b:var(--green)"><a href="#s2">数据科学</a></li><li style="--b:var(--red)"><a href="#s3">机器学习</a></li><li style="--b:var(--azure)"><a href="#s4">深度学习</a></li><li style="--b:var(--violet)"><a href="#s5">大模型</a></li>
     </ol>
   </div>
   <div class="steps">
     <article class="step" id="s1"><div class="card">
-      <h1>Data Science<br>Master</h1><p class="lead">从矩阵到大模型的一张地图</p>
-      <p>先从一个矩阵开始。每块台地的高度，就是格子里的那个数。</p>
-      <p class="do">点一块台地，改掉它的数；拖动可以旋转。</p><button data-act>随便改一个</button><output aria-live="polite"></output>
+      <h1>Data Science<br>Master</h1><p class="lead">从矩阵到大模型，一块一块搭起来</p>
+      <p>先从一个矩阵开始。每座方塔的高度，就是格子里的那个数。</p>
+      <p class="do">点一座塔，改掉它的数。拖动可以旋转。</p><button data-act>随便改一个</button><output aria-live="polite"></output>
     </div></article>
     <article class="step" id="s2"><div class="card">
       <h2>数据聚在哪里，<br>哪里就隆起</h2>
-      <p>地上是 100 朵鸢尾花，横轴是花瓣长度，纵轴是花萼宽度。</p>
-      <p class="do">点一下地面，加一朵花。</p><button data-act>随机加一朵</button><output aria-live="polite"></output>
+      <p>山上种着 100 朵鸢尾花，横向是花瓣长度，纵向是花萼宽度。</p>
+      <p class="do">点一下地面，种一朵花。</p><button data-act>随机种一朵</button><output aria-live="polite"></output>
     </div></article>
     <article class="step" id="s3"><div class="card">
       <h2>分类器在地上<br>画了一条线</h2>
-      <p>还是那些花。支持向量机把一个品种抬成高地，另一个留在低处，白线是它拿不准的地方。</p>
+      <p>还是那些花。支持向量机把一个品种抬成红色高地，另一个留在蓝色低处，白砖是它拿不准的地方。</p>
       <p class="do">点一下，问它这里该是哪一种。</p><button data-act>随机问一处</button><output aria-live="polite"></output>
     </div></article>
     <article class="step" id="s4"><div class="card">
@@ -45,7 +45,7 @@
       <p>海拔代表误差。小球看不到全貌，只能沿着脚下的坡走。</p>
       <p class="do">点一下，从那里放一个小球。</p>
       <label class="slide">动量 <input id="momentum" type="range" min="0" max="0.95" step="0.05" value="0.95"> <b id="momentum-now">0.95</b></label>
-      <div class="duo"><button data-act>随机放一个</button><button id="clear" class="quiet">重新开始</button></div><output aria-live="polite">起点相同：白球没有动量，蓝球动量 0.95</output>
+      <div class="row"><button data-act>随机放一个</button><button id="clear" class="plain">重新开始</button></div><output aria-live="polite">起点相同：白球没有动量，橙球动量 0.95</output>
     </div></article>
     <article class="step" id="s5"><div class="card">
       <h2>意思相近的词，<br>住得也近</h2>
@@ -56,60 +56,56 @@
 </section>
 
 <section id="labs" class="labs">
-  <div class="wrap intro"><h2>三个想法，自己动手试</h2></div>
+  <div class="wrap intro"><h2>三个想法，动手搭一遍</h2></div>
   <article class="lab wrap" id="lab-eigen">
     <div class="words"><h3>矩阵是一个动作</h3>
-      <p>四个数决定平面怎样变形。圆会变成椭圆，大多数方向都会偏转，只有金色的特征向量方向不变。</p>
-      <p class="do">拖动两个圆点，或直接改数字。</p>
-      <div class="matrix" role="group" aria-label="矩阵的四个数"><input type="number" step="0.1" aria-label="第一行第一列"><input type="number" step="0.1" aria-label="第一行第二列"><input type="number" step="0.1" aria-label="第二行第一列"><input type="number" step="0.1" aria-label="第二行第二列"></div>
-      <div class="row"><button data-m="1.5,0.5,0.5,1">拉伸</button><button data-m="1,1,0,1">剪切</button><button data-m="0.7,-0.7,0.7,0.7">旋转</button><button data-m="0.8,0.4,0.4,0.2">压扁</button></div>
+      <p>四个数决定平面怎样变形。圆会变成椭圆，大多数方向都会偏转，只有黄砖铺的特征向量方向不变。</p>
+      <p class="do">拖动红球和蓝球，或直接改数字。</p>
+      <div class="matrix" role="group" aria-label="矩阵的四个数"><input type="number" step="0.1" min="-2.4" max="2.4" aria-label="第一行第一列"><input type="number" step="0.1" min="-2.4" max="2.4" aria-label="第一行第二列"><input type="number" step="0.1" min="-2.4" max="2.4" aria-label="第二行第一列"><input type="number" step="0.1" min="-2.4" max="2.4" aria-label="第二行第二列"></div>
+      <div class="row"><button class="plain" data-m="1.5,0.5,0.5,1">拉伸</button><button class="plain" data-m="1,1,0,1">剪切</button><button class="plain" data-m="0.7,-0.7,0.7,0.7">旋转</button><button class="plain" data-m="0.8,0.4,0.4,0.2">压扁</button></div>
       <output aria-live="polite"></output></div>
-    <canvas aria-label="矩阵作用在平面上的样子"></canvas>
+    <canvas role="img" aria-label="一圈彩色积木被矩阵拉成椭圆，黄砖标出特征向量的方向"></canvas>
   </article>
   <article class="lab flip wrap" id="lab-kernel">
-    <div class="words"><h3>换个维度，问题就简单了</h3>
-      <p>平面上没有直线能分开这两圈点。把每个点按 <span class="keep">x² + y²</span> 抬高，一块平板就能切开它们。</p>
-      <p class="do">先抬高，再移动平板；拖动图可以旋转。</p>
-      <label class="slide">抬高 <input type="range" min="0" max="1" step="0.01" value="0"></label>
+    <div class="words"><h3>换个维度，<br>问题就简单了</h3>
+      <p>平面上没有直线能分开红点和蓝点。把每个点按 <span class="keep">x² + y²</span> 垫高，一块平板就能切开它们。</p>
+      <p class="do">先垫高，再移动平板。拖动图可以旋转。</p>
+      <label class="slide">垫高 <input type="range" min="0" max="1" step="0.01" value="0"></label>
       <label class="slide">平板 <input type="range" min="0" max="5" step="0.05" value="0.6"></label>
       <output aria-live="polite"></output></div>
-    <canvas aria-label="两圈点被抬升成碗形，一块平板从中间切过"></canvas>
+    <canvas role="img" aria-label="红蓝两圈积木柱被垫高成碗形，一块透明平板从中间切过"></canvas>
   </article>
   <article class="lab wrap" id="lab-attention">
     <div class="words"><h3>注意力就是“该看谁”</h3>
-      <p>模型读到一个词时，会给前面的每个词分配权重。线越密，权重越大。</p>
-      <p class="do">点一个词，看它在看谁。</p><output aria-live="polite"></output>
+      <p>模型读到一个词时，会给它和前面的每个词分配权重。一块砖代表 5%。</p>
+      <p class="do">点一个词，看它在看谁。</p><div class="tokens" role="group" aria-label="句子里的词"></div><output aria-live="polite"></output>
       <p class="note">分数是手工设定的示意数据，再经过真实的 softmax 计算。</p></div>
-    <div class="sentence"><svg aria-hidden="true"></svg><div class="tokens"></div></div>
+    <canvas role="img" aria-label="每个词身后的砖塔高度等于它分到的权重"></canvas>
   </article>
 </section>
 
 <section id="chapters" class="chapters">
-  <div class="wrap intro"><h2>七章，一层一层往下读</h2><p>不必从头开始，从你卡住的那一层挖起。</p></div>
-  {{layers}}
+  <div class="wrap intro"><h2>七章，七个房间</h2><p>不用从头读，从你卡住的那一章进去。</p></div>
+  <div class="wrap rooms">{{rooms}}</div>
 </section>
 
 <section id="search" class="search">
-  {{bottom}}
-  <div class="wrap">
+  <div class="wrap"><div class="panel">
     <h2>在 {{count}} 份资料里找</h2>
     <input id="q" type="search" placeholder="比如：transformer、特征工程、遥感" aria-label="搜索资料" autocomplete="off" spellcheck="false">
     <div class="chips" role="group" aria-label="按章节筛选">{{chips}}</div>
     <p id="hits" aria-live="polite"></p>
     <ol id="results"></ol>
-    <button id="rest" class="quiet" hidden>再显示一些</button>
-  </div>
+    <button id="rest" class="plain" hidden>再显示一些</button>
+  </div></div>
 </section>
 
-<section id="observatory" class="observatory">
-  <div class="sky" aria-hidden="true"><i></i><i></i><i></i></div>{{ridges}}
-  <div class="wrap">
-    <div class="ledger"><h2>每读完一章，<br>天文台就高一层</h2><p id="progress" aria-live="polite"></p>
-      <ol class="ticks">{{ticks}}</ol>
-      <div class="row"><button id="demo">先看看完工的样子</button><button id="reset" class="quiet">拆掉重来</button></div>
-      <p class="note">进度只保存在你的浏览器里。</p></div>
-    {{tower}}
-  </div>
+<section id="build" class="build wrap">
+  <div class="ledger"><h2>读完一章，<br>多一间房</h2><p id="progress" aria-live="polite"></p>
+    <ol class="ticks">{{ticks}}</ol>
+    <div class="row"><button id="demo">先看看完工的样子</button><button id="reset" class="plain">拆掉重来</button></div>
+    <p class="note">进度只保存在你的浏览器里。</p></div>
+  <canvas id="house" role="img" aria-label="一座积木楼，每读完一章，塔吊就吊来一间房"></canvas>
 </section>
 </main>
 
@@ -117,6 +113,6 @@
   <p><a href="{{repo}}">GitHub 仓库</a><a href="{{repo}}/tree/main/library">可下载的论文与报告</a><a href="{{repo}}/issues">报告失效链接</a></p>
   <p>整理内容与插图以 MIT License 发布。专题教程索引参考并扩展自 <a href="https://github.com/Mikoto10032/DeepLearning">Mikoto10032/DeepLearning</a>。文献与封面图片的版权归原作者和出版社所有。</p>
 </footer>
-<script src="data.js"></script><script src="shared.js"></script><script src="terrain.js"></script><script src="labs.js"></script><script src="index.js"></script>
+<script src="data.js"></script><script src="shared.js"></script><script src="index.js"></script><script src="world.js"></script>
 </body>
 </html>

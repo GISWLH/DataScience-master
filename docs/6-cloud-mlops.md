@@ -1,8 +1,8 @@
-<img src="../assets/readme/chapter-6.svg" width="100%" alt="第 6 章 云与工程化：把模型送上线">
+<img src="../assets/readme/banner-6.webp" width="100%" alt="第 6 章 云与工程化：把模型送上线，积木搭成的房间">
 
 # 6 · 云与工程化
 
-**Cloud & MLOps** · 学完这一层：把模型送上线
+**Cloud & MLOps** · 学完这一章：把模型送上线
 
 云计算、分布式系统、MLOps，以及训练和部署大模型的工程知识。
 
@@ -83,6 +83,6 @@
 | [Planetary Computer](https://planetarycomputer.microsoft.com/) | Microsoft | 按需读取开放的对地观测数据 |
 | [Pangeo](https://pangeo.io/) | 社区 | 用开源工具在云上分析大规模地学数据 |
 
-<p align="center"><img src="../assets/readme/step-6.svg" width="100%" alt="积木天文台盖到第 6 层，共 7 层"></p>
+<p align="center"><img src="../assets/readme/stage-6.webp" width="560" alt="积木楼盖到第 6 间房，共 7 间"></p>
 
 [← 大模型与智能体](5-llm-agents.md) · [全部章节](../README.md#chapters) · [研究前沿 →](7-research.md)

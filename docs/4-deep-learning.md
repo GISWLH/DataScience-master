@@ -1,8 +1,8 @@
-<img src="../assets/readme/chapter-4.svg" width="100%" alt="第 4 章 深度学习：训练自己的网络">
+<img src="../assets/readme/banner-4.webp" width="100%" alt="第 4 章 深度学习：训练自己的网络，积木搭成的房间">
 
 # 4 · 深度学习
 
-**Deep learning** · 学完这一层：训练自己的网络
+**Deep learning** · 学完这一章：训练自己的网络
 
 CNN、GAN、RNN、GNN，以及让训练真正收敛的优化与调参经验。
 
@@ -604,6 +604,6 @@ CNN、GAN、RNN、GNN，以及让训练真正收敛的优化与调参经验。
 - [新年大礼包：机器之心2018高分教程合集](https://zhuanlan.zhihu.com/p/53717510)
 - [收藏、退出一气呵成，2019年机器之心干货教程都在这里了](https://zhuanlan.zhihu.com/p/104022144)
 
-<p align="center"><img src="../assets/readme/step-4.svg" width="100%" alt="积木天文台盖到第 4 层，共 7 层"></p>
+<p align="center"><img src="../assets/readme/stage-4.webp" width="560" alt="积木楼盖到第 4 间房，共 7 间"></p>
 
 [← 机器学习](3-machine-learning.md) · [全部章节](../README.md#chapters) · [大模型与智能体 →](5-llm-agents.md)

@@ -1,10 +1,10 @@
-<img src="../assets/readme/chapter-3.svg" width="100%" alt="第 3 章 机器学习：从数据里找规律">
+<img src="../assets/readme/banner-3.webp" width="100%" alt="第 3 章 机器学习：从数据里找规律，积木搭成的房间">
 
 # 3 · 机器学习
 
-**Machine learning** · 学完这一层：从数据里找规律
+**Machine learning** · 学完这一章：从数据里找规律
 
-经典算法、统计学习和实战。大多数表格数据的问题，到这一层就够用了。
+经典算法、统计学习和实战。大多数表格数据的问题，到这一章就够用了。
 
 [← 编程与数据](2-code-data.md) · [全部章节](../README.md#chapters) · [深度学习 →](4-deep-learning.md)
 
@@ -247,6 +247,6 @@
 - [Python3机器学习](https://blog.csdn.net/c406495762/column/info/16415)
 - [含大牛总结的分类模型一般需要调节的参数](https://www.jianshu.com/p/9d2452fc93c2)
 
-<p align="center"><img src="../assets/readme/step-3.svg" width="100%" alt="积木天文台盖到第 3 层，共 7 层"></p>
+<p align="center"><img src="../assets/readme/stage-3.webp" width="560" alt="积木楼盖到第 3 间房，共 7 间"></p>
 
 [← 编程与数据](2-code-data.md) · [全部章节](../README.md#chapters) · [深度学习 →](4-deep-learning.md)
