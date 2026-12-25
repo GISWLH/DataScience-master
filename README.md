@@ -21,6 +21,10 @@
 </p>
 
 <p align="center">
+  <a href="https://giswlh.github.io/DataScience-master/"><b>打开互动版</b></a>：地形可以点，实验可以动手做，全部资料可以搜索。
+</p>
+
+<p align="center">
   <a href="docs/1-math-signals.md">数学与信号</a> ·
   <a href="docs/2-code-data.md">编程与数据</a> ·
   <a href="docs/3-machine-learning.md">机器学习</a> ·
@@ -56,6 +60,7 @@ docs/      七个章节，每章先给三份必读，再列完整资料
 library/   可转载的论文与报告，以及下载其余资料的脚本
 books/     早期收集的教材
 assets/    本页的图与动画，以及生成它们的源码
+site/      互动版网站的源码
 ```
 
 ## 一起完善

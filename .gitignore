@@ -127,9 +127,6 @@ venv.bak/
 # Rope project settings
 .ropeproject
 
-# mkdocs documentation
-/site
-
 # mypy
 .mypy_cache/
 .dmypy.json
@@ -154,3 +151,4 @@ cython_debug/
 # Artwork and library tooling
 node_modules/
 library/downloads/
+site/dist/

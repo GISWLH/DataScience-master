@@ -222,6 +222,19 @@ pct = lambda t: f"{n(t / T * 100)}%"
 GROUND = "#1f6f63"
 
 
+def ridges(W, H, ground):
+    """Contour-line hills behind the tower."""
+    out = ""
+    for k in range(9):
+        r = random.Random(60 + k)
+        amp, y = 74 - 6 * k, ground - 96 + 20 * k
+        waves = [(amp * r.uniform(0.3, 0.6) / f, f * r.uniform(2.2, 3.4) / 640, r.uniform(0, 6.28)) for f in (1, 2, 3.7)]
+        pts = [(x, y - sum(a * math.sin(q * x + p) for a, q, p in waves)) for x in range(-20, W + 41, 20)]
+        tone = mix("#1b5560", INK, 0.35 + 0.075 * k)
+        out += f'<path d="M{line(pts)}V{H + 60}H-20z" fill="{tone}" stroke="{mix(tone, CHAPTER[1], .5 - .04 * k)}" stroke-width="1.6"/>'
+    return out
+
+
 def animated(name, W, H, U, OX, OY, x0, foot, row_h, small=False):
     symbols.clear()
     rnd.seed(5)
@@ -294,14 +307,7 @@ def animated(name, W, H, U, OX, OY, x0, foot, row_h, small=False):
 
     # dusk behind contour-line hills; both skies start from the poster's ink
     ground = OY + 2 * U
-    hills = ""
-    for k in range(9):
-        r = random.Random(60 + k)
-        amp, y = 74 - 6 * k, ground - 96 + 20 * k
-        waves = [(amp * r.uniform(0.3, 0.6) / f, f * r.uniform(2.2, 3.4) / 640, r.uniform(0, 6.28)) for f in (1, 2, 3.7)]
-        pts = [(x, y - sum(a * math.sin(q * x + p) for a, q, p in waves)) for x in range(-20, W + 41, 20)]
-        shade_k = mix("#1b5560", INK, 0.35 + 0.075 * k)
-        hills += f'<path d="M{line(pts)}V{H + 60}H-20z" fill="{shade_k}" stroke="{mix(shade_k, CHAPTER[1], .5 - .04 * k)}" stroke-width="1.6"/>'
+    hills = ridges(W, H, ground)
     edge = wave(7, W, 30, 15)
     bed = "".join(
         f'<path d="M{line(edge, dy)}" fill="none" stroke="{CHAPTER[6]}" stroke-width="{wd}" stroke-opacity="{op}"/>' for dy, wd, op in ((9, 3.4, 0.5), (19, 1.8, 0.35), (33, 1.1, 0.25))

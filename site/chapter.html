@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{title}}｜Data Science Master</title>
+<meta name="description" content="{{about}}">
+<meta name="theme-color" content="{{colour}}">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="chapter" style="--c:{{colour}}">
+<a class="skip" href="#content">跳到正文</a>
+<header class="top"><a class="brand" href="../index.html">Data Science Master</a><nav aria-label="页面"><a href="../index.html#chapters">七章</a><a href="../index.html#search">找资料</a><a href="../index.html#observatory">天文台</a><a href="{{repo}}">GitHub</a></nav></header>
+<div class="band"><img class="tex" src="../art/layer-{{n}}.svg" alt=""><div class="wrap"><span class="no">{{n}}</span><div class="what"><h1>{{title}}</h1><p class="can">{{can}}</p><p class="about">{{about}}</p></div></div>{{edge}}</div>
+<div class="wrap page">
+  <aside><details class="toc" open><summary>本章目录</summary><ol>{{toc}}</ol></details></aside>
+  <main id="content">{{body}}
+    <div class="done"><button id="finish" data-chapter="{{n}}" aria-pressed="false">读完了，加一层</button><p id="built" aria-live="polite"></p></div>
+    <nav class="turn" aria-label="前后章节">{{prev}}{{next}}</nav>
+    <p class="note"><a href="{{repo}}/edit/main/docs/{{source}}">在 GitHub 上修改这一页</a></p>
+  </main>
+</div>
+<script src="../shared.js"></script>
+<script>
+(() => {
+  const b = document.getElementById("finish"), p = document.getElementById("built"), n = +b.dataset.chapter;
+  const show = () => { const on = Read.has(n), c = Read.count(); b.setAttribute("aria-pressed", on); b.textContent = on ? "已读完" : "读完了，加一层"; p.innerHTML = c ? `<a href="../index.html#observatory">天文台盖到第 ${c} 层</a>` : ""; };
+  b.addEventListener("click", () => { Read.set(n, !Read.has(n)); show(); });
+  show();
+  if (innerWidth < 1000) document.querySelector(".toc").open = false;
+  const links = new Map([...document.querySelectorAll(".toc a")].map((a) => [decodeURIComponent(a.hash.slice(1)), a]));
+  const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { links.forEach((a) => a.removeAttribute("aria-current")); links.get(e.target.id)?.setAttribute("aria-current", "true"); } }), { rootMargin: "-15% 0px -70%" });
+  document.querySelectorAll("#content h2[id],#content h3[id]").forEach((h) => io.observe(h));
+})();
+</script>
+</body>
+</html>
