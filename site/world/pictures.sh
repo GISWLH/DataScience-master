@@ -7,12 +7,12 @@ cd "$(dirname "$0")"
 PY=${PYTHON:-python3}; OUT=${FRAMES:-$(mktemp -d)}; TO=../../assets/readme; mkdir -p "$TO/books" ../art "$OUT"
 [ $# -gt 0 ] || set -- house hero eigen kernel descent attention rooms shelves
 frames() { case $1 in house) echo 182;; hero) echo 210;; eigen) echo 72;; kernel) echo 84;; descent) echo 96;; attention) echo 78;; esac; }
-rows="1-1 2-1 2-2 2-3 3-1 3-2 4-1 4-2 4-3 4-4 5-1 5-2 6-1 7-1"
+rows=$($PY -c 'import json; s=json.load(open("books.json"))["shelves"]; print(" ".join(f"{n}-{r}" for n,b in enumerate(s,1) for r in range(1,len(b)//4+1)))')
 jobs() {
   for name in "$@"; do
     case $name in
       rooms) echo "banner-1 banner-2 banner-3 banner-4 banner-5 banner-6 banner-7 heading-1 heading-2"; echo "stage-1 stage-2 stage-3 stage-4 stage-5 stage-6 stage-7"; echo "art-1 art-2 art-3 art-4 art-5 art-6 art-7 plain-hero";;
-      shelves) printf 'shelf-%s ' $rows; echo;;
+      shelves) for r in $rows; do echo "shelf-$r"; done;;
       *) n=$(frames "$name"); for m in "" :m; do echo "$name$m:still"; a=0; while [ $a -lt "$n" ]; do echo "$name$m:$a-$((a + 42))"; a=$((a + 42)); done; done;;
     esac
   done

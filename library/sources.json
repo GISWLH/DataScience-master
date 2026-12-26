@@ -1,35 +1,848 @@
 [
-  {"topic": "math", "file": "mathematics-for-machine-learning.pdf", "title": "Mathematics for Machine Learning", "url": "https://mml-book.github.io/book/mml-book.pdf"},
-  {"topic": "math", "file": "applied-linear-algebra-vmls.pdf", "title": "Introduction to Applied Linear Algebra", "url": "https://web.stanford.edu/~boyd/vmls/vmls.pdf"},
-  {"topic": "math", "file": "convex-optimization.pdf", "title": "Convex Optimization", "url": "https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf"},
-  {"topic": "ml", "file": "pattern-recognition-and-machine-learning.pdf", "title": "Pattern Recognition and Machine Learning", "url": "https://www.microsoft.com/en-us/research/uploads/prod/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf"},
-  {"topic": "ml", "file": "cs229-notes.pdf", "title": "CS229 Lecture Notes", "url": "https://cs229.stanford.edu/main_notes.pdf"},
-  {"topic": "dl", "file": "d2l-zh-pytorch.pdf", "title": "动手学深度学习（PyTorch 版）", "url": "https://zh-v2.d2l.ai/d2l-zh-pytorch.pdf"},
-  {"topic": "dl", "file": "little-book-of-deep-learning.pdf", "title": "The Little Book of Deep Learning", "url": "https://fleuret.org/public/lbdl.pdf"},
-  {"topic": "dl", "file": "attention-is-all-you-need.pdf", "title": "Attention Is All You Need", "url": "https://arxiv.org/pdf/1706.03762"},
-  {"topic": "dl", "file": "resnet.pdf", "title": "Deep Residual Learning for Image Recognition", "url": "https://arxiv.org/pdf/1512.03385"},
-  {"topic": "dl", "file": "ddpm.pdf", "title": "Denoising Diffusion Probabilistic Models", "url": "https://arxiv.org/pdf/2006.11239"},
-  {"topic": "llm", "file": "llmbook-zh.pdf", "title": "大语言模型（赵鑫等）", "url": "https://llmbook-zh.github.io/LLMBook.pdf"},
-  {"topic": "llm", "file": "bert.pdf", "title": "BERT", "url": "https://arxiv.org/pdf/1810.04805"},
-  {"topic": "llm", "file": "gpt-3.pdf", "title": "Language Models are Few-Shot Learners", "url": "https://arxiv.org/pdf/2005.14165"},
-  {"topic": "llm", "file": "instructgpt.pdf", "title": "Training language models to follow instructions with human feedback", "url": "https://arxiv.org/pdf/2203.02155"},
-  {"topic": "llm", "file": "lora.pdf", "title": "LoRA", "url": "https://arxiv.org/pdf/2106.09685"},
-  {"topic": "llm", "file": "gpt-4-technical-report.pdf", "title": "GPT-4 Technical Report", "url": "https://arxiv.org/pdf/2303.08774"},
-  {"topic": "llm", "file": "llama-3.pdf", "title": "The Llama 3 Herd of Models", "url": "https://arxiv.org/pdf/2407.21783"},
-  {"topic": "llm", "file": "deepseek-r1.pdf", "title": "DeepSeek-R1", "url": "https://arxiv.org/pdf/2501.12948"},
-  {"topic": "llm", "file": "deepseek-v4.pdf", "title": "DeepSeek-V4", "url": "https://arxiv.org/pdf/2606.19348"},
-  {"topic": "llm", "file": "qwen3.pdf", "title": "Qwen3 Technical Report", "url": "https://arxiv.org/pdf/2505.09388"},
-  {"topic": "llm", "file": "kimi-k3.pdf", "title": "Kimi K3: Open Frontier Intelligence", "url": "https://arxiv.org/pdf/2607.24653"},
-  {"topic": "agents", "file": "openai-practical-guide-to-building-agents.pdf", "title": "OpenAI: A practical guide to building agents", "url": "https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf"},
-  {"topic": "agents", "file": "openai-identifying-and-scaling-ai-use-cases.pdf", "title": "OpenAI: Identifying and scaling AI use cases", "url": "https://cdn.openai.com/business-guides-and-resources/identifying-and-scaling-ai-use-cases.pdf"},
-  {"topic": "agents", "file": "openai-ai-in-the-enterprise.pdf", "title": "OpenAI: AI in the Enterprise", "url": "https://cdn.openai.com/business-guides-and-resources/ai-in-the-enterprise.pdf"},
-  {"topic": "agents", "file": "openai-leaders-guide-to-agents.pdf", "title": "OpenAI: A business leader's guide to working with agents", "url": "https://cdn.openai.com/business-guides-and-resources/a-business-leaders-guide-to-working-with-agents.pdf"},
-  {"topic": "cloud", "file": "nist-sp-800-146.pdf", "title": "NIST SP 800-146: Cloud Computing Synopsis and Recommendations", "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-146.pdf"},
-  {"topic": "cloud", "file": "above-the-clouds.pdf", "title": "Above the Clouds: A Berkeley View of Cloud Computing", "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2009/EECS-2009-28.pdf"},
-  {"topic": "cloud", "file": "cloud-programming-simplified.pdf", "title": "Cloud Programming Simplified", "url": "https://arxiv.org/pdf/1902.03383"},
-  {"topic": "cloud", "file": "sky-computing.pdf", "title": "From Cloud Computing to Sky Computing", "url": "https://sigops.org/s/conferences/hotos/2021/papers/hotos21-s02-stoica.pdf"},
-  {"topic": "cloud", "file": "dynamo.pdf", "title": "Dynamo: Amazon's Highly Available Key-value Store", "url": "https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf"},
-  {"topic": "cloud", "file": "google-practitioners-guide-to-mlops.pdf", "title": "Google Cloud: Practitioners Guide to MLOps", "url": "https://services.google.com/fh/files/misc/practitioners_guide_to_mlops_whitepaper.pdf"},
-  {"topic": "cloud", "file": "aws-machine-learning-lens.pdf", "title": "AWS: Machine Learning Lens", "url": "https://docs.aws.amazon.com/pdfs/wellarchitected/latest/machine-learning-lens/wellarchitected-machine-learning-lens.pdf"},
-  {"topic": "research", "file": "how-to-read-a-paper.pdf", "title": "How to Read a Paper", "url": "http://ccr.sigcomm.org/online/files/p83-keshavA.pdf"}
+  {
+    "topic": "math",
+    "file": "mathematics-for-machine-learning.pdf",
+    "title": "Mathematics for Machine Learning",
+    "url": "https://mml-book.github.io/book/mml-book.pdf"
+  },
+  {
+    "topic": "math",
+    "file": "applied-linear-algebra-vmls.pdf",
+    "title": "Introduction to Applied Linear Algebra",
+    "url": "https://web.stanford.edu/~boyd/vmls/vmls.pdf"
+  },
+  {
+    "topic": "math",
+    "file": "convex-optimization.pdf",
+    "title": "Convex Optimization",
+    "url": "https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf"
+  },
+  {
+    "topic": "math",
+    "file": "matrix-cookbook.pdf",
+    "title": "The Matrix Cookbook",
+    "url": "https://www.math.uwaterloo.ca/~hwolkowi/matrixcookbook.pdf"
+  },
+  {
+    "topic": "math",
+    "file": "matrix-calculus-for-dl.pdf",
+    "title": "The Matrix Calculus You Need For Deep Learning",
+    "url": "https://arxiv.org/pdf/1802.01528"
+  },
+  {
+    "topic": "math",
+    "file": "information-theory-mackay.pdf",
+    "title": "Information Theory, Inference, and Learning Algorithms",
+    "url": "https://www.inference.org.uk/itprnn/book.pdf"
+  },
+  {
+    "topic": "math",
+    "file": "probability-grinstead-snell.pdf",
+    "title": "Introduction to Probability (Grinstead & Snell)",
+    "url": "https://math.dartmouth.edu/~prob/prob/prob.pdf"
+  },
+  {
+    "topic": "math",
+    "file": "computational-optimal-transport.pdf",
+    "title": "Computational Optimal Transport",
+    "url": "https://arxiv.org/pdf/1803.00567"
+  },
+  {
+    "topic": "math",
+    "file": "math-of-deep-learning.pdf",
+    "title": "The Modern Mathematics of Deep Learning",
+    "url": "https://arxiv.org/pdf/2112.14364"
+  },
+  {
+    "topic": "math",
+    "file": "cs229-linalg-review.pdf",
+    "title": "Stanford CS229 Linear Algebra Review",
+    "url": "https://cs229.stanford.edu/section/cs229-linalg.pdf"
+  },
+  {
+    "topic": "math",
+    "file": "cs229-prob-review.pdf",
+    "title": "Stanford CS229 Probability Theory Review",
+    "url": "https://cs229.stanford.edu/section/cs229-prob.pdf"
+  },
+  {
+    "topic": "code",
+    "file": "think-dsp.pdf",
+    "title": "Think DSP: Digital Signal Processing in Python",
+    "url": "https://greenteapress.com/thinkdsp/thinkdsp.pdf"
+  },
+  {
+    "topic": "code",
+    "file": "matplotlib-cheatsheet-1.pdf",
+    "title": "Matplotlib Cheatsheet (1)",
+    "url": "https://matplotlib.org/cheatsheets/cheatsheets.pdf"
+  },
+  {
+    "topic": "code",
+    "file": "polars-guide.pdf",
+    "title": "TorchGeo: Deep Learning with Geospatial Data",
+    "url": "https://arxiv.org/pdf/2111.08872"
+  },
+  {
+    "topic": "ml",
+    "file": "pattern-recognition-and-machine-learning.pdf",
+    "title": "Pattern Recognition and Machine Learning",
+    "url": "https://www.microsoft.com/en-us/research/uploads/prod/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf"
+  },
+  {
+    "topic": "ml",
+    "file": "cs229-notes.pdf",
+    "title": "CS229 Lecture Notes",
+    "url": "https://cs229.stanford.edu/main_notes.pdf"
+  },
+  {
+    "topic": "ml",
+    "file": "xgboost.pdf",
+    "title": "XGBoost: A Scalable Tree Boosting System",
+    "url": "https://arxiv.org/pdf/1603.02754"
+  },
+  {
+    "topic": "ml",
+    "file": "shap.pdf",
+    "title": "SHAP: A Unified Approach to Interpreting Model Predictions",
+    "url": "https://arxiv.org/pdf/1705.07874"
+  },
+  {
+    "topic": "ml",
+    "file": "umap.pdf",
+    "title": "UMAP: Uniform Manifold Approximation and Projection",
+    "url": "https://arxiv.org/pdf/1802.03426"
+  },
+  {
+    "topic": "ml",
+    "file": "tabnet.pdf",
+    "title": "TabNet: Attentive Interpretable Tabular Learning",
+    "url": "https://arxiv.org/pdf/1908.07442"
+  },
+  {
+    "topic": "ml",
+    "file": "ft-transformer.pdf",
+    "title": "Revisiting Deep Learning Models for Tabular Data (FT-Transformer)",
+    "url": "https://arxiv.org/pdf/2106.11959"
+  },
+  {
+    "topic": "ml",
+    "file": "trees-vs-dl-tabular.pdf",
+    "title": "Why Do Tree-Based Models Still Outperform DL on Tabular Data?",
+    "url": "https://arxiv.org/pdf/2207.08815"
+  },
+  {
+    "topic": "ml",
+    "file": "tabpfn.pdf",
+    "title": "TabPFN: A Transformer That Solves Small Tabular Classification Problems",
+    "url": "https://arxiv.org/pdf/2207.01848"
+  },
+  {
+    "topic": "ml",
+    "file": "conformal-prediction-intro.pdf",
+    "title": "A Gentle Introduction to Conformal Prediction",
+    "url": "https://arxiv.org/pdf/2107.07511"
+  },
+  {
+    "topic": "ml",
+    "file": "gpml.pdf",
+    "title": "Gaussian Processes for Machine Learning",
+    "url": "https://gaussianprocess.org/gpml/chapters/RW.pdf"
+  },
+  {
+    "topic": "ml",
+    "file": "causal-what-if.pdf",
+    "title": "Causal Inference: What If",
+    "url": "https://static1.squarespace.com/static/675db8b0dd37046447128f5f/t/677676888e31cc50c2c33877/1735816881944/hernanrobins_WhatIf_2jan25.pdf"
+  },
+  {
+    "topic": "dl",
+    "file": "d2l-zh-pytorch.pdf",
+    "title": "动手学深度学习（PyTorch 版）",
+    "url": "https://zh-v2.d2l.ai/d2l-zh-pytorch.pdf"
+  },
+  {
+    "topic": "dl",
+    "file": "little-book-of-deep-learning.pdf",
+    "title": "The Little Book of Deep Learning",
+    "url": "https://fleuret.org/public/lbdl.pdf"
+  },
+  {
+    "topic": "dl",
+    "file": "differentiable-wonderland.pdf",
+    "title": "Alice's Adventures in a Differentiable Wonderland",
+    "url": "https://arxiv.org/pdf/2404.17625"
+  },
+  {
+    "topic": "dl",
+    "file": "geometric-deep-learning.pdf",
+    "title": "Geometric Deep Learning: Grids, Groups, Graphs, Geodesics, and Gauges",
+    "url": "https://arxiv.org/pdf/2104.13478"
+  },
+  {
+    "topic": "dl",
+    "file": "attention-is-all-you-need.pdf",
+    "title": "Attention Is All You Need",
+    "url": "https://arxiv.org/pdf/1706.03762"
+  },
+  {
+    "topic": "dl",
+    "file": "resnet.pdf",
+    "title": "Deep Residual Learning for Image Recognition",
+    "url": "https://arxiv.org/pdf/1512.03385"
+  },
+  {
+    "topic": "dl",
+    "file": "unet.pdf",
+    "title": "U-Net: Convolutional Networks for Biomedical Image Segmentation",
+    "url": "https://arxiv.org/pdf/1505.04597"
+  },
+  {
+    "topic": "dl",
+    "file": "adam.pdf",
+    "title": "Adam: A Method for Stochastic Optimization",
+    "url": "https://arxiv.org/pdf/1412.6980"
+  },
+  {
+    "topic": "dl",
+    "file": "batchnorm.pdf",
+    "title": "Batch Normalization",
+    "url": "https://arxiv.org/pdf/1502.03167"
+  },
+  {
+    "topic": "dl",
+    "file": "gans.pdf",
+    "title": "Generative Adversarial Networks",
+    "url": "https://arxiv.org/pdf/1406.2661"
+  },
+  {
+    "topic": "dl",
+    "file": "ddpm.pdf",
+    "title": "Denoising Diffusion Probabilistic Models",
+    "url": "https://arxiv.org/pdf/2006.11239"
+  },
+  {
+    "topic": "dl",
+    "file": "vit.pdf",
+    "title": "An Image is Worth 16x16 Words (ViT)",
+    "url": "https://arxiv.org/pdf/2010.11929"
+  },
+  {
+    "topic": "dl",
+    "file": "swin-v2.pdf",
+    "title": "Swin Transformer V2",
+    "url": "https://arxiv.org/pdf/2111.14858"
+  },
+  {
+    "topic": "dl",
+    "file": "mae.pdf",
+    "title": "Masked Autoencoders Are Scalable Vision Learners (MAE)",
+    "url": "https://arxiv.org/pdf/2111.06377"
+  },
+  {
+    "topic": "dl",
+    "file": "dino.pdf",
+    "title": "DINO: Emerging Properties in Self-Supervised Vision Transformers",
+    "url": "https://arxiv.org/pdf/2104.14294"
+  },
+  {
+    "topic": "dl",
+    "file": "sam.pdf",
+    "title": "Segment Anything (SAM)",
+    "url": "https://arxiv.org/pdf/2304.02643"
+  },
+  {
+    "topic": "dl",
+    "file": "sam2.pdf",
+    "title": "SAM 2: Segment Anything in Images and Videos",
+    "url": "https://arxiv.org/pdf/2408.00714"
+  },
+  {
+    "topic": "dl",
+    "file": "segformer.pdf",
+    "title": "SegFormer",
+    "url": "https://arxiv.org/pdf/2105.15203"
+  },
+  {
+    "topic": "dl",
+    "file": "mask2former.pdf",
+    "title": "Mask2Former",
+    "url": "https://arxiv.org/pdf/2112.01527"
+  },
+  {
+    "topic": "dl",
+    "file": "grounding-dino.pdf",
+    "title": "Grounding DINO",
+    "url": "https://arxiv.org/pdf/2303.05499"
+  },
+  {
+    "topic": "dl",
+    "file": "rt-detr.pdf",
+    "title": "RT-DETR",
+    "url": "https://arxiv.org/pdf/2304.08069"
+  },
+  {
+    "topic": "dl",
+    "file": "rope-roformer.pdf",
+    "title": "RoFormer (RoPE)",
+    "url": "https://arxiv.org/pdf/2104.09864"
+  },
+  {
+    "topic": "dl",
+    "file": "alibi.pdf",
+    "title": "ALiBi: Train Short, Test Long",
+    "url": "https://arxiv.org/pdf/2108.12409"
+  },
+  {
+    "topic": "dl",
+    "file": "rmsnorm.pdf",
+    "title": "Root Mean Square Layer Normalization (RMSNorm)",
+    "url": "https://arxiv.org/pdf/1910.07467"
+  },
+  {
+    "topic": "dl",
+    "file": "swiglu.pdf",
+    "title": "GLU Variants Improve Transformer (SwiGLU)",
+    "url": "https://arxiv.org/pdf/2002.05202"
+  },
+  {
+    "topic": "dl",
+    "file": "flashattention.pdf",
+    "title": "FlashAttention",
+    "url": "https://arxiv.org/pdf/2205.14135"
+  },
+  {
+    "topic": "dl",
+    "file": "flashattention-2.pdf",
+    "title": "FlashAttention-2",
+    "url": "https://arxiv.org/pdf/2307.08691"
+  },
+  {
+    "topic": "dl",
+    "file": "flashattention-3.pdf",
+    "title": "FlashAttention-3",
+    "url": "https://arxiv.org/pdf/2407.08608"
+  },
+  {
+    "topic": "dl",
+    "file": "gqa.pdf",
+    "title": "GQA: Grouped-Query Attention",
+    "url": "https://arxiv.org/pdf/2305.13245"
+  },
+  {
+    "topic": "dl",
+    "file": "differential-transformer.pdf",
+    "title": "Differential Transformer",
+    "url": "https://arxiv.org/pdf/2410.05258"
+  },
+  {
+    "topic": "dl",
+    "file": "native-sparse-attention.pdf",
+    "title": "Native Sparse Attention (NSA)",
+    "url": "https://arxiv.org/pdf/2502.11089"
+  },
+  {
+    "topic": "dl",
+    "file": "ring-attention.pdf",
+    "title": "Ring Attention",
+    "url": "https://arxiv.org/pdf/2310.01889"
+  },
+  {
+    "topic": "dl",
+    "file": "s4.pdf",
+    "title": "S4: Efficiently Modeling Long Sequences with Structured State Spaces",
+    "url": "https://arxiv.org/pdf/2111.00396"
+  },
+  {
+    "topic": "dl",
+    "file": "retnet.pdf",
+    "title": "RetNet: Retentive Network",
+    "url": "https://arxiv.org/pdf/2307.08621"
+  },
+  {
+    "topic": "dl",
+    "file": "xlstm.pdf",
+    "title": "xLSTM: Extended Long Short-Term Memory",
+    "url": "https://arxiv.org/pdf/2405.04517"
+  },
+  {
+    "topic": "dl",
+    "file": "gated-deltanet.pdf",
+    "title": "Gated DeltaNet",
+    "url": "https://arxiv.org/pdf/2412.06464"
+  },
+  {
+    "topic": "dl",
+    "file": "griffin-hawk.pdf",
+    "title": "Griffin: Mixing Gated Linear Recurrences with Local Attention",
+    "url": "https://arxiv.org/pdf/2402.19427"
+  },
+  {
+    "topic": "dl",
+    "file": "jamba.pdf",
+    "title": "Jamba: A Hybrid Transformer-Mamba Language Model",
+    "url": "https://arxiv.org/pdf/2403.17887"
+  },
+  {
+    "topic": "dl",
+    "file": "titans.pdf",
+    "title": "Titans: Learning to Memorize at Test Time",
+    "url": "https://arxiv.org/pdf/2501.00663"
+  },
+  {
+    "topic": "dl",
+    "file": "switch-transformer.pdf",
+    "title": "Switch Transformer",
+    "url": "https://arxiv.org/pdf/2101.03961"
+  },
+  {
+    "topic": "dl",
+    "file": "deepseekmoe.pdf",
+    "title": "DeepSeekMoE",
+    "url": "https://arxiv.org/pdf/2401.06066"
+  },
+  {
+    "topic": "dl",
+    "file": "dit.pdf",
+    "title": "Scalable Diffusion Models with Transformers (DiT)",
+    "url": "https://arxiv.org/pdf/2212.09748"
+  },
+  {
+    "topic": "dl",
+    "file": "flow-matching.pdf",
+    "title": "Flow Matching for Generative Modeling",
+    "url": "https://arxiv.org/pdf/2210.02747"
+  },
+  {
+    "topic": "dl",
+    "file": "sd3.pdf",
+    "title": "Scaling Rectified Flow Transformers (SD3)",
+    "url": "https://arxiv.org/pdf/2403.03206"
+  },
+  {
+    "topic": "dl",
+    "file": "patchtst.pdf",
+    "title": "PatchTST",
+    "url": "https://arxiv.org/pdf/2211.14730"
+  },
+  {
+    "topic": "dl",
+    "file": "itransformer.pdf",
+    "title": "iTransformer",
+    "url": "https://arxiv.org/pdf/2310.06625"
+  },
+  {
+    "topic": "dl",
+    "file": "depth-anything-v2.pdf",
+    "title": "Depth Anything V2",
+    "url": "https://arxiv.org/pdf/2406.09414"
+  },
+  {
+    "topic": "dl",
+    "file": "vggt.pdf",
+    "title": "VGGT: Visual Geometry Grounded Transformer",
+    "url": "https://arxiv.org/pdf/2503.11651"
+  },
+  {
+    "topic": "llm",
+    "file": "llmbook-zh.pdf",
+    "title": "大语言模型（赵鑫等）",
+    "url": "https://llmbook-zh.github.io/LLMBook.pdf"
+  },
+  {
+    "topic": "llm",
+    "file": "llm-survey.pdf",
+    "title": "A Survey of Large Language Models",
+    "url": "https://arxiv.org/pdf/2303.18223"
+  },
+  {
+    "topic": "llm",
+    "file": "bert.pdf",
+    "title": "BERT",
+    "url": "https://arxiv.org/pdf/1810.04805"
+  },
+  {
+    "topic": "llm",
+    "file": "scaling-laws.pdf",
+    "title": "Scaling Laws for Neural Language Models",
+    "url": "https://arxiv.org/pdf/2001.08361"
+  },
+  {
+    "topic": "llm",
+    "file": "gpt-3.pdf",
+    "title": "Language Models are Few-Shot Learners (GPT-3)",
+    "url": "https://arxiv.org/pdf/2005.14165"
+  },
+  {
+    "topic": "llm",
+    "file": "chinchilla.pdf",
+    "title": "Training Compute-Optimal LLMs (Chinchilla)",
+    "url": "https://arxiv.org/pdf/2203.15556"
+  },
+  {
+    "topic": "llm",
+    "file": "instructgpt.pdf",
+    "title": "InstructGPT",
+    "url": "https://arxiv.org/pdf/2203.02155"
+  },
+  {
+    "topic": "llm",
+    "file": "constitutional-ai.pdf",
+    "title": "Constitutional AI",
+    "url": "https://arxiv.org/pdf/2212.08073"
+  },
+  {
+    "topic": "llm",
+    "file": "lora.pdf",
+    "title": "LoRA",
+    "url": "https://arxiv.org/pdf/2106.09685"
+  },
+  {
+    "topic": "llm",
+    "file": "rag.pdf",
+    "title": "Retrieval-Augmented Generation",
+    "url": "https://arxiv.org/pdf/2005.11401"
+  },
+  {
+    "topic": "llm",
+    "file": "rag-survey.pdf",
+    "title": "RAG for Large Language Models: A Survey",
+    "url": "https://arxiv.org/pdf/2312.10997"
+  },
+  {
+    "topic": "llm",
+    "file": "simpo.pdf",
+    "title": "SimPO",
+    "url": "https://arxiv.org/pdf/2405.14831"
+  },
+  {
+    "topic": "llm",
+    "file": "kto.pdf",
+    "title": "KTO",
+    "url": "https://arxiv.org/pdf/2402.01306"
+  },
+  {
+    "topic": "llm",
+    "file": "orpo.pdf",
+    "title": "ORPO",
+    "url": "https://arxiv.org/pdf/2403.07691"
+  },
+  {
+    "topic": "llm",
+    "file": "deepseekmath-grpo.pdf",
+    "title": "DeepSeekMath (GRPO)",
+    "url": "https://arxiv.org/pdf/2402.03300"
+  },
+  {
+    "topic": "llm",
+    "file": "s1-test-time-scaling.pdf",
+    "title": "s1: Simple Test-Time Scaling",
+    "url": "https://arxiv.org/pdf/2501.19393"
+  },
+  {
+    "topic": "llm",
+    "file": "gpt-4-technical-report.pdf",
+    "title": "GPT-4 Technical Report",
+    "url": "https://arxiv.org/pdf/2303.08774"
+  },
+  {
+    "topic": "llm",
+    "file": "llama-3.pdf",
+    "title": "The Llama 3 Herd of Models",
+    "url": "https://arxiv.org/pdf/2407.21783"
+  },
+  {
+    "topic": "llm",
+    "file": "deepseek-v2.pdf",
+    "title": "DeepSeek-V2",
+    "url": "https://arxiv.org/pdf/2405.04434"
+  },
+  {
+    "topic": "llm",
+    "file": "deepseek-v3.pdf",
+    "title": "DeepSeek-V3 Technical Report",
+    "url": "https://arxiv.org/pdf/2412.19437"
+  },
+  {
+    "topic": "llm",
+    "file": "deepseek-r1.pdf",
+    "title": "DeepSeek-R1",
+    "url": "https://arxiv.org/pdf/2501.12948"
+  },
+  {
+    "topic": "llm",
+    "file": "deepseek-v4.pdf",
+    "title": "DeepSeek-V4",
+    "url": "https://arxiv.org/pdf/2606.19348"
+  },
+  {
+    "topic": "llm",
+    "file": "qwen3.pdf",
+    "title": "Qwen3 Technical Report",
+    "url": "https://arxiv.org/pdf/2505.09388"
+  },
+  {
+    "topic": "llm",
+    "file": "kimi-k3.pdf",
+    "title": "Kimi K3: Open Frontier Intelligence",
+    "url": "https://arxiv.org/pdf/2607.24653"
+  },
+  {
+    "topic": "llm",
+    "file": "gemma3.pdf",
+    "title": "Gemma 3 Technical Report",
+    "url": "https://arxiv.org/pdf/2503.19786"
+  },
+  {
+    "topic": "llm",
+    "file": "llada.pdf",
+    "title": "LLaDA: Large Language Diffusion Models",
+    "url": "https://arxiv.org/pdf/2502.09992"
+  },
+  {
+    "topic": "agents",
+    "file": "openai-practical-guide-to-building-agents.pdf",
+    "title": "OpenAI: A practical guide to building agents",
+    "url": "https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf"
+  },
+  {
+    "topic": "agents",
+    "file": "openai-identifying-and-scaling-ai-use-cases.pdf",
+    "title": "OpenAI: Identifying and scaling AI use cases",
+    "url": "https://cdn.openai.com/business-guides-and-resources/identifying-and-scaling-ai-use-cases.pdf"
+  },
+  {
+    "topic": "agents",
+    "file": "openai-ai-in-the-enterprise.pdf",
+    "title": "OpenAI: AI in the Enterprise",
+    "url": "https://cdn.openai.com/business-guides-and-resources/ai-in-the-enterprise.pdf"
+  },
+  {
+    "topic": "agents",
+    "file": "openai-leaders-guide-to-agents.pdf",
+    "title": "OpenAI: A business leader's guide to working with agents",
+    "url": "https://cdn.openai.com/business-guides-and-resources/a-business-leaders-guide-to-working-with-agents.pdf"
+  },
+  {
+    "topic": "agents",
+    "file": "toolformer.pdf",
+    "title": "Toolformer",
+    "url": "https://arxiv.org/pdf/2302.04761"
+  },
+  {
+    "topic": "agents",
+    "file": "reflexion.pdf",
+    "title": "Reflexion",
+    "url": "https://arxiv.org/pdf/2304.05128"
+  },
+  {
+    "topic": "agents",
+    "file": "generative-agents.pdf",
+    "title": "Generative Agents",
+    "url": "https://arxiv.org/pdf/2304.03442"
+  },
+  {
+    "topic": "agents",
+    "file": "swe-agent.pdf",
+    "title": "SWE-agent",
+    "url": "https://arxiv.org/pdf/2405.15793"
+  },
+  {
+    "topic": "agents",
+    "file": "openhands.pdf",
+    "title": "OpenHands",
+    "url": "https://arxiv.org/pdf/2407.16741"
+  },
+  {
+    "topic": "agents",
+    "file": "osworld.pdf",
+    "title": "OSWorld",
+    "url": "https://arxiv.org/pdf/2404.07972"
+  },
+  {
+    "topic": "agents",
+    "file": "gaia.pdf",
+    "title": "GAIA Benchmark",
+    "url": "https://arxiv.org/pdf/2311.12983"
+  },
+  {
+    "topic": "agents",
+    "file": "tau-bench.pdf",
+    "title": "tau-bench",
+    "url": "https://arxiv.org/pdf/2406.12045"
+  },
+  {
+    "topic": "cloud",
+    "file": "nist-sp-800-146.pdf",
+    "title": "NIST SP 800-146: Cloud Computing Synopsis and Recommendations",
+    "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-146.pdf"
+  },
+  {
+    "topic": "cloud",
+    "file": "above-the-clouds.pdf",
+    "title": "Above the Clouds: A Berkeley View of Cloud Computing",
+    "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2009/EECS-2009-28.pdf"
+  },
+  {
+    "topic": "cloud",
+    "file": "cloud-programming-simplified.pdf",
+    "title": "Cloud Programming Simplified",
+    "url": "https://arxiv.org/pdf/1902.03383"
+  },
+  {
+    "topic": "cloud",
+    "file": "sky-computing.pdf",
+    "title": "From Cloud Computing to Sky Computing",
+    "url": "https://sigops.org/s/conferences/hotos/2021/papers/hotos21-s02-stoica.pdf"
+  },
+  {
+    "topic": "cloud",
+    "file": "dynamo.pdf",
+    "title": "Dynamo: Amazon's Highly Available Key-value Store",
+    "url": "https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf"
+  },
+  {
+    "topic": "cloud",
+    "file": "google-practitioners-guide-to-mlops.pdf",
+    "title": "Google Cloud: Practitioners Guide to MLOps",
+    "url": "https://services.google.com/fh/files/misc/practitioners_guide_to_mlops_whitepaper.pdf"
+  },
+  {
+    "topic": "cloud",
+    "file": "aws-machine-learning-lens.pdf",
+    "title": "AWS: Machine Learning Lens",
+    "url": "https://docs.aws.amazon.com/pdfs/wellarchitected/latest/machine-learning-lens/wellarchitected-machine-learning-lens.pdf"
+  },
+  {
+    "topic": "cloud",
+    "file": "zero-memory-opt.pdf",
+    "title": "ZeRO: Memory Optimizations Toward Training Trillion Parameter Models",
+    "url": "https://arxiv.org/pdf/1910.02054"
+  },
+  {
+    "topic": "cloud",
+    "file": "sglang.pdf",
+    "title": "SGLang: Efficient Execution of Structured Language Model Programs",
+    "url": "https://arxiv.org/pdf/2312.07104"
+  },
+  {
+    "topic": "cloud",
+    "file": "distserve.pdf",
+    "title": "DistServe: Disaggregating Prefill and Decoding",
+    "url": "https://arxiv.org/pdf/2406.03838"
+  },
+  {
+    "topic": "cloud",
+    "file": "mooncake.pdf",
+    "title": "Mooncake: KVCache-centric Disaggregated Architecture",
+    "url": "https://arxiv.org/pdf/2407.00079"
+  },
+  {
+    "topic": "cloud",
+    "file": "gptq.pdf",
+    "title": "GPTQ: Accurate Post-Training Quantization",
+    "url": "https://arxiv.org/pdf/2210.17323"
+  },
+  {
+    "topic": "cloud",
+    "file": "awq.pdf",
+    "title": "AWQ: Activation-aware Weight Quantization",
+    "url": "https://arxiv.org/pdf/2306.00978"
+  },
+  {
+    "topic": "cloud",
+    "file": "bitnet-158.pdf",
+    "title": "The Era of 1-bit LLMs (BitNet b1.58)",
+    "url": "https://arxiv.org/pdf/2402.17764"
+  },
+  {
+    "topic": "cloud",
+    "file": "medusa.pdf",
+    "title": "Medusa: Simple LLM Inference Acceleration",
+    "url": "https://arxiv.org/pdf/2401.10774"
+  },
+  {
+    "topic": "cloud",
+    "file": "eagle.pdf",
+    "title": "EAGLE: Speculative Sampling Requires Rethinking Feature Uncertainty",
+    "url": "https://arxiv.org/pdf/2401.15077"
+  },
+  {
+    "topic": "research",
+    "file": "how-to-read-a-paper.pdf",
+    "title": "How to Read a Paper",
+    "url": "http://ccr.sigcomm.org/online/files/p83-keshavA.pdf"
+  },
+  {
+    "topic": "research",
+    "file": "ssl-cookbook.pdf",
+    "title": "A Cookbook of Self-Supervised Learning",
+    "url": "https://arxiv.org/pdf/2304.12210"
+  },
+  {
+    "topic": "research",
+    "file": "pangu-weather.pdf",
+    "title": "Pangu-Weather (preprint)",
+    "url": "https://arxiv.org/pdf/2211.02556"
+  },
+  {
+    "topic": "research",
+    "file": "fourcastnet.pdf",
+    "title": "FourCastNet",
+    "url": "https://arxiv.org/pdf/2202.11214"
+  },
+  {
+    "topic": "research",
+    "file": "climax.pdf",
+    "title": "ClimaX: A Foundation Model for Weather and Climate",
+    "url": "https://arxiv.org/pdf/2301.10343"
+  },
+  {
+    "topic": "research",
+    "file": "aurora.pdf",
+    "title": "Aurora: A Foundation Model for the Earth System",
+    "url": "https://arxiv.org/pdf/2405.13063"
+  },
+  {
+    "topic": "research",
+    "file": "gencast.pdf",
+    "title": "GenCast: Diffusion-based ensemble forecasting",
+    "url": "https://arxiv.org/pdf/2412.15863"
+  },
+  {
+    "topic": "research",
+    "file": "prithvi-wxc.pdf",
+    "title": "Prithvi WxC: Foundation Model for Weather and Climate",
+    "url": "https://arxiv.org/pdf/2411.05420"
+  },
+  {
+    "topic": "research",
+    "file": "alphaearth.pdf",
+    "title": "AlphaEarth Foundations",
+    "url": "https://arxiv.org/pdf/2507.22291"
+  },
+  {
+    "topic": "research",
+    "file": "fno.pdf",
+    "title": "Fourier Neural Operator (FNO)",
+    "url": "https://arxiv.org/pdf/2010.08895"
+  },
+  {
+    "topic": "research",
+    "file": "dreamerv3.pdf",
+    "title": "DreamerV3",
+    "url": "https://arxiv.org/pdf/2301.04104"
+  },
+  {
+    "topic": "research",
+    "file": "openvla.pdf",
+    "title": "OpenVLA",
+    "url": "https://arxiv.org/pdf/2406.09246"
+  },
+  {
+    "topic": "research",
+    "file": "pi0.pdf",
+    "title": "pi0: A Vision-Language-Action Flow Model",
+    "url": "https://arxiv.org/pdf/2410.24164"
+  }
 ]

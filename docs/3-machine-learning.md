@@ -20,6 +20,8 @@
   - [综述与算法总结](#综述与算法总结)
   - [经典算法](#经典算法)
   - [实战](#实战)
+  - [表格深度学习、AutoML 与基础模型](#表格深度学习automl-与基础模型)
+  - [机器学习开源框架与库精选（Python / R）](#机器学习开源框架与库精选python--r)
 
 </details>
 
@@ -41,6 +43,16 @@
 | [Interpretable Machine Learning](https://christophm.github.io/interpretable-ml-book/) | Christoph Molnar | 需要解释模型为什么这样预测 |
 | [南瓜书 PumpkinBook](https://github.com/datawhalechina/pumpkin-book) | Datawhale | 西瓜书公式推不动时 |
 | [XGBoost](https://arxiv.org/abs/1603.02754) | Chen & Guestrin | 表格数据的首选方法，读原论文 |
+| [Gaussian Processes for Machine Learning](https://gaussianprocess.org/gpml/) | Rasmussen & Williams | 高斯过程与核方法经典，官网免费 PDF |
+| [Forecasting: Principles and Practice (3e)](https://otexts.com/fpp3/) | Hyndman & Athanasopoulos | 时间序列预测权威开源教材 |
+| [Causal Inference: What If](https://www.hsph.harvard.edu/miguel-hernan/causal-inference-book/) | Hernán & Robins | 因果推断标准教材（官方免费 PDF） |
+| [Fairness and Machine Learning](https://fairmlbook.org/) | Barocas, Hardt & Narayanan | 算法公平性与可信机器学习开源书 |
+| [Bayesian Methods for Hackers](https://github.com/CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers) | Cameron Davidson-Pilon | 用 PyMC 概率编程学贝叶斯 |
+| [The Effect](https://theeffectbook.net/) | Nick Huntington-Klein | 因果识别与研究设计通俗教材 |
+| [Elements of Causal Inference](https://mitpress.mit.edu/9780262037310/elements-of-causal-inference/) | Peters, Janzing & Schölkopf | 因果发现与结构因果模型经典 |
+| [CMU 10-701 机器学习](https://www.cs.cmu.edu/~mgormley/courses/10701/) | CMU | 研究生级机器学习理论与作业 |
+| [Cornell CS4780 机器学习](https://www.cs.cornell.edu/courses/cs4780/) | Kilian Weinberger | 清晰的推导板书与公开课程 |
+| [Approaching (Almost) Any ML Problem](https://github.com/abhishekkrthakur/approachingalmost) | Abhishek Thakur | Kaggle 竞赛工程实践开源书 |
 
 ## 书籍
 
@@ -246,6 +258,232 @@
 - [Statistical-Learning-Method_Code](https://github.com/Dod-o/Statistical-Learning-Method_Code)
 - [Python3机器学习](https://blog.csdn.net/c406495762/column/info/16415)
 - [含大牛总结的分类模型一般需要调节的参数](https://www.jianshu.com/p/9d2452fc93c2)
+
+### 表格深度学习、AutoML 与基础模型
+- [LightGBM](https://lightgbm.readthedocs.io/)：微软高效直方图梯度提升框架
+- [CatBoost](https://catboost.ai/)：原生支持类别特征的梯度提升树
+- [Optuna](https://optuna.org/)：现代超参数自动优化框架
+- [AutoGluon](https://auto.gluon.ai/)：表格/多模态高性能 AutoML 工具包
+- [FLAML](https://microsoft.github.io/FLAML/)：微软轻量快速 AutoML 库
+- [TabNet (arXiv:1908.07442)](https://arxiv.org/abs/1908.07442)：注意力驱动的表格神经网络
+- [FT-Transformer (arXiv:2106.11959)](https://arxiv.org/abs/2106.11959)：系统评估深度学习在表格数据上的表现
+- [Why Trees Outperform DL on Tabular Data (arXiv:2207.08815)](https://arxiv.org/abs/2207.08815)：树模型与神经网络表格基准对比
+- [TabPFN (arXiv:2207.01848)](https://arxiv.org/abs/2207.01848)：基于上下文学习的表格基础模型
+- [TabPFN-v2 (Nature 2025)](https://www.nature.com/articles/s41586-024-08328-6)：新一代小样本表格基础模型
+- [PyOD 异常检测工具包](https://pyod.readthedocs.io/)：覆盖 50+ 异常检测算法的 Python 库
+- [UMAP (arXiv:1802.03426)](https://arxiv.org/abs/1802.03426)：比 t-SNE 更快保持全局结构的降维
+- [PaCMAP](https://github.com/YingfanWang/PaCMAP)：兼顾局部与全局拓扑的降维方法
+- [SHAP (arXiv:1705.07874)](https://arxiv.org/abs/1705.07874)：Shapley 值可解释性统一框架
+- [LIME](https://github.com/marcotcr/lime)：局部代理可解释性库
+- [MAPIE 共形预测](https://mapie.readthedocs.io/)：提供分布无关不确定性区间
+- [A Gentle Introduction to Conformal Prediction (arXiv:2107.07511)](https://arxiv.org/abs/2107.07511)：共形预测最佳入门综述
+- [PyMC 概率编程](https://www.pymc.io/)：Python 贝叶斯建模与 MCMC
+- [Stan 统计建模平台](https://mc-stan.org/)：哈密顿蒙特卡洛概率推断
+- [GPyTorch](https://gpytorch.ai/)：GPU 加速的可扩展高斯过程
+- [DoWhy](https://www.pywhy.org/dowhy/)：因果推断四步法统一库
+- [EconML](https://econml.azurewebsites.net/)：异质处理效应估计库
+- [DoubleML](https://docs.doubleml.org/)：双重机器学习因果估计
+- [Nixtla StatsForecast](https://nixtlaverse.nixtla.io/statsforecast/)：极速统计时间序列预测
+- [Darts](https://unit8co.github.io/darts/)：统一时间序列预测与异常检测库
+- [sktime](https://www.sktime.net/)：兼容 sklearn 的时序建模框架
+- [imbalanced-learn](https://imbalanced-learn.org/)：类别不平衡重采样与评估工具
+- [cleanlab](https://docs.cleanlab.ai/)：数据中心 AI：自动发现标签错误
+- [fairlearn](https://fairlearn.org/)：微软机器学习公平性评估与缓解
+- [category_encoders](https://contrib.scikit-learn.org/category_encoders/)：15+ 类别特征编码器
+- [Feature-engine](https://feature-engine.trainindata.com/)：sklearn 兼容的特征工程流水线
+- [tsfresh](https://tsfresh.readthedocs.io/)：时间序列自动特征提取库
+- [lifelines](https://lifelines.readthedocs.io/)：Python 生存分析标准库
+- [Yellowbrick](https://www.scikit-yb.org/)：机器学习模型诊断可视化
+- [mlxtend](https://rasbt.github.io/mlxtend/)：Raschka 的集成/关联规则/评估工具
+- [River](https://riverml.xyz/)：在线/流式机器学习库
+- [Evidently AI](https://www.evidentlyai.com/)：数据漂移检测与 ML 质量监控
+
+### 机器学习开源框架与库精选（Python / R）
+- [LightlyTrain](https://github.com/lightly-ai/lightly-train)：Pretrain computer vision models on unlabeled data for indust
+- [Scikit-Image](https://github.com/scikit-image/scikit-image)：A collection of algorithms for image processing in Python.
+- [Scikit-Opt](https://github.com/guofei9987/scikit-opt)：Swarm Intelligence in Python (Genetic Algorithm, Particle Sw
+- [SimpleCV](http://simplecv.org)：An open source computer vision framework that gives access t
+- [Vigranumpy](https://github.com/ukoethe/vigra)：Python bindings for the VIGRA C++ computer vision library.
+- [OpenFace](https://cmusatyalab.github.io/openface)：Free and open source face recognition with deep neural netwo
+- [PCV](https://github.com/jesolem/PCV)：Open source Python module for computer vision. **[Deprecated
+- [face_recognition](https://github.com/ageitgey/face_recognition)：Face recognition library that recognizes and manipulates fac
+- [deepface](https://github.com/serengil/deepface)：A lightweight face recognition and facial attribute analysis
+- [retinaface](https://github.com/serengil/retinaface)：deep learning based cutting-edge facial detector for Python 
+- [dockerface](https://github.com/natanielruiz/dockerface)：Easy to install and use deep learning Faster R-CNN face dete
+- [Detectron](https://github.com/facebookresearch/Detectron)：FAIR's software system that implements state-of-the-art obje
+- [detectron2](https://github.com/facebookresearch/detectron2)：FAIR's next-generation research platform for object detectio
+- [albumentations](https://github.com/albu/albumentations)：А fast and framework agnostic image augmentation library tha
+- [pytessarct](https://github.com/madmaze/pytesseract)：Python-tesseract is an optical character recognition (OCR) t
+- [imutils](https://github.com/jrosebr1/imutils)：A library containing Convenience functions to make basic ima
+- [PyTorchCV](https://github.com/donnyyou/PyTorchCV)：A PyTorch-Based Framework for Deep Learning in Computer Visi
+- [joliGEN](https://github.com/jolibrain/joliGEN)：Generative AI Image Toolset with GANs and Diffusion for Real
+- [Gempix2](https://gempix2.site)：Free production platform for text-to-image generation using 
+- [Self-supervised learning](https://pytorch-lightning-bolts.readthedocs.io/en/latest/self_supervised_models.html)
+- [neural-style-pt](https://github.com/ProGamerGov/neural-style-pt)：A PyTorch implementation of Justin Johnson's neural-style (n
+- [Detecto](https://github.com/alankbi/detecto)：Train and run a computer vision model with 5-10 lines of cod
+- [neural-dream](https://github.com/ProGamerGov/neural-dream)：A PyTorch implementation of DeepDream.
+- [Openpose](https://github.com/CMU-Perceptual-Computing-Lab/openpose)：A real-time multi-person keypoint detection library for body
+- [Deep High-Resolution-Net](https://github.com/leoxiaobin/deep-high-resolution-net.pytorch)：A PyTorch implementation of CVPR2019 paper "Deep High-Resolu
+- [TF-GAN](https://github.com/tensorflow/gan)：TF-GAN is a lightweight library for training and evaluating 
+- [dream-creator](https://github.com/ProGamerGov/dream-creator)：A PyTorch implementation of DeepDream. Allows individuals to
+- [Lucent](https://github.com/greentfrapp/lucent)：Tensorflow and OpenAI Clarity's Lucid adapted for PyTorch.
+- [lightly](https://github.com/lightly-ai/lightly)：Lightly is a computer vision framework for self-supervised l
+- [Learnergy](https://github.com/gugarosa/learnergy)：Energy-based machine learning models built upon PyTorch.
+- [OpenVisionAPI](https://github.com/openvisionapi)：Open source computer vision API based on open source models.
+- [IoT Owl](https://github.com/Ret2Me/IoT-Owl)：Light face detection and recognition system with huge possib
+- [Exadel CompreFace](https://github.com/exadel-inc/CompreFace)：face recognition system that can be easily integrated into a
+- [computer-vision-in-action](https://github.com/Charmve/computer-vision-in-action)：as known as ``L0CV``, is a new generation of computer vision
+- [timm](https://github.com/rwightman/pytorch-image-models)：PyTorch image models, scripts, pretrained weights -- ResNet,
+- [segmentation_models.pytorch](https://github.com/qubvel/segmentation_models.pytorch)：A PyTorch-based toolkit that offers pre-trained segmentation
+- [segmentation_models](https://github.com/qubvel/segmentation_models)：A TensorFlow Keras-based toolkit that offers pre-trained seg
+- [MLX](https://github.com/ml-explore/mlx)：MLX is an array framework for machine learning on Apple sili
+- [YOLO Annotator](https://github.com/ILYAGRISH/yolo-annotator)：Offline desktop tool (PyQt6) for labeling images: boxes, pol
+- [pkuseg-python](https://github.com/lancopku/pkuseg-python)：A better version of Jieba, developed by Peking University.
+- [NLTK](https://www.nltk.org)：A leading platform for building Python programs to work with
+- [Pattern](https://github.com/clips/pattern)：A web mining module for the Python programming language. It 
+- [Quepy](https://github.com/machinalis/quepy)：A python framework to transform natural language questions t
+- [TextBlob](http://textblob.readthedocs.io/en/dev)：Providing a consistent API for diving into common natural la
+- [YAlign](https://github.com/machinalis/yalign)：A sentence aligner, a friendly tool for extracting parallel 
+- [jieba](https://github.com/fxsjy/jieba#jieba-1)：Chinese Words Segmentation Utilities.
+- [SnowNLP](https://github.com/isnowfy/snownlp)：A library for processing Chinese text.
+- [spammy](https://github.com/tasdikrahman/spammy)：A library for email Spam filtering built on top of NLTK
+- [loso](https://github.com/fangpenlin/loso)：Another Chinese segmentation library. **[Deprecated]**
+- [genius](https://github.com/duanhongyi/genius)：A Chinese segment based on Conditional Random Field.
+- [KoNLPy](http://konlpy.org)：A Python package for Korean natural language processing.
+- [nut](https://github.com/pprett/nut)：Natural language Understanding Toolkit. **[Deprecated]**
+- [Rosetta](https://github.com/columbia-applied-data-science/rosetta)：Text processing tools and wrappers (e.g. Vowpal Wabbit)
+- [BLLIP Parser](https://pypi.org/project/bllipparser)：Python bindings for the BLLIP Natural Language Parser (also 
+- [PyNLPl](https://github.com/proycon/pynlpl)：Python Natural Language Processing Library. General purpose 
+- [PySS3](https://github.com/sergioburdisso/pyss3)：Python package that implements a novel white-box machine lea
+- [python-ucto](https://github.com/proycon/python-ucto)：Python binding to ucto (a unicode-aware rule-based tokenizer
+- [python-frog](https://github.com/proycon/python-frog)：Python binding to Frog, an NLP suite for Dutch. (pos tagging
+- [python-zpar](https://github.com/EducationalTestingService/python-zpar)：Python bindings for [ZPar](https://github.com/frcchang/zpar)
+- [colibri-core](https://github.com/proycon/colibri-core)：Python binding to C++ library for extracting and working wit
+- [spaCy](https://github.com/explosion/spaCy)：Industrial strength NLP with Python and Cython.
+- [PyStanfordDependencies](https://github.com/dmcc/PyStanfordDependencies)：Python interface for converting Penn Treebank trees to Stanf
+- [Distance](https://github.com/doukremt/distance)：Levenshtein and Hamming distance computation. **[Deprecated]
+- [Fuzzy Wuzzy](https://github.com/seatgeek/fuzzywuzzy)：Fuzzy String Matching in Python.
+- [Neofuzz](https://github.com/x-tabdeveloping/neofuzz)：Blazing fast, lightweight and customizable fuzzy and semanti
+- [jellyfish](https://github.com/jamesturk/jellyfish)：a python library for doing approximate and phonetic matching
+- [editdistance](https://pypi.org/project/editdistance)：fast implementation of edit distance.
+- [textacy](https://github.com/chartbeat-labs/textacy)：higher-level NLP built on Spacy.
+- [stanford-corenlp-python](https://github.com/dasmith/stanford-corenlp-python)：Python wrapper for [Stanford CoreNLP](https://github.com/sta
+- [CLTK](https://github.com/cltk/cltk)：The Classical Language Toolkit.
+- [Rasa](https://github.com/RasaHQ/rasa)：A "machine learning framework to automate text-and voice-bas
+- [yase](https://github.com/PPACI/yase)：Transcode sentence (or other sequence) to list of word vecto
+- [Polyglot](https://github.com/aboSamoor/polyglot)：Multilingual text (NLP) processing toolkit.
+- [DrQA](https://github.com/facebookresearch/DrQA)：Reading Wikipedia to answer open-domain questions.
+- [Dedupe](https://github.com/dedupeio/dedupe)：A python library for accurate and scalable fuzzy matching, r
+- [Snips NLU](https://github.com/snipsco/snips-nlu)：Natural Language Understanding library for intent classifica
+- [NeuroNER](https://github.com/Franck-Dernoncourt/NeuroNER)：Named-entity recognition using neural networks providing sta
+- [DeepPavlov](https://github.com/deepmipt/DeepPavlov)：conversational AI library with many pre-trained Russian NLP 
+- [BigARTM](https://github.com/bigartm/bigartm)：topic modelling platform.
+- [NALP](https://github.com/gugarosa/nalp)：A Natural Adversarial Language Processing framework built ov
+- [DL Translate](https://github.com/xhlulu/dl-translate)：A deep learning-based translation library between 50 languag
+- [Haystack](https://github.com/deepset-ai/haystack)：A framework for building industrial-strength applications wi
+- [CometLLM](https://github.com/comet-ml/comet-llm)：Track, log, visualize and evaluate your LLM prompts and prom
+- [NobodyWho](https://github.com/nobodywho-ooo/nobodywho)：The simplest way to run an LLM locally. Supports tool callin
+- [Transformers](https://github.com/huggingface/transformers)：A deep learning library containing thousands of pre-trained 
+- [TextCL](https://github.com/alinapetukhova/textcl)：Text preprocessing package for use in NLP tasks.
+- [VeritasGraph](https://github.com/bibinprathap/VeritasGraph)：Enterprise-Grade Graph RAG for Secure, On-Premise AI with Ve
+- [yasbd-lib](https://github.com/speedyk-005/yasbd-lib)：High-accuracy, rule-based sentence boundary detector (SBD) w
+- [SlopTotal](https://github.com/pablocaeg/sloptotal)：Self-hosted detector for AI-generated text that combines 23 
+- [Lipi](https://github.com/A35-777/lipi)：Offline language identification and word-span code-mixing li
+- [autofit2](https://github.com/neospe/autofit2)：Few-shot text classification with sentence-transformers: con
+- [ray3.run](https://ray3.run)：AI-powered tools and applications for developers and busines
+- [Aim](https://github.com/aimhubio/aim)：> An easy-to-use & supercharged open-source AI metadata trac
+- [RexMex](https://github.com/AstraZeneca/rexmex)：> A general purpose recommender metrics library for fair eva
+- [ChemicalX](https://github.com/AstraZeneca/chemicalx)：> A PyTorch based deep learning library for drug pair scorin
+- [Microsoft ML for Apache Spark](https://github.com/Azure/mmlspark)：> A distributed machine learning framework Apache Spark
+- [Shapley](https://github.com/benedekrozemberczki/shapley)：> A data-driven framework to quantify the value of classifie
+- [igel](https://github.com/nidhaloff/igel)：> A delightful machine learning tool that allows you to trai
+- [ML Model building](https://github.com/Shanky-21/Machine_learning)：> A Repository Containing Classification, Clustering, Regres
+- [ML/DL project template](https://github.com/PyTorchLightning/deep-learning-project-template)
+- [PyTorch Frame](https://github.com/pyg-team/pytorch-frame)：> A Modular Framework for Multi-Modal Tabular Learning.
+- [PyTorch Geometric](https://github.com/pyg-team/pytorch_geometric)：> Graph Neural Network Library for PyTorch.
+- [PyTorch Geometric Temporal](https://github.com/benedekrozemberczki/pytorch_geometric_temporal)：> A temporal extension of PyTorch Geometric for dynamic grap
+- [Little Ball of Fur](https://github.com/benedekrozemberczki/littleballoffur)：> A graph sampling extension library for NetworkX with a Sci
+- [Karate Club](https://github.com/benedekrozemberczki/karateclub)：> An unsupervised machine learning extension library for Net
+- [Auto_ViML](https://github.com/AutoViML/Auto_ViML)：> Automatically Build Variant Interpretable ML models fast! 
+- [PyOD](https://github.com/yzhao062/pyod)：> Python Outlier Detection, comprehensive and scalable Pytho
+- [steppy](https://github.com/neptune-ml/steppy)：> Lightweight, Python library for fast and reproducible mach
+- [steppy-toolkit](https://github.com/neptune-ml/steppy-toolkit)：> Curated collection of the neural networks, transformers an
+- [mojolearn](https://github.com/mojolearn/mojolearn)：GPU machine learning implemented in Mojo with Python binding
+- [CNTK](https://github.com/Microsoft/CNTK)：Microsoft Cognitive Toolkit (CNTK), an open source deep-lear
+- [Couler](https://github.com/couler-proj/couler)：Unified interface for constructing and managing machine lear
+- [auto_ml](https://github.com/ClimbsRocks/auto_ml)：Automated machine learning for production and analytics. Let
+- [dtaidistance](https://github.com/wannesm/dtaidistance)：High performance library for time series distances (DTW) and
+- [einops](https://github.com/arogozhnikov/einops)：Deep learning operations reinvented (for pytorch, tensorflow
+- [machine learning](https://github.com/jeff1evesque/machine-learning)：automated build consisting of a [web-interface](https://gith
+- [XGBoost](https://github.com/dmlc/xgboost)：Python bindings for eXtreme Gradient Boosting (Tree) Library
+- [InterpretML](https://github.com/interpretml/interpret)：InterpretML implements the Explainable Boosting Machine (EBM
+- [pyinterpret](https://github.com/mowne67/pyinterpret)：Unified API for SHAP, LIME, permutation importance, and part
+- [ChefBoost](https://github.com/serengil/chefboost)：a lightweight decision tree framework for Python with catego
+- [Apache SINGA](https://singa.apache.org)：An Apache Incubating project for developing an open source m
+- [MLlib in Apache Spark](http://spark.apache.org/docs/latest/mllib-guide.html)：Distributed machine learning library in Spark
+- [Hydrosphere Mist](https://github.com/Hydrospheredata/mist)：A service for deployment Apache Spark MLLib machine learning
+- [Towhee](https://towhee.io)：A Python module that encode unstructured data into embedding
+- [scikit-learn](https://scikit-learn.org)：A Python module for machine learning built on top of SciPy.
+- [metric-learn](https://github.com/metric-learn/metric-learn)：A Python module for metric learning.
+- [MCP Memory Service](https://github.com/doobidoo/mcp-memory-service)：Universal memory service with semantic search, autonomous co
+- [OpenMetricLearning](https://github.com/OML-Team/open-metric-learning)：A PyTorch-based framework to train and validate the models p
+- [Intel(R) Extension for Scikit-learn](https://github.com/intel/scikit-learn-intelex)：A seamless way to speed up your Scikit-learn applications wi
+- [astroML](https://www.astroml.org)：Machine Learning and Data Mining for Astronomy.
+- [graphlab-create](https://turi.com/products/create/docs)：A library with various machine learning models (regression, 
+- [BigML](https://bigml.com)：A library that contacts external servers.
+- [Neurolink](https://github.com/juspay/neurolink)：Enterprise-grade LLM integration framework for building prod
+- [NuPIC](https://github.com/numenta/nupic)：Numenta Platform for Intelligent Computing.
+- [Pylearn2](https://github.com/lisa-lab/pylearn2)：A Machine Learning library based on [Theano](https://github.
+- [keras](https://github.com/keras-team/keras)：High-level neural networks frontend for [TensorFlow](https:/
+- [Lasagne](https://github.com/Lasagne/Lasagne)：Lightweight library to build and train neural networks in Th
+- [hebel](https://github.com/hannes-brt/hebel)：GPU-Accelerated Deep Learning Library in Python. **[Deprecat
+- [Chainer](https://github.com/chainer/chainer)：Flexible neural network framework.
+- [prophet](https://facebook.github.io/prophet)：Fast and automated time series forecasting framework by Face
+- [skforecast](https://github.com/skforecast/skforecast)：Python library for time series forecasting using machine lea
+- [Feature-engine](https://github.com/feature-engine/feature_engine)：Open source library with an exhaustive battery of feature en
+- [PhilanthroPy](https://github.com/PhilanthroPy-Project/PhilanthroPy)：A scikit-learn native toolkit for nonprofit and academic-med
+- [gensim](https://github.com/RaRe-Technologies/gensim)：Topic Modelling for Humans.
+- [Gower Express](https://github.com/momonga-ml/gower-express.git)：The Fastest Gower Distance Implementation for Python. GPU-ac
+- [tweetopic](https://centre-for-humanities-computing.github.io/tweetopic)：Blazing fast short-text-topic-modelling for Python.
+- [topicwizard](https://github.com/x-tabdeveloping/topic-wizard)：Interactive topic model visualization/interpretation framewo
+- [topik](https://github.com/ContinuumIO/topik)：Topic modelling toolkit. **[Deprecated]**
+- [PyBrain](https://github.com/pybrain/pybrain)：Another Python Machine Learning Library.
+- [Brainstorm](https://github.com/IDSIA/brainstorm)：Fast, flexible and fun neural networks. This is the successo
+- [Surprise](https://surpriselib.com)：A scikit for building and analyzing recommender systems.
+- [implicit](https://implicit.readthedocs.io/en/latest/quickstart.html)：Fast Python Collaborative Filtering for Implicit Datasets.
+- [LightFM](https://making.lyst.com/lightfm/docs/home.html)：A Python implementation of a number of popular recommendatio
+- [Crab](https://github.com/muricoca/crab)：A flexible, fast recommender engine. **[Deprecated]**
+- [python-recsys](https://github.com/ocelma/python-recsys)：A Python library for implementing a Recommender System.
+- [thinking bayes](https://github.com/AllenDowney/ThinkBayes)：Book on Bayesian Analysis.
+- [Image-to-Image Translation with Conditional Adversarial Networks](https://github.com/williamFalcon/pix2pix-keras)：Implementation of image to image (pix2pix) translation from 
+- [Restricted Boltzmann Machines](https://github.com/echen/restricted-boltzmann-machines)：Restricted Boltzmann Machines in Python. [DEEP LEARNING]
+- [Bolt](https://github.com/pprett/bolt)：Bolt Online Learning Toolbox. **[Deprecated]**
+- [CoverTree](https://github.com/patvarilly/CoverTree)：Python implementation of cover trees, near-drop-in replaceme
+- [nilearn](https://github.com/nilearn/nilearn)：Machine learning for NeuroImaging in Python.
+- [neuropredict](https://github.com/raamana/neuropredict)：Aimed at novice machine learners and non-expert programmers,
+- [imbalanced-learn](https://imbalanced-learn.org/stable)：Python module to perform under sampling and oversampling wit
+- [imbalanced-ensemble](https://github.com/ZhiningLiu1998/imbalanced-ensemble)：Python toolbox for quick implementation, modification, evalu
+- [Shogun](https://github.com/shogun-toolbox/shogun)：The Shogun Machine Learning Toolbox.
+- [Pyevolve](https://github.com/perone/Pyevolve)：Genetic algorithm framework. **[Deprecated]**
+- [Caffe](https://github.com/BVLC/caffe)：A deep learning framework developed with cleanliness, readab
+- [breze](https://github.com/breze-no-salt/breze)：Theano based library for deep and recurrent neural networks.
+- [Cortex](https://github.com/cortexlabs/cortex)：Open source platform for deploying machine learning models i
+- [pyhsmm](https://github.com/mattjj/pyhsmm)：library for approximate unsupervised inference in Bayesian H
+- [SKLL](https://github.com/EducationalTestingService/skll)：A wrapper around scikit-learn that makes it simpler to condu
+- [neurolab](https://github.com/zueve/neurolab)
+- [Spearmint](https://github.com/HIPS/Spearmint)：Spearmint is a package to perform Bayesian optimization acco
+- [Pebl](https://github.com/abhik/pebl)：Python Environment for Bayesian Learning. **[Deprecated]**
+- [Theano](https://github.com/Theano/Theano)：Optimizing GPU-meta-programming code generating array orient
+- [TensorFlow](https://github.com/tensorflow/tensorflow)：Open source software library for numerical computation using
+- [pomegranate](https://github.com/jmschrei/pomegranate)：Hidden Markov Models for Python, implemented in Cython for s
+- [python-timbl](https://github.com/proycon/python-timbl)：A Python extension module wrapping the full TiMBL C++ progra
+- [deap](https://github.com/deap/deap)：Evolutionary algorithm framework.
+- [pydeep](https://github.com/andersbll/deeppy)：Deep Learning In Python. **[Deprecated]**
+- [mlxtend](https://github.com/rasbt/mlxtend)：A library consisting of useful tools for data science and ma
+- [neon](https://github.com/NervanaSystems/neon)：Nervana's [high-performance](https://github.com/soumith/conv
+- [Optunity](https://optunity.readthedocs.io/en/latest)：A library dedicated to automated hyperparameter optimization
+- [Neural Networks and Deep Learning](https://github.com/mnielsen/neural-networks-and-deep-learning)：Code samples for my book "Neural Networks and Deep Learning"
+- [Annoy](https://github.com/spotify/annoy)：Approximate nearest neighbours implementation.
 
 <p align="center"><img src="../assets/readme/stage-3.webp" width="560" alt="积木楼盖到第 3 间房，共 7 间"></p>
 

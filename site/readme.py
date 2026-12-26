@@ -16,7 +16,7 @@ from build import FILES, LINK, ROOT, plain, read_chapter
 
 README = ROOT / "README.md"
 BEGIN, END = "<!-- 七章由 docs/ 生成：改 docs/ 里的文件，再运行 python site/readme.py -->", "<!-- 七章到此为止 -->"
-FOLD = {"信号处理", "工具与数据集", "理论与实战", "专题教程", "研究方向", "科研写作工具箱"}
+FOLD = {"信号处理", "工具与数据集", "理论与实战", "专题教程", "大模型专题与实战", "工程架构与推理加速专题", "研究方向", "科研写作工具箱"}
 SHELVES = json.loads((ROOT / "site/world/books.json").read_text(encoding="utf-8"))["shelves"]
 
 
@@ -79,7 +79,7 @@ def section(name, text):
     if name not in FOLD:
         return f"### {name}\n\n" + re.sub(r"^### ", "#### ", without_covers(text), flags=re.M)
     parts = split(text, "###")
-    if len(parts) > 8:
+    if len(parts) > 18:
         names = [re.sub(r"（.*?）", "", h) for h, _ in parts]
         folds = [fold(f"{'、'.join(names[:4])}等 {len(names)} 个主题", text)]
     else:
