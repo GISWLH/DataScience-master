@@ -844,5 +844,149 @@
     "file": "pi0.pdf",
     "title": "pi0: A Vision-Language-Action Flow Model",
     "url": "https://arxiv.org/pdf/2410.24164"
+  },
+  {
+    "topic": "math",
+    "file": "linear-algebra-done-right-4e.pdf",
+    "title": "Linear Algebra Done Right (4e)",
+    "url": "https://linear.axler.net/LADR4e.pdf"
+  },
+  {
+    "topic": "math",
+    "file": "probability-cheatsheet.pdf",
+    "title": "Probability Cheatsheet (Harvard Stat 110)",
+    "url": "https://static1.squarespace.com/static/54bf3241e4b0f0d81bf7ff36/t/55e9494fe4b011aed10e48e5/1441352015658/probability_cheatsheet.pdf"
+  },
+  {
+    "topic": "math",
+    "file": "book-of-proof.pdf",
+    "title": "Book of Proof (Richard Hammack)",
+    "url": "https://richardhammack.github.io/BookOfProof/BookOfProof.pdf"
+  },
+  {
+    "topic": "code",
+    "file": "hello-algo-zh-python.pdf",
+    "title": "Hello 算法（Python 版）",
+    "url": "https://github.com/krahets/hello-algo/releases/download/1.3.0/hello-algo_1.3.0_zh_python.pdf"
+  },
+  {
+    "topic": "ml",
+    "file": "islp-python.pdf",
+    "title": "An Introduction to Statistical Learning with Python (ISLP)",
+    "url": "https://hastie.su.domains/ISLP/ISLP_website.pdf"
+  },
+  {
+    "topic": "ml",
+    "file": "islr-v2.pdf",
+    "title": "An Introduction to Statistical Learning (2e, R)",
+    "url": "https://hastie.su.domains/ISLR2/ISLRv2_corrected_June_2023.pdf"
+  },
+  {
+    "topic": "ml",
+    "file": "patterns-predictions-actions.pdf",
+    "title": "Patterns, Predictions, and Actions",
+    "url": "https://mlstory.org/pdf/patterns.pdf"
+  },
+  {
+    "topic": "ml",
+    "file": "pumpkin-book.pdf",
+    "title": "南瓜书 PumpkinBook",
+    "url": "https://github.com/datawhalechina/pumpkin-book/releases/download/v2.0.0/pumpkin_book.pdf"
+  },
+  {
+    "topic": "ml",
+    "file": "fairmlbook.pdf",
+    "title": "Fairness and Machine Learning",
+    "url": "https://fairmlbook.org/pdf/fairmlbook.pdf"
+  },
+  {
+    "topic": "ml",
+    "file": "probml-book1.pdf",
+    "title": "Probabilistic Machine Learning: An Introduction",
+    "url": "https://github.com/probml/pml-book/releases/download/2025-04-18/book1.pdf"
+  },
+  {
+    "topic": "dl",
+    "file": "graph-representation-learning.pdf",
+    "title": "Graph Representation Learning",
+    "url": "https://www.cs.mcgill.ca/~wlh/grl_book/files/GRL_Book.pdf"
+  },
+  {
+    "topic": "dl",
+    "file": "physics-based-deep-learning.pdf",
+    "title": "Physics-based Deep Learning",
+    "url": "https://arxiv.org/pdf/2109.05237"
+  },
+  {
+    "topic": "dl",
+    "file": "sit-2024.pdf",
+    "title": "SiT: Scalable Interpolant Transformers",
+    "url": "https://arxiv.org/pdf/2401.08740"
+  },
+  {
+    "topic": "dl",
+    "file": "3d-gaussian-splatting-2023.pdf",
+    "title": "3D Gaussian Splatting",
+    "url": "https://arxiv.org/pdf/2308.04079"
+  },
+  {
+    "topic": "llm",
+    "file": "speech-and-language-processing-3e.pdf",
+    "title": "Speech and Language Processing (3e draft)",
+    "url": "https://web.stanford.edu/~jurafsky/slp3/ed3book.pdf"
+  },
+  {
+    "topic": "llm",
+    "file": "intro-llm-zh.pdf",
+    "title": "大规模语言模型：从理论到实践",
+    "url": "https://intro-llm.github.io/chapter/LLM-TAP-v2.pdf"
+  },
+  {
+    "topic": "llm",
+    "file": "happy-llm.pdf",
+    "title": "Happy-LLM",
+    "url": "https://github.com/datawhalechina/happy-llm/releases/download/v1.0.2/Happy-LLM-20261215.pdf"
+  },
+  {
+    "topic": "agents",
+    "file": "hello-agents-zh.pdf",
+    "title": "Hello-Agents",
+    "url": "https://github.com/datawhalechina/hello-agents/releases/download/V1.0.3/Hello-Agents-V1.0.3-20260717.pdf"
+  },
+  {
+    "topic": "research",
+    "file": "rl-sutton-barto-2e.pdf",
+    "title": "Reinforcement Learning: An Introduction (2e)",
+    "url": "http://incompleteideas.net/book/RLbook2020.pdf"
+  },
+  {
+    "topic": "research",
+    "file": "graphcast-2022.pdf",
+    "title": "GraphCast",
+    "url": "https://arxiv.org/pdf/2212.12794"
+  },
+  {
+    "topic": "research",
+    "file": "alphafold-2021.pdf",
+    "title": "AlphaFold",
+    "url": "https://www.nature.com/articles/s41586-021-03819-2.pdf"
+  },
+  {
+    "topic": "research",
+    "file": "alphafold3-2024.pdf",
+    "title": "AlphaFold 3",
+    "url": "https://www.nature.com/articles/s41586-024-07487-w.pdf"
+  },
+  {
+    "topic": "research",
+    "file": "neuralgcm-2024.pdf",
+    "title": "NeuralGCM",
+    "url": "https://www.nature.com/articles/s41586-024-07744-y.pdf"
+  },
+  {
+    "topic": "research",
+    "file": "pangu-weather-nature-2023.pdf",
+    "title": "Pangu-Weather (Nature)",
+    "url": "https://www.nature.com/articles/s41586-023-06185-3.pdf"
   }
 ]

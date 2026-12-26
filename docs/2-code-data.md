@@ -35,7 +35,7 @@
 
 1. [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/)：NumPy、pandas、Matplotlib、scikit-learn 一本打通，官网可读全文。
 2. [Python for Data Analysis](https://wesmckinney.com/book)：pandas 作者写的第三版，在线免费。
-3. [Hello 算法](https://www.hello-algo.com/)：动画图解数据结构与算法，中文，可一键运行。
+3. [Hello 算法](../library/hello-algo-zh-python.pdf)：动画图解数据结构与算法，中文，可一键运行。
 
 ## 开放资源
 
@@ -225,7 +225,7 @@
 - [earthaccess](https://earthaccess.readthedocs.io/)：一键搜索与流式读取 NASA 地球数据
 - [Segment Geospatial (samgeo)](https://samgeo.gishub.org/)：用 SAM 系列模型分割遥感影像
 - [GeoAI (opengeos)](https://github.com/opengeos/geoai)：地理空间与遥感基础模型工具包
-- [Matplotlib Cheatsheets](https://matplotlib.org/cheatsheets/)：官方速查表 PDF
+- [Matplotlib Cheatsheets](../library/matplotlib-cheatsheet-1.pdf)：官方速查表 PDF
 - [Seaborn 官方教程](https://seaborn.pydata.org/tutorial.html)：统计可视化指南
 - [Altair 声明式可视化](https://altair-viz.github.io/)：Vega-Lite 驱动的统计图表
 - [Plotly Python](https://plotly.com/python/)：交互式图表与 3D 可视化

@@ -38,15 +38,15 @@
 | [The Elements of Statistical Learning](https://hastie.su.domains/ElemStatLearn/) | Hastie, Tibshirani & Friedman | 读完 ISL，想看推导 |
 | [Pattern Recognition and Machine Learning](https://www.microsoft.com/en-us/research/publication/pattern-recognition-machine-learning/) | Christopher Bishop | 贝叶斯视角的经典，微软研究院官方页面提供 PDF |
 | [Probabilistic Machine Learning](https://probml.github.io/pml-book/) | Kevin Murphy | 需要一套覆盖到近年方法的参考书 |
-| [CS229 讲义](https://cs229.stanford.edu/main_notes.pdf) | 斯坦福大学 | 想要一份紧凑、完整的数学推导 |
-| [Patterns, Predictions, and Actions](https://mlstory.org/) | Hardt & Recht | 关心数据集、因果与社会影响 |
+| [CS229 讲义](../library/cs229-notes.pdf) | 斯坦福大学 | 想要一份紧凑、完整的数学推导 |
+| [Patterns, Predictions, and Actions](../library/patterns-predictions-actions.pdf) | Hardt & Recht | 关心数据集、因果与社会影响 |
 | [Interpretable Machine Learning](https://christophm.github.io/interpretable-ml-book/) | Christoph Molnar | 需要解释模型为什么这样预测 |
-| [南瓜书 PumpkinBook](https://github.com/datawhalechina/pumpkin-book) | Datawhale | 西瓜书公式推不动时 |
-| [XGBoost](https://arxiv.org/abs/1603.02754) | Chen & Guestrin | 表格数据的首选方法，读原论文 |
-| [Gaussian Processes for Machine Learning](https://gaussianprocess.org/gpml/) | Rasmussen & Williams | 高斯过程与核方法经典，官网免费 PDF |
+| [南瓜书 PumpkinBook](../library/pumpkin-book.pdf) | Datawhale | 西瓜书公式推不动时 |
+| [XGBoost](../library/xgboost.pdf) | Chen & Guestrin | 表格数据的首选方法，读原论文 |
+| [Gaussian Processes for Machine Learning](../library/gpml.pdf) | Rasmussen & Williams | 高斯过程与核方法经典，官网免费 PDF |
 | [Forecasting: Principles and Practice (3e)](https://otexts.com/fpp3/) | Hyndman & Athanasopoulos | 时间序列预测权威开源教材 |
-| [Causal Inference: What If](https://www.hsph.harvard.edu/miguel-hernan/causal-inference-book/) | Hernán & Robins | 因果推断标准教材（官方免费 PDF） |
-| [Fairness and Machine Learning](https://fairmlbook.org/) | Barocas, Hardt & Narayanan | 算法公平性与可信机器学习开源书 |
+| [Causal Inference: What If](../library/causal-what-if.pdf) | Hernán & Robins | 因果推断标准教材（官方免费 PDF） |
+| [Fairness and Machine Learning](../library/fairmlbook.pdf) | Barocas, Hardt & Narayanan | 算法公平性与可信机器学习开源书 |
 | [Bayesian Methods for Hackers](https://github.com/CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers) | Cameron Davidson-Pilon | 用 PyMC 概率编程学贝叶斯 |
 | [The Effect](https://theeffectbook.net/) | Nick Huntington-Klein | 因果识别与研究设计通俗教材 |
 | [Elements of Causal Inference](https://mitpress.mit.edu/9780262037310/elements-of-causal-inference/) | Peters, Janzing & Schölkopf | 因果发现与结构因果模型经典 |
@@ -265,18 +265,18 @@
 - [Optuna](https://optuna.org/)：现代超参数自动优化框架
 - [AutoGluon](https://auto.gluon.ai/)：表格/多模态高性能 AutoML 工具包
 - [FLAML](https://microsoft.github.io/FLAML/)：微软轻量快速 AutoML 库
-- [TabNet (arXiv:1908.07442)](https://arxiv.org/abs/1908.07442)：注意力驱动的表格神经网络
-- [FT-Transformer (arXiv:2106.11959)](https://arxiv.org/abs/2106.11959)：系统评估深度学习在表格数据上的表现
-- [Why Trees Outperform DL on Tabular Data (arXiv:2207.08815)](https://arxiv.org/abs/2207.08815)：树模型与神经网络表格基准对比
-- [TabPFN (arXiv:2207.01848)](https://arxiv.org/abs/2207.01848)：基于上下文学习的表格基础模型
+- [TabNet (arXiv:1908.07442)](../library/tabnet.pdf)：注意力驱动的表格神经网络
+- [FT-Transformer (arXiv:2106.11959)](../library/ft-transformer.pdf)：系统评估深度学习在表格数据上的表现
+- [Why Trees Outperform DL on Tabular Data (arXiv:2207.08815)](../library/trees-vs-dl-tabular.pdf)：树模型与神经网络表格基准对比
+- [TabPFN (arXiv:2207.01848)](../library/tabpfn.pdf)：基于上下文学习的表格基础模型
 - [TabPFN-v2 (Nature 2025)](https://www.nature.com/articles/s41586-024-08328-6)：新一代小样本表格基础模型
 - [PyOD 异常检测工具包](https://pyod.readthedocs.io/)：覆盖 50+ 异常检测算法的 Python 库
-- [UMAP (arXiv:1802.03426)](https://arxiv.org/abs/1802.03426)：比 t-SNE 更快保持全局结构的降维
+- [UMAP (arXiv:1802.03426)](../library/umap.pdf)：比 t-SNE 更快保持全局结构的降维
 - [PaCMAP](https://github.com/YingfanWang/PaCMAP)：兼顾局部与全局拓扑的降维方法
-- [SHAP (arXiv:1705.07874)](https://arxiv.org/abs/1705.07874)：Shapley 值可解释性统一框架
+- [SHAP (arXiv:1705.07874)](../library/shap.pdf)：Shapley 值可解释性统一框架
 - [LIME](https://github.com/marcotcr/lime)：局部代理可解释性库
 - [MAPIE 共形预测](https://mapie.readthedocs.io/)：提供分布无关不确定性区间
-- [A Gentle Introduction to Conformal Prediction (arXiv:2107.07511)](https://arxiv.org/abs/2107.07511)：共形预测最佳入门综述
+- [A Gentle Introduction to Conformal Prediction (arXiv:2107.07511)](../library/conformal-prediction-intro.pdf)：共形预测最佳入门综述
 - [PyMC 概率编程](https://www.pymc.io/)：Python 贝叶斯建模与 MCMC
 - [Stan 统计建模平台](https://mc-stan.org/)：哈密顿蒙特卡洛概率推断
 - [GPyTorch](https://gpytorch.ai/)：GPU 加速的可扩展高斯过程

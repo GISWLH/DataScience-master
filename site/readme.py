@@ -46,6 +46,8 @@ def shelf(n, body):
             if (ROOT / "library").exists() and not (ROOT / "library" / book["file"]).exists():  # the site's workflow does not check library/ out
                 raise SystemExit(f"library/ 里没有 {book['file']}")
             return f"library/{book['file']}"
+        if "pdf" in book:
+            return book["pdf"]
         for row in body.split("\n"):
             if row.startswith("|") and f"**{book['find']}**" in row and (found := LINK.search(row)):
                 return found.group(2)

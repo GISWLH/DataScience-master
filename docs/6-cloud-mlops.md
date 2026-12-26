@@ -38,20 +38,20 @@
 | 资源 | 机构 / 作者 | 适合什么时候读 |
 | --- | --- | --- |
 | [Above the Clouds: A Berkeley View of Cloud Computing](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2009/EECS-2009-28.html) | 加州大学伯克利分校，2009 | 了解云计算为什么会出现 |
-| [Cloud Programming Simplified](https://arxiv.org/abs/1902.03383) | 加州大学伯克利分校，2019 | 上一篇的续作，讲 Serverless |
-| [From Cloud Computing to Sky Computing](https://sigops.org/s/conferences/hotos/2021/papers/hotos21-s02-stoica.pdf)（PDF） | Stoica & Shenker，2021 | 多云之后会是什么 |
+| [Cloud Programming Simplified](../library/cloud-programming-simplified.pdf) | 加州大学伯克利分校，2019 | 上一篇的续作，讲 Serverless |
+| [From Cloud Computing to Sky Computing](../library/sky-computing.pdf)（PDF） | Stoica & Shenker，2021 | 多云之后会是什么 |
 | [The Datacenter as a Computer](https://doi.org/10.1007/978-3-031-01761-2) | Barroso, Hölzle & Ranganathan | 把整座数据中心当成一台计算机来设计 |
 | [Overview of Amazon Web Services](https://docs.aws.amazon.com/whitepapers/latest/aws-overview/introduction.html) | AWS | 快速认识各类云服务 |
 | [Google Cloud Well-Architected Framework](https://docs.cloud.google.com/architecture/framework) | Google Cloud | 设计可靠、安全、省钱的系统 |
 | [Azure Architecture Center](https://learn.microsoft.com/en-us/azure/architecture/) | Microsoft | 查参考架构 |
-| [Synopsis and Recommendations (SP 800-146)](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-146.pdf)（PDF） | NIST | 各种云模式的取舍 |
+| [Synopsis and Recommendations (SP 800-146)](../library/nist-sp-800-146.pdf)（PDF） | NIST | 各种云模式的取舍 |
 
 ### 分布式系统经典论文
 
 | 论文 | 机构 | 带来了什么 |
 | --- | --- | --- |
 | [MapReduce](https://research.google/pubs/mapreduce-simplified-data-processing-on-large-clusters/) | Google | 大规模数据处理的编程模型 |
-| [Dynamo](https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf)（PDF） | Amazon | 高可用键值存储 |
+| [Dynamo](../library/dynamo.pdf)（PDF） | Amazon | 高可用键值存储 |
 | [Borg](https://research.google/pubs/large-scale-cluster-management-at-google-with-borg/) | Google | 集群调度，Kubernetes 的前身 |
 
 ## 云原生与运维
@@ -67,7 +67,7 @@
 
 | 资源 | 机构 / 作者 | 适合什么时候读 |
 | --- | --- | --- |
-| [Practitioners Guide to MLOps](https://services.google.com/fh/files/misc/practitioners_guide_to_mlops_whitepaper.pdf)（PDF） | Google Cloud | MLOps 白皮书，梳理完整流程 |
+| [Practitioners Guide to MLOps](../library/google-practitioners-guide-to-mlops.pdf)（PDF） | Google Cloud | MLOps 白皮书，梳理完整流程 |
 | [MLOps: Continuous delivery and automation pipelines](https://docs.cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning) | Google Cloud | 判断团队处在哪个成熟度 |
 | [Machine Learning Lens](https://docs.aws.amazon.com/wellarchitected/latest/machine-learning-lens/machine-learning-lens.html) | AWS | 对照检查机器学习架构 |
 | [Machine Learning Systems](https://mlsysbook.ai/) | 哈佛大学 | 从算法到硬件的开源教材 |
@@ -98,7 +98,7 @@
 - [Ray](https://www.ray.io/)：分布式计算、数据与 RL 调度底座
 - [Hugging Face Accelerate](https://huggingface.co/docs/accelerate/)：一行代码切换单卡/多卡/FSDP/DeepSpeed
 - [NCCL 官方文档](https://docs.nvidia.com/deeplearning/nccl/)：GPU 集合通信原语与调优
-- [ZeRO (arXiv:1910.02054)](https://arxiv.org/abs/1910.02054)：内存优化的数据并行基石
+- [ZeRO (arXiv:1910.02054)](../library/zero-memory-opt.pdf)：内存优化的数据并行基石
 - [Meta Lingua](https://github.com/facebookresearch/lingua)
 - [Litgpt](https://github.com/Lightning-AI/litgpt)
 - [nanotron](https://github.com/huggingface/nanotron)
@@ -120,16 +120,16 @@
 
 ### 大模型推理引擎与服务化
 - [vLLM](https://docs.vllm.ai/)：PagedAttention 高吞吐标准推理引擎
-- [SGLang (arXiv:2312.07104)](https://arxiv.org/abs/2312.07104)：RadixAttention 前缀复用与结构化输出加速
+- [SGLang (arXiv:2312.07104)](../library/sglang.pdf)：RadixAttention 前缀复用与结构化输出加速
 - [TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM)：NVIDIA 极致优化 GPU 推理库
 - [LMDeploy](https://github.com/InternLM/lmdeploy)：TurboMind 高效部署与量化套件
 - [llama.cpp](https://github.com/ggerganov/llama.cpp)：GGUF 本地跨平台 C/C++ 推理
 - [Ollama](https://ollama.com/)：一键拉取运行本地开源大模型
 - [Apple MLX](https://github.com/ml-explore/mlx)：Apple Silicon 统一内存机器学习框架
-- [DistServe (arXiv:2406.03838)](https://arxiv.org/abs/2406.03838)：Prefill 与 Decode 分离调度
-- [Mooncake (arXiv:2407.00079)](https://arxiv.org/abs/2407.00079)：以 KV Cache 为中心的分离式架构
-- [Medusa (arXiv:2401.10774)](https://arxiv.org/abs/2401.10774)：多解码头投机解码加速
-- [EAGLE (arXiv:2401.15077)](https://arxiv.org/abs/2401.15077)：特征级自回归投机采样
+- [DistServe (arXiv:2406.03838)](../library/distserve.pdf)：Prefill 与 Decode 分离调度
+- [Mooncake (arXiv:2407.00079)](../library/mooncake.pdf)：以 KV Cache 为中心的分离式架构
+- [Medusa (arXiv:2401.10774)](../library/medusa.pdf)：多解码头投机解码加速
+- [EAGLE (arXiv:2401.15077)](../library/eagle.pdf)：特征级自回归投机采样
 - [llm-inference-solutions](https://github.com/mani-kantap/llm-inference-solutions)
 - [SGLang](https://github.com/sgl-project/sglang)
 - [vLLM](https://github.com/vllm-project/vllm)
@@ -155,48 +155,48 @@
 - [(https://github.com/mit-han-lab/streaming-llm) :star: Efficient Streaming Language Models with A](https://github.com/mit-han-lab/streaming-llm)
 - [(https://github.com/SafeAILab/EAGLE):star: EAGLE: Lossless Acceleration of LLM Decoding by Featu](https://github.com/SafeAILab/EAGLE)
 - [(https://github.com/FasterDecoding/Medusa) :star: Medusa: Simple LLM Inference Acceleration Fram](https://github.com/FasterDecoding/Medusa)
-- [Speculative Decoding with CTC-based Draft Model for LLM Inference Acceleration (https://arxiv.or](https://arxiv.org/abs/2412.00061)
-- [PLD+: Accelerating LLM inference by leveraging Language Model Artifacts (https://arxiv.org/abs/2](https://arxiv.org/abs/2412.01447)
-- [() FastDraft: How to Train Your Draft (https://arxiv.org/abs/2411.11055) Ofir Zafrir, Igor Margu](https://arxiv.org/abs/2411.11055)
+- [Speculative Decoding with CTC-based Draft Model for LLM Inference Acceleration (https://arxiv.or](https://arxiv.org/pdf/2412.00061)
+- [PLD+: Accelerating LLM inference by leveraging Language Model Artifacts (https://arxiv.org/abs/2](https://arxiv.org/pdf/2412.01447)
+- [() FastDraft: How to Train Your Draft (https://arxiv.org/abs/2411.11055) Ofir Zafrir, Igor Margu](https://arxiv.org/pdf/2411.11055)
 - [(https://github.com/David-Li0406/SMoA) SMoA: Improving Multi-agent Large Language Models with Sp](https://github.com/David-Li0406/SMoA)
-- [The N-Grammys: Accelerating Autoregressive Inference with Learning-Free Batched Speculation (htt](https://arxiv.org/abs/2411.03786)
-- [Accelerated AI Inference via Dynamic Execution Methods (https://arxiv.org/abs/2411.00853) Haim B](https://arxiv.org/abs/2411.00853)
-- [SuffixDecoding: A Model-Free Approach to Speeding Up Large Language Model Inference (https://arx](https://arxiv.org/abs/2411.04975)
-- [Dynamic Strategy Planning for Efficient Question Answering with Large Language Models (https://a](https://arxiv.org/abs/2410.23511)
+- [The N-Grammys: Accelerating Autoregressive Inference with Learning-Free Batched Speculation (htt](https://arxiv.org/pdf/2411.03786)
+- [Accelerated AI Inference via Dynamic Execution Methods (https://arxiv.org/abs/2411.00853) Haim B](https://arxiv.org/pdf/2411.00853)
+- [SuffixDecoding: A Model-Free Approach to Speeding Up Large Language Model Inference (https://arx](https://arxiv.org/pdf/2411.04975)
+- [Dynamic Strategy Planning for Efficient Question Answering with Large Language Models (https://a](https://arxiv.org/pdf/2410.23511)
 - [(https://github.com/Infini-AI-Lab/MagicPIG) MagicPIG: LSH Sampling for Efficient LLM Generation ](https://github.com/Infini-AI-Lab/MagicPIG)
-- [Faster Language Models with Better Multi-Token Prediction Using Tensor Decomposition (https://ar](https://arxiv.org/abs/2410.17765)
-- [Efficient Inference for Augmented Large Language Models (https://arxiv.org/abs/2410.18248) Rana ](https://arxiv.org/abs/2410.18248)
+- [Faster Language Models with Better Multi-Token Prediction Using Tensor Decomposition (https://ar](https://arxiv.org/pdf/2410.17765)
+- [Efficient Inference for Augmented Large Language Models (https://arxiv.org/abs/2410.18248) Rana ](https://arxiv.org/pdf/2410.18248)
 - [(https://github.com/MatteoNulli/Vocabulary_pruning) Dynamic Vocabulary Pruning in Early-Exit LLM](https://github.com/MatteoNulli/Vocabulary_pruning)
 - [(https://github.com/wangqinsi1/CoreInfer) CoreInfer: Accelerating Large Language Model Inference](https://github.com/wangqinsi1/CoreInfer)
 - [(https://github.com/mit-han-lab/duo-attention) DuoAttention: Efficient Long-Context LLM Inferenc](https://github.com/mit-han-lab/duo-attention)
-- [DySpec: Faster Speculative Decoding with Dynamic Token Tree Structure (https://arxiv.org/abs/241](https://arxiv.org/abs/2410.11744)
-- [QSpec: Speculative Decoding with Complementary Quantization Schemes (https://arxiv.org/abs/2410.](https://arxiv.org/abs/2410.11305)
-- [TidalDecode: Fast and Accurate LLM Decoding with Position Persistent Sparse Attention (https://a](https://arxiv.org/abs/2410.05076)
-- [ParallelSpec: Parallel Drafter for Efficient Speculative Decoding (https://arxiv.org/abs/2410.05](https://arxiv.org/abs/2410.05589)
+- [DySpec: Faster Speculative Decoding with Dynamic Token Tree Structure (https://arxiv.org/abs/241](https://arxiv.org/pdf/2410.11744)
+- [QSpec: Speculative Decoding with Complementary Quantization Schemes (https://arxiv.org/abs/2410.](https://arxiv.org/pdf/2410.11305)
+- [TidalDecode: Fast and Accurate LLM Decoding with Position Persistent Sparse Attention (https://a](https://arxiv.org/pdf/2410.05076)
+- [ParallelSpec: Parallel Drafter for Efficient Speculative Decoding (https://arxiv.org/abs/2410.05](https://arxiv.org/pdf/2410.05589)
 - [(https://github.com/hemingkx/SWIFT) SWIFT: On-the-Fly Self-Speculative Decoding for LLM Inferenc](https://github.com/hemingkx/SWIFT)
 - [(https://github.com/MooreThreads/TurboRAG) TurboRAG: Accelerating Retrieval-Augmented Generation](https://github.com/MooreThreads/TurboRAG)
-- [A Little Goes a Long Way: Efficient Long Context Training and Inference with Partial Contexts (h](https://arxiv.org/abs/2410.01485)
+- [A Little Goes a Long Way: Efficient Long Context Training and Inference with Partial Contexts (h](https://arxiv.org/pdf/2410.01485)
 - [() Cache-Craft: Managing Chunk-Caches for Efficient Retrieval-Augmented Generation (https://www.](https://www.arxiv.org/pdf/2502.15734)
-- [Mamba Drafters for Speculative Decoding (https://arxiv.org/abs/2506.01206) Daewon Choi, Seunghyu](https://arxiv.org/abs/2506.01206)
-- [Accelerated Test-Time Scaling with Model-Free Speculative Sampling (https://arxiv.org/abs/2506.0](https://arxiv.org/abs/2506.04708)
-- [:star: Model Tells You What to Discard: Adaptive KV Cache Compression for LLMs (https://arxiv.or](https://arxiv.org/abs/2310.01801)
-- [ClusterKV: Manipulating LLM KV Cache in Semantic Space for Recallable Compression (https://arxiv](https://arxiv.org/abs/2412.03213)
-- [Unifying KV Cache Compression for Large Language Models with LeanKV (https://arxiv.org/abs/2412.](https://arxiv.org/abs/2412.03131)
-- [Compressing KV Cache for Long-Context LLM Inference with Inter-Layer Attention Similarity (https](https://arxiv.org/abs/2412.02252)
-- [MiniKV: Pushing the Limits of LLM Inference via 2-Bit Layer-Discriminative KV Cache (https://arx](https://arxiv.org/abs/2411.18077)
-- [TokenSelect: Efficient Long-Context Inference and Length Extrapolation for LLMs via Dynamic Toke](https://arxiv.org/abs/2411.02886)
+- [Mamba Drafters for Speculative Decoding (https://arxiv.org/abs/2506.01206) Daewon Choi, Seunghyu](https://arxiv.org/pdf/2506.01206)
+- [Accelerated Test-Time Scaling with Model-Free Speculative Sampling (https://arxiv.org/abs/2506.0](https://arxiv.org/pdf/2506.04708)
+- [:star: Model Tells You What to Discard: Adaptive KV Cache Compression for LLMs (https://arxiv.or](https://arxiv.org/pdf/2310.01801)
+- [ClusterKV: Manipulating LLM KV Cache in Semantic Space for Recallable Compression (https://arxiv](https://arxiv.org/pdf/2412.03213)
+- [Unifying KV Cache Compression for Large Language Models with LeanKV (https://arxiv.org/abs/2412.](https://arxiv.org/pdf/2412.03131)
+- [Compressing KV Cache for Long-Context LLM Inference with Inter-Layer Attention Similarity (https](https://arxiv.org/pdf/2412.02252)
+- [MiniKV: Pushing the Limits of LLM Inference via 2-Bit Layer-Discriminative KV Cache (https://arx](https://arxiv.org/pdf/2411.18077)
+- [TokenSelect: Efficient Long-Context Inference and Length Extrapolation for LLMs via Dynamic Toke](https://arxiv.org/pdf/2411.02886)
 - [(https://github.com/FYYFU/HeadKV) Not All Heads Matter: A Head-Level KV Cache Compression Method](https://github.com/FYYFU/HeadKV)
 - [(https://github.com/JunqiZhao888/buzz-llm) BUZZ: Beehive-structured Sparse KV Cache with Segment](https://github.com/JunqiZhao888/buzz-llm)
 - [(https://github.com/whyNLP/LCKV) A Systematic Study of Cross-Layer KV Sharing for Efficient LLM ](https://github.com/whyNLP/LCKV)
-- [Lossless KV Cache Compression to 2% (https://arxiv.org/abs/2410.15252) Zhen Yang, J.N.Han, Kan W](https://arxiv.org/abs/2410.15252)
-- [MatryoshkaKV: Adaptive KV Compression via Trainable Orthogonal Projection (https://arxiv.org/abs](https://arxiv.org/abs/2410.14731)
+- [Lossless KV Cache Compression to 2% (https://arxiv.org/abs/2410.15252) Zhen Yang, J.N.Han, Kan W](https://arxiv.org/pdf/2410.15252)
+- [MatryoshkaKV: Adaptive KV Compression via Trainable Orthogonal Projection (https://arxiv.org/abs](https://arxiv.org/pdf/2410.14731)
 
 ### 模型量化、压缩与端侧部署
-- [GPTQ (arXiv:2210.17323)](https://arxiv.org/abs/2210.17323)：二阶近似的 4-bit 训练后量化
-- [AWQ (arXiv:2306.00978)](https://arxiv.org/abs/2306.00978)：激活感知的显著权重量化
-- [BitNet b1.58 (arXiv:2402.17764)](https://arxiv.org/abs/2402.17764)：原生 1.58-bit 三值大模型
-- [QuaRot (arXiv:2404.00456)](https://arxiv.org/abs/2404.00456)：旋转消除离群值的全 INT4 量化
-- [SpinQuant (arXiv:2406.07592)](https://arxiv.org/abs/2406.07592)：可学习旋转矩阵提升低比特量化
+- [GPTQ (arXiv:2210.17323)](../library/gptq.pdf)：二阶近似的 4-bit 训练后量化
+- [AWQ (arXiv:2306.00978)](../library/awq.pdf)：激活感知的显著权重量化
+- [BitNet b1.58 (arXiv:2402.17764)](../library/bitnet-158.pdf)：原生 1.58-bit 三值大模型
+- [QuaRot (arXiv:2404.00456)](https://arxiv.org/pdf/2404.00456)：旋转消除离群值的全 INT4 量化
+- [SpinQuant (arXiv:2406.07592)](https://arxiv.org/pdf/2406.07592)：可学习旋转矩阵提升低比特量化
 - [ONNX Runtime](https://onnxruntime.ai/)：跨硬件统一推理运行时
 - [ExecuTorch](https://pytorch.org/executorch/)：PyTorch 官方移动端与边缘部署方案
 - [MLC-LLM](https://llm.mlc.ai/)：通用编译器驱动的端侧 LLM 部署
@@ -207,34 +207,34 @@
 - [(https://github.com/NVlabs/MaskLLM) () () :star: MaskLLM: Learnable Semi-Structured Sparsity for](https://github.com/NVlabs/MaskLLM)
 - [(https://github.com/IntelLabs/Hardware-Aware-Automated-Machine-Learning/tree/main/Mamba-Shedder)](https://github.com/IntelLabs/Hardware-Aware-Automated-Machine-Learning/tree/main/Mamba-Shedder)
 - [(https://github.com/IntelLabs/Hardware-Aware-Automated-Machine-Learning/tree/main/MultiPruner) (](https://github.com/IntelLabs/Hardware-Aware-Automated-Machine-Learning/tree/main/MultiPruner)
-- [HashAttention: Semantic Sparsity for Faster Inference (https://arxiv.org/abs/2412.14468) Aditya ](https://arxiv.org/abs/2412.14468)
-- [Adaptive Pruning for Large Language Models with Structural Importance Awareness (https://arxiv.o](https://arxiv.org/abs/2412.15127)
-- [SlimGPT: Layer-wise Structured Pruning for Large Language Models (https://arxiv.org/abs/2412.181](https://arxiv.org/abs/2412.18110)
-- [Less is More: Towards Green Code Large Language Models via Unified Structural Pruning (https://a](https://arxiv.org/abs/2412.15921)
-- [Efficient LLM Inference using Dynamic Input Pruning and Cache-Aware Masking (https://arxiv.org/a](https://arxiv.org/abs/2412.01380)
-- [Puzzle: Distillation-Based NAS for Inference-Optimized LLMs (https://arxiv.org/abs/2411.19146) A](https://arxiv.org/abs/2411.19146)
+- [HashAttention: Semantic Sparsity for Faster Inference (https://arxiv.org/abs/2412.14468) Aditya ](https://arxiv.org/pdf/2412.14468)
+- [Adaptive Pruning for Large Language Models with Structural Importance Awareness (https://arxiv.o](https://arxiv.org/pdf/2412.15127)
+- [SlimGPT: Layer-wise Structured Pruning for Large Language Models (https://arxiv.org/abs/2412.181](https://arxiv.org/pdf/2412.18110)
+- [Less is More: Towards Green Code Large Language Models via Unified Structural Pruning (https://a](https://arxiv.org/pdf/2412.15921)
+- [Efficient LLM Inference using Dynamic Input Pruning and Cache-Aware Masking (https://arxiv.org/a](https://arxiv.org/pdf/2412.01380)
+- [Puzzle: Distillation-Based NAS for Inference-Optimized LLMs (https://arxiv.org/abs/2411.19146) A](https://arxiv.org/pdf/2411.19146)
 - [(https://github.com/yaolu-zjut/Navigation-LLM-layer-pruning) Reassessing Layer Pruning in LLMs: ](https://github.com/yaolu-zjut/Navigation-LLM-layer-pruning)
-- [Layer Importance and Hallucination Analysis in Large Language Models via Enhanced Activation Var](https://arxiv.org/abs/2411.10069)
+- [Layer Importance and Hallucination Analysis in Large Language Models via Enhanced Activation Var](https://arxiv.org/pdf/2411.10069)
 - [(https://github.com/GATECH-EIC/AmoebaLLM) () AmoebaLLM: Constructing Any-Shape Large Language Mo](https://github.com/GATECH-EIC/AmoebaLLM)
-- [Scaling Law for Post-training after Model Pruning (https://arxiv.org/abs/2411.10272) Xiaodong Ch](https://arxiv.org/abs/2411.10272)
+- [Scaling Law for Post-training after Model Pruning (https://arxiv.org/abs/2411.10272) Xiaodong Ch](https://arxiv.org/pdf/2411.10272)
 - [(https://github.com/hexuandeng/DRPruning) DRPruning: Efficient Large Language Model Pruning thro](https://github.com/hexuandeng/DRPruning)
 - [(https://github.com/thunlp/SparsingLaw) Sparsing Law: Towards Large Language Models with Greater](https://github.com/thunlp/SparsingLaw)
-- [AVSS: Layer Importance Evaluation in Large Language Models via Activation Variance-Sparsity Anal](https://arxiv.org/abs/2411.02117)
-- [Tailored-LLaMA: Optimizing Few-Shot Learning in Pruned LLaMA Models with Task-Specific Prompts (](https://arxiv.org/abs/2410.19185)
+- [AVSS: Layer Importance Evaluation in Large Language Models via Activation Variance-Sparsity Anal](https://arxiv.org/pdf/2411.02117)
+- [Tailored-LLaMA: Optimizing Few-Shot Learning in Pruned LLaMA Models with Task-Specific Prompts (](https://arxiv.org/pdf/2410.19185)
 - [(https://github.com/AboveParadise/LLMCBench) LLMCBench: Benchmarking Large Language Model Compre](https://github.com/AboveParadise/LLMCBench)
-- [Beyond 2:4: exploring V:N:M sparsity for efficient transformer inference on GPUs (https://arxiv.](https://arxiv.org/abs/2410.16135)
+- [Beyond 2:4: exploring V:N:M sparsity for efficient transformer inference on GPUs (https://arxiv.](https://arxiv.org/pdf/2410.16135)
 - [(https://github.com/IST-DASLab/EvoPress) EvoPress: Towards Optimal Dynamic Model Compression via](https://github.com/IST-DASLab/EvoPress)
-- [FedSpaLLM: Federated Pruning of Large Language Models (https://arxiv.org/abs/2410.14852) Guangji](https://arxiv.org/abs/2410.14852)
+- [FedSpaLLM: Federated Pruning of Large Language Models (https://arxiv.org/abs/2410.14852) Guangji](https://arxiv.org/pdf/2410.14852)
 - [(https://github.com/piuzha/APT) Pruning Foundation Models for High Accuracy without Retraining (](https://github.com/piuzha/APT)
-- [Self-calibration for Language Model Quantization and Pruning (https://arxiv.org/abs/2410.17170) ](https://arxiv.org/abs/2410.17170)
-- [Beware of Calibration Data for Pruning Large Language Models (https://arxiv.org/abs/2410.17711) ](https://arxiv.org/abs/2410.17711)
+- [Self-calibration for Language Model Quantization and Pruning (https://arxiv.org/abs/2410.17170) ](https://arxiv.org/pdf/2410.17170)
+- [Beware of Calibration Data for Pruning Large Language Models (https://arxiv.org/abs/2410.17711) ](https://arxiv.org/pdf/2410.17711)
 - [(https://github.com/haiquanlu/AlphaPruning) () AlphaPruning: Using Heavy-Tailed Self Regularizat](https://github.com/haiquanlu/AlphaPruning)
-- [Beyond Linear Approximations: A Novel Pruning Approach for Attention Matrix (https://arxiv.org/a](https://arxiv.org/abs/2410.11261)
+- [Beyond Linear Approximations: A Novel Pruning Approach for Attention Matrix (https://arxiv.org/a](https://arxiv.org/pdf/2410.11261)
 - [(https://github.com/ZhengaoLi/DISP-LLM-Dimension-Independent-Structural-Pruning) () DISP-LLM: Di](https://github.com/ZhengaoLi/DISP-LLM-Dimension-Independent-Structural-Pruning)
-- [() Self-Data Distillation for Recovering Quality in Pruned Large Language Models (https://arxiv.](https://arxiv.org/abs/2410.09982)
-- [LLM-Rank: A Graph Theoretical Approach to Pruning Large Language Models (https://arxiv.org/abs/2](https://arxiv.org/abs/2410.13299)
+- [() Self-Data Distillation for Recovering Quality in Pruned Large Language Models (https://arxiv.](https://arxiv.org/pdf/2410.09982)
+- [LLM-Rank: A Graph Theoretical Approach to Pruning Large Language Models (https://arxiv.org/abs/2](https://arxiv.org/pdf/2410.13299)
 - [(https://github.com/abx393/llm-pruning-calibration-data) () Is C4 Dataset Optimal for Pruning? A](https://github.com/abx393/llm-pruning-calibration-data)
-- [Mitigating Copy Bias in In-Context Learning through Neuron Pruning (https://arxiv.org/abs/2410.0](https://arxiv.org/abs/2410.01288)
+- [Mitigating Copy Bias in In-Context Learning through Neuron Pruning (https://arxiv.org/abs/2410.0](https://arxiv.org/pdf/2410.01288)
 - [(https://github.com/IntelLabs/Hardware-Aware-Automated-Machine-Learning/tree/main/SQFT) () () ()](https://github.com/IntelLabs/Hardware-Aware-Automated-Machine-Learning/tree/main/SQFT)
 - [(https://github.com/PiotrNawrot/sparse-frontier) The Sparse Frontier: Sparse Attention Trade-off](https://github.com/PiotrNawrot/sparse-frontier)
 - [(https://github.com/woominsong/Simba) () Sparsified State-Space Models are Efficient Highway Net](https://github.com/woominsong/Simba)

@@ -32,27 +32,27 @@
 
 | 资源 | 作者 | 适合什么时候读 |
 | --- | --- | --- |
-| [Introduction to Applied Linear Algebra](https://web.stanford.edu/~boyd/vmls/) | Boyd & Vandenberghe | 想要面向应用、少证明的线性代数，官网提供全书 PDF |
+| [Introduction to Applied Linear Algebra](../library/applied-linear-algebra-vmls.pdf) | Boyd & Vandenberghe | 想要面向应用、少证明的线性代数，官网提供全书 PDF |
 | [Immersive Linear Algebra](https://immersivemath.com/ila/index.html) | Ström 等 | 每张图都能拖动的线性代数教材 |
 | [Introduction to Probability for Data Science](https://probability4datascience.com/) | Stanley Chan | 概率论与数据科学例子一起讲，附代码 |
 | [Seeing Theory](https://seeing-theory.brown.edu/) | 布朗大学 | 用交互图形理解概率与统计 |
-| [The Matrix Calculus You Need For Deep Learning](https://arxiv.org/abs/1802.01528) | Parr & Howard | 看不懂反向传播里的矩阵求导时 |
-| [Convex Optimization](https://web.stanford.edu/~boyd/cvxbook/) | Boyd & Vandenberghe | 想弄清优化算法为什么收敛 |
-| [Think DSP](https://greenteapress.com/wp/think-dsp/) | Allen Downey | 会写 Python，想从代码入手学信号处理 |
-| [Linear Algebra Done Right](https://linear.axler.net/) | Sheldon Axler | 第 4 版全书免费 PDF，强调线性算子与不变子空间 |
+| [The Matrix Calculus You Need For Deep Learning](../library/matrix-calculus-for-dl.pdf) | Parr & Howard | 看不懂反向传播里的矩阵求导时 |
+| [Convex Optimization](../library/convex-optimization.pdf) | Boyd & Vandenberghe | 想弄清优化算法为什么收敛 |
+| [Think DSP](../library/think-dsp.pdf) | Allen Downey | 会写 Python，想从代码入手学信号处理 |
+| [Linear Algebra Done Right](../library/linear-algebra-done-right-4e.pdf) | Sheldon Axler | 第 4 版全书免费 PDF，强调线性算子与不变子空间 |
 | [MIT 18.065 矩阵方法](https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/) | Gilbert Strang | 数据分析、信号处理与机器学习中的矩阵方法 |
-| [The Matrix Cookbook](https://www.math.uwaterloo.ca/~hwolkowi/matrixcookbook.pdf) | Petersen & Pedersen | 矩阵求导、分解与恒等式速查手册（PDF） |
+| [The Matrix Cookbook](../library/matrix-cookbook.pdf) | Petersen & Pedersen | 矩阵求导、分解与恒等式速查手册（PDF） |
 | [鸢尾花书 Visualize-ML](https://github.com/Visualize-ML) | 姜伟生 | 全彩图解数学、统计与机器学习的开源书系 |
 | [Stat 110 概率论](https://projects.iq.harvard.edu/stat110) | Joe Blitzstein (Harvard) | 经典概率论公开课，附完整视频与习题 |
 | [High-Dimensional Probability](https://www.math.uci.edu/~rvershyn/papers/HDP-book/HDP-book.html) | Roman Vershynin | 高维概率与随机矩阵理论（官方免费 PDF） |
-| [Information Theory, Inference, and Learning Algorithms](https://www.inference.org.uk/itprnn/book.pdf) | David MacKay | 信息论、贝叶斯推断与机器学习经典（PDF） |
-| [Computational Optimal Transport](https://arxiv.org/abs/1803.00567) | Peyré & Cuturi | 现代机器学习中传输距离与 Sinkhorn 方法 |
+| [Information Theory, Inference, and Learning Algorithms](../library/information-theory-mackay.pdf) | David MacKay | 信息论、贝叶斯推断与机器学习经典（PDF） |
+| [Computational Optimal Transport](https://arxiv.org/pdf/1803.00567) | Peyré & Cuturi | 现代机器学习中传输距离与 Sinkhorn 方法 |
 | [Data-Driven Science and Engineering](https://databookuw.com/) | Brunton & Kutz | SVD、傅里叶、小波与动力学系统建模 |
 | [Think Bayes (2e)](https://allendowney.github.io/ThinkBayes2/) | Allen Downey | 用 Python 代码直觉化理解贝叶斯统计 |
 | [Think Stats (3e)](https://allendowney.github.io/ThinkStats/) | Allen Downey | 面向程序员的探索性统计与假设检验 |
 | [Foundations of Signal Processing](https://www.fourierandwavelets.org/) | Vetterli 等 | EPFL 信号处理、采样与小波变换权威教材 |
 | [Algorithms for Optimization](https://algorithmsbook.com/optimization/) | Kochenderfer & Wheeler | 梯度法、拟牛顿、随机与无导数优化（官方 PDF） |
-| [Mathematics of Deep Learning](https://arxiv.org/abs/2112.14364) | Berner 等 | 深度学习理论中的逼近、优化与泛化 |
+| [Mathematics of Deep Learning](../library/math-of-deep-learning.pdf) | Berner 等 | 深度学习理论中的逼近、优化与泛化 |
 
 ## 书籍
 
@@ -96,14 +96,14 @@
 - [Better Explained](https://betterexplained.com/)：直觉化理解 e、傅里叶与向量
 - [Interactive Linear Algebra (Georgia Tech)](https://textbooks.math.gatech.edu/ila/)：带可交互 3D 图的教材
 - [All of Statistics 课程主页](https://www.stat.cmu.edu/~larry/all-of-statistics/)：CMU 统计学精华
-- [Probability Cheatsheet (Harvard)](https://static1.squarespace.com/static/54bf3241e4b0f0d81bf7ff36/t/55e9494fe4b011aed10e48e5/1441352015658/probability_cheatsheet.pdf)：概率论 10 页速查 PDF
+- [Probability Cheatsheet (Harvard)](../library/probability-cheatsheet.pdf)：概率论 10 页速查 PDF
 - [SciPy Signal 官方教程](https://docs.scipy.org/doc/scipy/tutorial/signal.html)：滤波、频谱与重采样
 - [PyWavelets 官方文档](https://pywavelets.readthedocs.io/en/latest/)：Python 离散/连续小波变换
 - [Wavelet Tutorial (Torrence & Compo)](https://paos.colorado.edu/research/wavelets/)：气象与地球科学小波经典指南
 - [Visualizing Information Theory (colah)](https://colah.github.io/posts/2015-09-Visual-Information/)：信息论可视化经典
 - [Distill: Why Momentum Really Works](https://distill.pub/2017/momentum/)：交互图解动量优化
 - [Stanford CS224n Math Review](https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf)：矩阵与概率快速复习
-- [Introduction to Probability (Grinstead & Snell)](https://math.dartmouth.edu/~prob/prob/prob.pdf)：开源概率教材 PDF
+- [Introduction to Probability (Grinstead & Snell)](../library/probability-grinstead-snell.pdf)：开源概率教材 PDF
 - [Optimal Transport in ML (MIT)](https://github.com/PythonOT/POT)：Python 最优传输库 POT
 - [CVXPY 官方文档](https://www.cvxpy.org/)：Python 凸优化建模工具
 - [SymPy 官方文档](https://docs.sympy.org/latest/index.html)：Python 符号微积分与代数
@@ -138,8 +138,8 @@
 - [Probabilistic Programming Wiki](https://www.probabilitycourse.com/)：免费完整在线概率与随机过程教材
 - [OpenIntro Statistics](https://www.openintro.org/book/os/)：开源免费统计入门教科书
 - [Dive into Linear Algebra (NumPy)](https://numpy.org/doc/stable/reference/routines.linalg.html)：NumPy 线性代数官方参考
-- [Stanford CS229 概率论速查](https://cs229.stanford.edu/section/cs229-prob.pdf)：机器学习必备概率复习 PDF
-- [Stanford CS229 线性代数速查](https://cs229.stanford.edu/section/cs229-linalg.pdf)：机器学习必备线性代数复习 PDF
+- [Stanford CS229 概率论速查](../library/cs229-prob-review.pdf)：机器学习必备概率复习 PDF
+- [Stanford CS229 线性代数速查](../library/cs229-linalg-review.pdf)：机器学习必备线性代数复习 PDF
 
 ### 开源数学书单与进阶专题
 - [Essence of linear algebra - 3blue1brown](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)
@@ -161,7 +161,7 @@
 - [Needham](https://www.vdgf.space)
 - [Borcherds lectures](https://www.youtube.com/playlist?list=PL8yHsr3EFj51F9XZ_Ka4bLnQoxTdMx0AL)
 - [Trefethen & Bau](https://epubs.siam.org/doi/10.1137/1.9781611977165)
-- [Boyd Convex Optimization](https://stanford.edu/~boyd/cvxbook)
+- [Boyd Convex Optimization](../library/convex-optimization.pdf)
 - [Milne](https://www.jmilne.org/math/CourseNotes/ANT.pdf)
 - [Borcherds](https://www.youtube.com/playlist?list=PL8yHsr3EFj52Qf7lc3HHvHRdIysxEcj1H)
 - [ISL - Hastie & Tibshirani](https://www.youtube.com/watch?v=5N9V07EIfIg&list=PLOg0ngHtcqbPTlZzRHA2ocQZqB1D_qZ5V)
@@ -170,7 +170,7 @@
 - [MIT Computational Thinking (Julia)](https://computationalthinking.mit.edu/Spring21)
 - [Matrix Methods in Data Analysis, Signal Processing, and Machine Learning](https://ocw.mit.edu/courses/mathematics/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018)
 - [Book of Proof - Richard Hammack](https://richardhammack.github.io/BookOfProof)
-- [Linear Algebra Done Right - Sheldon Axler (4th ed., free)](https://linear.axler.net/LADR4e.pdf)
+- [Linear Algebra Done Right - Sheldon Axler (4th ed., free)](../library/linear-algebra-done-right-4e.pdf)
 - [Fourier Analysis - Steve Brunton](https://www.youtube.com/playlist?list=PLMrJAkhIeNNT_Xh3Oy0Y4LTj0Oxo8GqsC)
 - [Complex Analysis - Steven Miller (Williams College)](https://www.youtube.com/playlist?list=PL71JUoXcec_mmLm9psjMKo1FYBXS9WHb7)
 - [Crash Course in Complex Analysis - Steve Brunton](https://www.youtube.com/playlist?list=PLMrJAkhIeNNQBRslPb7I0yTnES981R8Cg)

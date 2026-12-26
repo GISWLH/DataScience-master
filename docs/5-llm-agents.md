@@ -34,8 +34,8 @@
 ## 从这里开始
 
 1. [Hugging Face LLM 课程](https://huggingface.co/learn/llm-course/zh-CN/chapter1/1)：中文，从分词、微调到部署，边学边跑。
-2. [Happy-LLM](https://github.com/datawhalechina/happy-llm)：Datawhale 的开源教程，从原理到亲手搭一个小模型。
-3. [A practical guide to building agents](https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf)（PDF）：OpenAI 写给第一次做智能体的团队。
+2. [Happy-LLM](../library/happy-llm.pdf)：Datawhale 的开源教程，从原理到亲手搭一个小模型。
+3. [A practical guide to building agents](../library/openai-practical-guide-to-building-agents.pdf)（PDF）：OpenAI 写给第一次做智能体的团队。
 
 ## 教材与课程
 
@@ -43,29 +43,29 @@
 | --- | --- | --- |
 | [Speech and Language Processing (3e 草稿)](https://web.stanford.edu/~jurafsky/slp3/) | Jurafsky & Martin | NLP 标准教材，持续更新，含对话系统章节 |
 | [Foundations of Large Language Models](https://arxiv.org/abs/2501.09223) | 肖桐、朱靖波 | 系统读一本讲预训练、提示与对齐的书（[本仓库 PDF](../library/foundations-of-llms.pdf)） |
-| [大语言模型](https://llmbook-zh.github.io/) | 赵鑫等，中国人民大学 | 中文教材，官网提供 PDF |
+| [大语言模型](../library/llmbook-zh.pdf) | 赵鑫等，中国人民大学 | 中文教材，官网提供 PDF |
 | [大规模语言模型：从理论到实践](https://intro-llm.github.io/) | 张奇等，复旦大学 | 偏训练与工程实现的中文教材 |
 | [CS336: Language Modeling from Scratch](https://cs336.stanford.edu/) | 斯坦福大学 | 想从零写出并训练一个语言模型 |
 | [LLMs from Scratch](https://github.com/rasbt/LLMs-from-scratch) | Sebastian Raschka | 用 PyTorch 逐步实现类 GPT 模型 |
 | [开源大模型食用指南](https://github.com/datawhalechina/self-llm) | Datawhale | 在自己的机器上部署和微调开源模型 |
-| [A Survey of Large Language Models](https://arxiv.org/abs/2303.18223) | 赵鑫等 | 需要一份全景综述 |
+| [A Survey of Large Language Models](../library/llm-survey.pdf) | 赵鑫等 | 需要一份全景综述 |
 
 ## 奠基论文
 
 | 论文 | 年份 | 带来了什么 |
 | --- | :---: | --- |
-| [Attention Is All You Need](https://arxiv.org/abs/1706.03762) | 2017 | Transformer |
-| [BERT](https://arxiv.org/abs/1810.04805) | 2018 | 预训练加微调的范式 |
-| [Scaling Laws for Neural Language Models](https://arxiv.org/abs/2001.08361) | 2020 | 规模、数据与算力如何决定损失 |
-| [Language Models are Few-Shot Learners (GPT-3)](https://arxiv.org/abs/2005.14165) | 2020 | 上下文学习 |
-| [Retrieval-Augmented Generation](https://arxiv.org/abs/2005.11401) | 2020 | 让模型先检索再回答；另见 [RAG 综述](https://arxiv.org/abs/2312.10997) |
-| [CLIP](https://arxiv.org/abs/2103.00020) | 2021 | 用文字监督学习图像表示 |
-| [LoRA](https://arxiv.org/abs/2106.09685) | 2021 | 低成本微调 |
+| [Attention Is All You Need](../library/attention-is-all-you-need.pdf) | 2017 | Transformer |
+| [BERT](../library/bert.pdf) | 2018 | 预训练加微调的范式 |
+| [Scaling Laws for Neural Language Models](../library/scaling-laws.pdf) | 2020 | 规模、数据与算力如何决定损失 |
+| [Language Models are Few-Shot Learners (GPT-3)](../library/gpt-3.pdf) | 2020 | 上下文学习 |
+| [Retrieval-Augmented Generation](../library/rag.pdf) | 2020 | 让模型先检索再回答；另见 [RAG 综述](../library/rag-survey.pdf) |
+| [CLIP](https://arxiv.org/pdf/2103.00020) | 2021 | 用文字监督学习图像表示 |
+| [LoRA](../library/lora.pdf) | 2021 | 低成本微调 |
 | [Chain-of-Thought Prompting](https://arxiv.org/abs/2201.11903) | 2022 | 让模型写出推理步骤（[PDF](../library/chain-of-thought-2022.pdf)） |
-| [InstructGPT](https://arxiv.org/abs/2203.02155) | 2022 | 用人类反馈对齐模型，ChatGPT 的前身 |
-| [Training Compute-Optimal LLMs (Chinchilla)](https://arxiv.org/abs/2203.15556) | 2022 | 重新平衡参数量与数据量 |
-| [FlashAttention](https://arxiv.org/abs/2205.14135) | 2022 | 更快、更省显存的精确注意力 |
-| [Constitutional AI](https://arxiv.org/abs/2212.08073) | 2022 | 用成文原则和 AI 反馈做对齐 |
+| [InstructGPT](../library/instructgpt.pdf) | 2022 | 用人类反馈对齐模型，ChatGPT 的前身 |
+| [Training Compute-Optimal LLMs (Chinchilla)](../library/chinchilla.pdf) | 2022 | 重新平衡参数量与数据量 |
+| [FlashAttention](../library/flashattention.pdf) | 2022 | 更快、更省显存的精确注意力 |
+| [Constitutional AI](../library/constitutional-ai.pdf) | 2022 | 用成文原则和 AI 反馈做对齐 |
 | [Direct Preference Optimization](https://arxiv.org/abs/2305.18290) | 2023 | 不训练奖励模型的偏好对齐（[PDF](../library/dpo-2023.pdf)） |
 | [vLLM / PagedAttention](https://arxiv.org/abs/2309.06180) | 2023 | 高吞吐的推理服务（[PDF](../library/vllm-pagedattention-2023.pdf)） |
 
@@ -75,30 +75,30 @@
 
 | 报告 | 机构 | 时间 |
 | --- | --- | :---: |
-| [GPT-4 Technical Report](https://arxiv.org/abs/2303.08774) | OpenAI | 2023-03 |
-| [The Llama 3 Herd of Models](https://arxiv.org/abs/2407.21783) | Meta | 2024-07 |
-| [DeepSeek-V3 Technical Report](https://arxiv.org/abs/2412.19437) | DeepSeek | 2024-12 |
-| [DeepSeek-R1](https://arxiv.org/abs/2501.12948) | DeepSeek | 2025-01 |
-| [Qwen3 Technical Report](https://arxiv.org/abs/2505.09388) | 阿里巴巴 | 2025-05 |
-| [Gemini 2.5](https://arxiv.org/abs/2507.06261) | Google | 2025-07 |
-| [Kimi K2: Open Agentic Intelligence](https://arxiv.org/abs/2507.20534) | 月之暗面 | 2025-07 |
-| [gpt-oss-120b & gpt-oss-20b Model Card](https://arxiv.org/abs/2508.10925) | OpenAI | 2025-08 |
-| [Kimi K2.5: Visual Agentic Intelligence](https://arxiv.org/abs/2602.02276) | 月之暗面 | 2026-02 |
+| [GPT-4 Technical Report](../library/gpt-4-technical-report.pdf) | OpenAI | 2023-03 |
+| [The Llama 3 Herd of Models](../library/llama-3.pdf) | Meta | 2024-07 |
+| [DeepSeek-V3 Technical Report](../library/deepseek-v3.pdf) | DeepSeek | 2024-12 |
+| [DeepSeek-R1](../library/deepseek-r1.pdf) | DeepSeek | 2025-01 |
+| [Qwen3 Technical Report](../library/qwen3.pdf) | 阿里巴巴 | 2025-05 |
+| [Gemini 2.5](https://arxiv.org/pdf/2507.06261) | Google | 2025-07 |
+| [Kimi K2: Open Agentic Intelligence](https://arxiv.org/pdf/2507.20534) | 月之暗面 | 2025-07 |
+| [gpt-oss-120b & gpt-oss-20b Model Card](https://arxiv.org/pdf/2508.10925) | OpenAI | 2025-08 |
+| [Kimi K2.5: Visual Agentic Intelligence](https://arxiv.org/pdf/2602.02276) | 月之暗面 | 2026-02 |
 | [GLM-5: from Vibe Coding to Agentic Engineering](https://arxiv.org/abs/2602.15763)（[PDF](../library/glm-5-2026.pdf)） | 智谱 | 2026-02 |
-| [DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence](https://arxiv.org/abs/2606.19348) | DeepSeek | 2026 |
+| [DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence](../library/deepseek-v4.pdf) | DeepSeek | 2026 |
 | [GPT-5.6 System Card](https://deploymentsafety.openai.com/gpt-5-6) | OpenAI | 2026 |
-| [Kimi K3: Open Frontier Intelligence](https://arxiv.org/abs/2607.24653) | 月之暗面 | 2026-07 |
+| [Kimi K3: Open Frontier Intelligence](../library/kimi-k3.pdf) | 月之暗面 | 2026-07 |
 | [GPT-6.3 Astra System Card](https://deploymentsafety.openai.com/gpt-6-3-astra) | OpenAI | 2026 |
 | [LLaMA](https://arxiv.org/abs/2302.13971)（[PDF](../library/llama-2023.pdf)） | Meta | 2023-02 |
-| [Qwen Technical Report](https://arxiv.org/abs/2309.16609) | 阿里巴巴 | 2023-09 |
-| [Gemini 1.5](https://arxiv.org/abs/2403.05530) | Google | 2024-03 |
+| [Qwen Technical Report](https://arxiv.org/pdf/2309.16609) | 阿里巴巴 | 2023-09 |
+| [Gemini 1.5](https://arxiv.org/pdf/2403.05530) | Google | 2024-03 |
 | [Phi-3 Technical Report](https://arxiv.org/abs/2404.14219)（[PDF](../library/phi-3-2024.pdf)） | Microsoft | 2024-04 |
-| [DeepSeek-V2](https://arxiv.org/abs/2405.04434) | DeepSeek | 2024-05 |
+| [DeepSeek-V2](../library/deepseek-v2.pdf) | DeepSeek | 2024-05 |
 | [Tulu 3](https://arxiv.org/abs/2411.15124)（[PDF](../library/tulu3-2024.pdf)） | AI2 | 2024-11 |
 | [Phi-4 Technical Report](https://arxiv.org/abs/2412.08905)（[PDF](../library/phi-4-2024.pdf)） | Microsoft | 2024-12 |
 | [2 OLMo 2 Furious](https://arxiv.org/abs/2501.00656)（[PDF](../library/olmo-2-2025.pdf)） | AI2 | 2025-01 |
-| [Gemma 3 Technical Report](https://arxiv.org/abs/2503.19786) | Google | 2025-03 |
-| [Qwen2.5-VL](https://arxiv.org/abs/2502.13923) | 阿里巴巴 | 2025-02 |
+| [Gemma 3 Technical Report](../library/gemma3.pdf) | Google | 2025-03 |
+| [Qwen2.5-VL](https://arxiv.org/pdf/2502.13923) | 阿里巴巴 | 2025-02 |
 
 更多 OpenAI 系统卡见 [Deployment Safety Hub](https://deploymentsafety.openai.com/)。
 
@@ -106,10 +106,10 @@
 
 | 文档 | 机构 | 讲什么 |
 | --- | --- | --- |
-| [A practical guide to building agents](https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf)（PDF） | OpenAI | 何时该用智能体，如何设计工具、编排与护栏 |
-| [Identifying and scaling AI use cases](https://cdn.openai.com/business-guides-and-resources/identifying-and-scaling-ai-use-cases.pdf)（PDF） | OpenAI | 怎样在组织里找到值得做的 AI 场景 |
-| [AI in the Enterprise](https://cdn.openai.com/business-guides-and-resources/ai-in-the-enterprise.pdf)（PDF） | OpenAI | 企业落地案例与经验 |
-| [A business leader's guide to working with agents](https://cdn.openai.com/business-guides-and-resources/a-business-leaders-guide-to-working-with-agents.pdf)（PDF） | OpenAI | 写给管理者的智能体入门 |
+| [A practical guide to building agents](../library/openai-practical-guide-to-building-agents.pdf)（PDF） | OpenAI | 何时该用智能体，如何设计工具、编排与护栏 |
+| [Identifying and scaling AI use cases](../library/openai-identifying-and-scaling-ai-use-cases.pdf)（PDF） | OpenAI | 怎样在组织里找到值得做的 AI 场景 |
+| [AI in the Enterprise](../library/openai-ai-in-the-enterprise.pdf)（PDF） | OpenAI | 企业落地案例与经验 |
+| [A business leader's guide to working with agents](../library/openai-leaders-guide-to-agents.pdf)（PDF） | OpenAI | 写给管理者的智能体入门 |
 | [Model Spec](https://model-spec.openai.com/) | OpenAI | 模型应当如何表现的公开规范 |
 | [OpenAI Cookbook](https://developers.openai.com/cookbook) | OpenAI | 可直接运行的示例 |
 | [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents) | Anthropic | 从简单工作流到智能体的常用模式 |
@@ -124,7 +124,7 @@
 | 资源 | 作者 | 适合什么时候读 |
 | --- | --- | --- |
 | [ReAct](https://arxiv.org/abs/2210.03629) | Yao 等 | 推理与行动交替，大多数智能体的原型（[PDF](../library/react-2022.pdf)） |
-| [Toolformer](https://arxiv.org/abs/2302.04761) | Meta | 模型怎样学会调用工具 |
+| [Toolformer](../library/toolformer.pdf) | Meta | 模型怎样学会调用工具 |
 | [SWE-bench](https://arxiv.org/abs/2310.06770) | Jimenez 等 | 用真实 GitHub 问题评测编程能力（[PDF](../library/swe-bench-2023.pdf)） |
 | [Model Context Protocol](https://modelcontextprotocol.io/) | 开放标准 | 把工具和数据接入模型 |
 | [Hello-Agents](https://github.com/datawhalechina/hello-agents) | Datawhale | 中文，从零构建智能体 |
@@ -137,12 +137,12 @@
 
 | 资源 | 年份 | 适合什么时候读 |
 | --- | :---: | --- |
-| [Neural Approaches to Conversational AI](https://arxiv.org/abs/1809.08267) | 2018 | 先弄清问答、任务型与闲聊三类对话系统 |
-| [Recipes for Building an Open-Domain Chatbot](https://arxiv.org/abs/2004.13637) | 2020 | 开放域聊天需要哪些能力 |
-| [LaMDA](https://arxiv.org/abs/2201.08239) | 2022 | 对话模型的质量、安全与事实性 |
-| [MT-Bench 与 Chatbot Arena](https://arxiv.org/abs/2306.05685) | 2023 | 用模型和人来评判对话质量 |
-| [τ-bench](https://arxiv.org/abs/2406.12045) | 2024 | 评测会调用工具、要遵守规则的客服智能体 |
-| [Moshi](https://arxiv.org/abs/2410.00037) | 2024 | 实时、全双工的语音对话 |
+| [Neural Approaches to Conversational AI](https://arxiv.org/pdf/1809.08267) | 2018 | 先弄清问答、任务型与闲聊三类对话系统 |
+| [Recipes for Building an Open-Domain Chatbot](https://arxiv.org/pdf/2004.13637) | 2020 | 开放域聊天需要哪些能力 |
+| [LaMDA](https://arxiv.org/pdf/2201.08239) | 2022 | 对话模型的质量、安全与事实性 |
+| [MT-Bench 与 Chatbot Arena](https://arxiv.org/pdf/2306.05685) | 2023 | 用模型和人来评判对话质量 |
+| [τ-bench](../library/tau-bench.pdf) | 2024 | 评测会调用工具、要遵守规则的客服智能体 |
+| [Moshi](https://arxiv.org/pdf/2410.00037) | 2024 | 实时、全双工的语音对话 |
 
 ## 安全与治理
 
@@ -170,17 +170,17 @@
 - [nanoGPT (Karpathy)](https://github.com/karpathy/nanoGPT)：最简洁的 GPT 训练与微调实现
 - [llm-course (mlabonne)](https://github.com/mlabonne/llm-course)：高星 LLM 完整路线图与 Colab 实践
 - [Awesome-LLM (Hannibal046)](https://github.com/Hannibal046/Awesome-LLM)：大模型论文、工具与开源模型总览
-- [Llama 3.1](https://arxiv.org/abs/2307.09288)
+- [Llama 3.1](https://arxiv.org/pdf/2307.09288)
 - [FineWeb](https://huggingface.co/spaces/HuggingFaceFW/blogpost-fineweb-v1)
 - [RedPajama v2](https://www.together.ai/blog/redpajama-data-v2)
 - [nanotron](https://github.com/huggingface/nanotron)
 - [SmolLM2](https://github.com/huggingface/smollm)
 - [Parallel training](https://www.andrew.cmu.edu/course/11-667/lectures/W10L2%20Scaling%20Up%20Parallel%20Training.pdf)
-- [Distributed training](https://arxiv.org/abs/2407.20018)
+- [Distributed training](https://arxiv.org/pdf/2407.20018)
 - [OLMo 2](https://allenai.org/olmo)
 - [LLM360](https://www.llm360.ai)
 - [💾 LLM Datasets](https://github.com/mlabonne/llm-datasets)
-- [Auto-Evol](https://arxiv.org/abs/2406.00770)
+- [Auto-Evol](https://arxiv.org/pdf/2406.00770)
 - [Synthetic Data Generator](https://huggingface.co/spaces/argilla/synthetic-data-generator)
 - [NeMo-Curator](https://github.com/NVIDIA/NeMo-Curator)
 - [Distilabel](https://distilabel.argilla.io/dev/sections/pipeline_samples)
@@ -204,11 +204,11 @@
 
 ### 微调、偏好对齐与强化学习后训练（SFT / LoRA / RLHF / DPO）
 - [DoRA (arXiv:2402.09353)](https://arxiv.org/abs/2402.09353)：权重分解低秩自适应微调（[PDF](../library/dora-2024.pdf)）
-- [GaLore (arXiv:2403.03507)](https://arxiv.org/abs/2403.03507)：梯度低秩投影大幅省显存
-- [NEFTune (arXiv:2310.05914)](https://arxiv.org/abs/2310.05914)：嵌入加噪提升指令微调质量
-- [KTO (arXiv:2402.01306)](https://arxiv.org/abs/2402.01306)：无需成对数据的前景理论对齐
-- [ORPO (arXiv:2403.07691)](https://arxiv.org/abs/2403.07691)：无参考模型的单阶段偏好优化
-- [SimPO (arXiv:2405.14831)](https://arxiv.org/abs/2405.14831)：平均对数概率无参考偏好对齐
+- [GaLore (arXiv:2403.03507)](https://arxiv.org/pdf/2403.03507)：梯度低秩投影大幅省显存
+- [NEFTune (arXiv:2310.05914)](https://arxiv.org/pdf/2310.05914)：嵌入加噪提升指令微调质量
+- [KTO (arXiv:2402.01306)](../library/kto.pdf)：无需成对数据的前景理论对齐
+- [ORPO (arXiv:2403.07691)](../library/orpo.pdf)：无参考模型的单阶段偏好优化
+- [SimPO (arXiv:2405.14831)](../library/simpo.pdf)：平均对数概率无参考偏好对齐
 - [LLaMA-Factory](https://github.com/hiyouga/LLaMA-Factory)：一站式开源大模型微调与对齐平台
 - [Unsloth](https://github.com/unslothai/unsloth)：极速低显存单卡微调与 GRPO 训练
 - [Axolotl](https://github.com/axolotl-ai-cloud/axolotl)：配置驱动的 LLM 后训练框架
@@ -232,8 +232,8 @@
 - [Axolotl - Documentation](https://axolotl-ai-cloud.github.io/axolotl)
 - [Mastering LLMs](https://parlance-labs.com/education)
 - [LoRA insights](https://lightning.ai/pages/community/lora-insights)
-- [GRPO](https://arxiv.org/abs/2402.03300)
-- [PPO](https://arxiv.org/abs/1707.06347)
+- [GRPO](../library/deepseekmath-grpo.pdf)
+- [PPO](https://arxiv.org/pdf/1707.06347)
 - [Illustrating RLHF](https://huggingface.co/blog/rlhf)
 - [LLM Training: RLHF and Its Alternatives](https://magazine.sebastianraschka.com/p/llm-training-rlhf-and-its-alternatives)
 - [Preference Tuning LLMs](https://huggingface.co/blog/pref-tuning)
@@ -241,23 +241,23 @@
 - [Fine-tune with GRPO](https://huggingface.co/learn/llm-course/en/chapter12/5)
 - [DPO Wandb logs](https://wandb.ai/alexander-vishnevskiy/dpo/reports/TRL-Original-DPO--Vmlldzo1NjI4MTc4)
 - [llama.cpp](https://github.com/ggerganov/llama.cpp)
-- [GPTQ](https://arxiv.org/abs/2210.17323)
+- [GPTQ](../library/gptq.pdf)
 - [EXL2](https://github.com/turboderp/exllamav2)
-- [AWQ](https://arxiv.org/abs/2306.00978)
+- [AWQ](../library/awq.pdf)
 - [4-bit LLM Quantization with GPTQ](https://mlabonne.github.io/blog/posts/4_bit_Quantization_with_GPTQ.html)
 - [Understanding Activation-Aware Weight Quantization](https://medium.com/friendliai/understanding-activation-aware-weight-quantization-awq-boosting-inference-serving-efficiency-in-10bb0faf63a8)
 - [SmoothQuant on Llama 2 7B](https://github.com/mit-han-lab/smoothquant/blob/main/examples/smoothquant_llama_demo.ipynb)
 - [DeepSpeed Model Compression](https://www.deepspeed.ai/tutorials/model-compression)
 
 ### 推理大模型与测试时计算扩展（Reasoning / CoT / RLVR）
-- [s1: Simple test-time scaling (arXiv:2501.19393)](https://arxiv.org/abs/2501.19393)：极简预算强制测试时扩展推理
-- [Self-Rewarding Language Models (arXiv:2401.10020)](https://arxiv.org/abs/2401.10020)：模型自我迭代生成偏好数据
+- [s1: Simple test-time scaling (arXiv:2501.19393)](../library/s1-test-time-scaling.pdf)：极简预算强制测试时扩展推理
+- [Self-Rewarding Language Models (arXiv:2401.10020)](https://arxiv.org/pdf/2401.10020)：模型自我迭代生成偏好数据
 - [Open-R1 (Hugging Face)](https://github.com/huggingface/open-r1)：完全开源复现 DeepSeek-R1 流水线
-- [LLaDA (arXiv:2502.09992)](https://arxiv.org/abs/2502.09992)：掩码扩散大语言模型探索
+- [LLaDA (arXiv:2502.09992)](../library/llada.pdf)：掩码扩散大语言模型探索
 
 ### 检索增强生成与知识系统（RAG / GraphRAG）
 - [GraphRAG (arXiv:2404.16130)](https://arxiv.org/abs/2404.16130)：基于知识图谱社区摘要的全局 RAG（[PDF](../library/graphrag-2024.pdf)）
-- [CRAG (arXiv:2401.15884)](https://arxiv.org/abs/2401.15884)：带检索评估纠错的自适应 RAG
+- [CRAG (arXiv:2401.15884)](https://arxiv.org/pdf/2401.15884)：带检索评估纠错的自适应 RAG
 - [LlamaIndex](https://www.llamaindex.ai/)：数据连接与 Agentic RAG 核心框架
 - [Haystack](https://haystack.deepset.ai/)：模块化企业级 RAG 与流水线引擎
 - [RAGAS](https://docs.ragas.io/)：无标注自动化 RAG 评测框架
@@ -329,14 +329,14 @@
 
 ### 智能体架构、协议与编程/GUI 智能体（Agents / MCP）
 - [Voyager (arXiv:2305.16291)](https://arxiv.org/abs/2305.16291)：持续学习技能库的开放世界智能体（[PDF](../library/voyager-2023.pdf)）
-- [Reflexion (arXiv:2304.05128)](https://arxiv.org/abs/2304.05128)：语言自我反思强化学习智能体
-- [Generative Agents (arXiv:2304.03442)](https://arxiv.org/abs/2304.03442)：斯坦福 AI 小镇记忆与规划架构
-- [SWE-agent (arXiv:2405.15793)](https://arxiv.org/abs/2405.15793)：面向代码仓的智能体-计算机接口
-- [OpenHands (arXiv:2407.16741)](https://arxiv.org/abs/2407.16741)：开源通用软件开发智能体平台
-- [MetaGPT (arXiv:2308.00352)](https://arxiv.org/abs/2308.00352)：SOP 驱动的多智能体协作框架
-- [OSWorld (arXiv:2404.07972)](https://arxiv.org/abs/2404.07972)：真实桌面操作系统多模态评测
-- [WebArena (arXiv:2307.13854)](https://arxiv.org/abs/2307.13854)：可复现真实网页任务评测环境
-- [GAIA (arXiv:2311.12983)](https://arxiv.org/abs/2311.12983)：通用 AI 助手真实世界基准
+- [Reflexion (arXiv:2304.05128)](../library/reflexion.pdf)：语言自我反思强化学习智能体
+- [Generative Agents (arXiv:2304.03442)](../library/generative-agents.pdf)：斯坦福 AI 小镇记忆与规划架构
+- [SWE-agent (arXiv:2405.15793)](../library/swe-agent.pdf)：面向代码仓的智能体-计算机接口
+- [OpenHands (arXiv:2407.16741)](../library/openhands.pdf)：开源通用软件开发智能体平台
+- [MetaGPT (arXiv:2308.00352)](https://arxiv.org/pdf/2308.00352)：SOP 驱动的多智能体协作框架
+- [OSWorld (arXiv:2404.07972)](https://arxiv.org/pdf/2404.07972)：真实桌面操作系统多模态评测
+- [WebArena (arXiv:2307.13854)](https://arxiv.org/pdf/2307.13854)：可复现真实网页任务评测环境
+- [GAIA (arXiv:2311.12983)](../library/gaia.pdf)：通用 AI 助手真实世界基准
 - [MCP Official Python SDK](https://github.com/modelcontextprotocol/python-sdk)：模型上下文协议官方 Python SDK
 - [LangGraph](https://langchain-ai.github.io/langgraph/)：有状态图编排的可靠智能体框架
 - [PydanticAI](https://ai.pydantic.dev/)：类型安全的生产级 Python Agent 框架
@@ -429,33 +429,33 @@
 - [Inalpha (https://github.com/mirror29/inalpha)](https://github.com/mirror29/inalpha)
 
 ### 开源大模型与前沿里程碑索引
-- [2017-06](https://arxiv.org/pdf/1706.03762.pdf)
+- [2017-06](../library/attention-is-all-you-need.pdf)
 - [2018-06](https://www.cs.ubc.ca/~amuham01/LING530/papers/radford2018improving.pdf)
 - [2018-10](https://aclanthology.org/N19-1423.pdf)
 - [2019-02](https://d4mucfpksywv.cloudfront.net/better-language-models/language_models_are_unsupervised_multitask_learners.pdf)
 - [2019-09](https://arxiv.org/pdf/1909.08053.pdf)
 - [2019-10](https://jmlr.org/papers/v21/20-074.html)
-- [2019-10](https://arxiv.org/pdf/1910.02054.pdf)
-- [2020-01](https://arxiv.org/pdf/2001.08361.pdf)
+- [2019-10](../library/zero-memory-opt.pdf)
+- [2020-01](../library/scaling-laws.pdf)
 - [2020-05](https://papers.nips.cc/paper/2020/file/1457c0d6bfcb4967418bfb8ac142f64a-Paper.pdf)
-- [2021-01](https://arxiv.org/pdf/2101.03961.pdf)
+- [2021-01](../library/switch-transformer.pdf)
 - [2021-08](https://arxiv.org/pdf/2107.03374.pdf)
 - [2021-08](https://arxiv.org/pdf/2108.07258.pdf)
 - [2021-09](https://openreview.net/forum?id=gEZrGCozdqR)
-- [2021-10](https://arxiv.org/abs/2110.08207)
+- [2021-10](https://arxiv.org/pdf/2110.08207)
 - [2021-12](https://arxiv.org/pdf/2112.06905.pdf)
 - [2021-12](https://www.semanticscholar.org/paper/WebGPT%3A-Browser-assisted-question-answering-with-Nakano-Hilton/2f3efe44083af91cef562c1a3451eee2f8601d22)
 - [2021-12](https://www.deepmind.com/publications/improving-language-models-by-retrieving-from-trillions-of-tokens)
 - [2021-12](https://arxiv.org/pdf/2112.11446.pdf)
-- [2022-01](https://arxiv.org/pdf/2201.11903.pdf)
+- [2022-01](../library/chain-of-thought-2022.pdf)
 - [2022-01](https://arxiv.org/pdf/2201.08239.pdf)
-- [2022-01](https://arxiv.org/abs/2206.14858)
+- [2022-01](https://arxiv.org/pdf/2206.14858)
 - [2022-01](https://arxiv.org/pdf/2201.11990.pdf)
-- [2022-03](https://arxiv.org/pdf/2203.02155.pdf)
+- [2022-03](../library/instructgpt.pdf)
 - [2022-04](https://arxiv.org/pdf/2204.02311.pdf)
-- [2022-04](https://arxiv.org/pdf/2203.15556)
+- [2022-04](../library/chinchilla.pdf)
 - [2022-05](https://arxiv.org/pdf/2205.01068.pdf)
-- [2022-05](https://arxiv.org/abs/2205.05131v1)
+- [2022-05](https://arxiv.org/pdf/2205.05131v1)
 - [2022-06](https://openreview.net/pdf?id=yzkSU5zdwD)
 - [2022-06](https://github.com/google/BIG-bench)
 - [2022-06](https://arxiv.org/pdf/2206.06336.pdf)
@@ -468,26 +468,26 @@
 - [2022-12](https://arxiv.org/pdf/2212.12017)
 - [2023-01](https://arxiv.org/pdf/2301.13688.pdf)
 - [2023-02](https://research.facebook.com/publications/llama-open-and-efficient-foundation-language-models)
-- [2023-02](https://arxiv.org/abs/2302.14045)
-- [2023-03](https://arxiv.org/abs/2303.06349)
+- [2023-02](https://arxiv.org/pdf/2302.14045)
+- [2023-03](https://arxiv.org/pdf/2303.06349)
 - [2023-03](https://palm-e.github.io)
 - [2023-03](https://openai.com/research/gpt-4)
-- [2023-04](https://arxiv.org/abs/2304.08485)
-- [2023-04](https://arxiv.org/abs/2304.01373)
-- [2023-05](https://arxiv.org/abs/2305.03047)
+- [2023-04](https://arxiv.org/pdf/2304.08485)
+- [2023-04](https://arxiv.org/pdf/2304.01373)
+- [2023-05](https://arxiv.org/pdf/2305.03047)
 - [2023-05](https://ai.google/static/documents/palm2techreport.pdf)
-- [2023-05](https://arxiv.org/abs/2305.13048)
-- [2023-05](https://arxiv.org/pdf/2305.18290.pdf)
+- [2023-05](../library/rwkv-2023.pdf)
+- [2023-05](../library/dpo-2023.pdf)
 - [2023-05](https://arxiv.org/pdf/2305.10601.pdf)
 - [2023-07](https://arxiv.org/pdf/2307.09288.pdf)
 - [2023-10](https://arxiv.org/pdf/2310.06825.pdf)
-- [2023-12](https://arxiv.org/pdf/2312.00752)
-- [2024-02](https://arxiv.org/abs/2402.00838)
-- [2024-05](https://arxiv.org/abs/2405.21060)
-- [2024-06](https://arxiv.org/abs/2406.17557)
-- [2024-09](https://arxiv.org/abs/2409.02060)
-- [2024-12](https://arxiv.org/abs/2412.15115)
-- [2024-12](https://arxiv.org/abs/2412.19437v1)
+- [2023-12](../library/mamba-2023.pdf)
+- [2024-02](https://arxiv.org/pdf/2402.00838)
+- [2024-05](../library/mamba2-2024.pdf)
+- [2024-06](https://arxiv.org/pdf/2406.17557)
+- [2024-09](https://arxiv.org/pdf/2409.02060)
+- [2024-12](https://arxiv.org/pdf/2412.15115)
+- [2024-12](../library/deepseek-v3.pdf)
 - [Chatbot Arena Leaderboard](https://huggingface.co/spaces/lmsys/chatbot-arena-leaderboard)
 - [LiveBench](https://livebench.ai)
 - [Open LLM Leaderboard](https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard)
@@ -522,8 +522,8 @@
 
 ### 评测基准与机制可解释性
 - [GPQA (arXiv:2311.12022)](https://arxiv.org/abs/2311.12022)：博士级防搜索科学推理基准（[PDF](../library/gpqa-2023.pdf)）
-- [MMLU-Pro (arXiv:2405.18392)](https://arxiv.org/abs/2405.18392)：更难更稳健的多学科推理基准
-- [LiveCodeBench (arXiv:2403.07974)](https://arxiv.org/abs/2403.07974)：持续更新防污染代码评测基准
+- [MMLU-Pro (arXiv:2405.18392)](https://arxiv.org/pdf/2405.18392)：更难更稳健的多学科推理基准
+- [LiveCodeBench (arXiv:2403.07974)](https://arxiv.org/pdf/2403.07974)：持续更新防污染代码评测基准
 - [lm-evaluation-harness](https://github.com/EleutherAI/lm-evaluation-harness)：EleutherAI 标准大模型评测框架
 - [OpenCompass](https://github.com/open-compass/opencompass)：司南：开源全面中文/多模态评测平台
 - [Transformer Circuits (Anthropic)](https://transformer-circuits.pub/)：机制可解释性电路与稀疏自编码器论文集
@@ -541,51 +541,51 @@
 - [pyvene](https://github.com/stanfordnlp/pyvene)
 - [ViT-Prisma](https://github.com/soniajoseph/ViT-Prisma)
 - [pyreft](https://github.com/stanfordnlp/pyreft)
-- [🌟Locate, Steer, and Improve: A Practical Survey of Actionable Mechanistic Interpretability in La](https://arxiv.org/abs/2601.14004)
-- [A Survey on Sparse Autoencoders: Interpreting the Internal Mechanisms of Large Language Models](https://arxiv.org/abs/2503.05613)
-- [Representation Engineering for Large-Language Models: Survey and Research Challenges](http://arxiv.org/abs/2502.17601)
+- [🌟Locate, Steer, and Improve: A Practical Survey of Actionable Mechanistic Interpretability in La](https://arxiv.org/pdf/2601.14004)
+- [A Survey on Sparse Autoencoders: Interpreting the Internal Mechanisms of Large Language Models](https://arxiv.org/pdf/2503.05613)
+- [Representation Engineering for Large-Language Models: Survey and Research Challenges](https://arxiv.org/pdf/2502.17601)
 - [Toward Transparent AI: A Survey on Interpreting the Inner Structures of Deep Neural Networks](https://ieeexplore.ieee.org/abstract/document/10136140)
 - [Neuron-level Interpretation of Deep NLP Models: A Survey](https://aclanthology.org/2022.tacl-1.74)
 - [Explainability for Large Language Models: A Survey](https://dl.acm.org/doi/10.1145/3639372)
-- [Opening the Black Box of Large Language Models: Two Views on Holistic Interpretability](http://arxiv.org/abs/2402.10688)
-- [Usable XAI: 10 Strategies Towards Exploiting Explainability in the LLM Era](http://arxiv.org/abs/2403.08946)
-- [Mechanistic Interpretability for AI Safety -- A Review](http://arxiv.org/abs/2404.14082)
-- [A Primer on the Inner Workings of Transformer-based Language Models](https://arxiv.org/abs/2405.00208)
-- [🌟A Practical Review of Mechanistic Interpretability for Transformer-Based Language Models](http://arxiv.org/abs/2407.02646)
-- [Internal Consistency and Self-Feedback in Large Language Models: A Survey](https://arxiv.org/abs/2407.14507)
-- [The Quest for the Right Mediator: A History, Survey, and Theoretical Grounding of Causal Interpr](https://arxiv.org/abs/2408.01416)
-- [Attention Heads of Large Language Models: A Survey](https://arxiv.org/abs/2409.03752) · [Code](https://github.com/IAAR-Shanghai/Awesome-Attention-Heads)
+- [Opening the Black Box of Large Language Models: Two Views on Holistic Interpretability](https://arxiv.org/pdf/2402.10688)
+- [Usable XAI: 10 Strategies Towards Exploiting Explainability in the LLM Era](https://arxiv.org/pdf/2403.08946)
+- [Mechanistic Interpretability for AI Safety -- A Review](https://arxiv.org/pdf/2404.14082)
+- [A Primer on the Inner Workings of Transformer-based Language Models](https://arxiv.org/pdf/2405.00208)
+- [🌟A Practical Review of Mechanistic Interpretability for Transformer-Based Language Models](https://arxiv.org/pdf/2407.02646)
+- [Internal Consistency and Self-Feedback in Large Language Models: A Survey](https://arxiv.org/pdf/2407.14507)
+- [The Quest for the Right Mediator: A History, Survey, and Theoretical Grounding of Causal Interpr](https://arxiv.org/pdf/2408.01416)
+- [Attention Heads of Large Language Models: A Survey](https://arxiv.org/pdf/2409.03752) · [Code](https://github.com/IAAR-Shanghai/Awesome-Attention-Heads)
 - [Large Language Model Alignment: A Survey](https://arxiv.org/abs//2309.15025)
-- [AI Alignment: A Comprehensive Survey](https://arxiv.org/abs/2310.19852) · [Code](https://github.com/PKU-Alignment/AlignmentSurvey)
-- [Patchscopes: A Unifying Framework for Inspecting Hidden Representations of Language Models](http://arxiv.org/abs/2401.06102)
-- [LatentQA: Teaching LLMs to Decode Activations Into Natural Language](https://arxiv.org/abs/2412.08686)
-- [Activation Oracles: Training and Evaluating LLMs as General-Purpose Activation Explainers](https://arxiv.org/abs/2512.15674)
-- [Predictive Concept Decoders: Training Scalable End-to-End Interpretability Assistants](https://arxiv.org/abs/2512.15712)
+- [AI Alignment: A Comprehensive Survey](https://arxiv.org/pdf/2310.19852) · [Code](https://github.com/PKU-Alignment/AlignmentSurvey)
+- [Patchscopes: A Unifying Framework for Inspecting Hidden Representations of Language Models](https://arxiv.org/pdf/2401.06102)
+- [LatentQA: Teaching LLMs to Decode Activations Into Natural Language](https://arxiv.org/pdf/2412.08686)
+- [Activation Oracles: Training and Evaluating LLMs as General-Purpose Activation Explainers](https://arxiv.org/pdf/2512.15674)
+- [Predictive Concept Decoders: Training Scalable End-to-End Interpretability Assistants](https://arxiv.org/pdf/2512.15712)
 - [🌟interpreting GPT: the logit lens](https://www.lesswrong.com/posts/AcKRB8wDpdaN6v6ru/interpreting-gpt-the-logit-lens)
 - [🌟Analyzing Transformers in Embedding Space](https://aclanthology.org/2023.acl-long.893)
-- [Eliciting Latent Predictions from Transformers with the Tuned Lens](https://arxiv.org/abs/2303.08112)
-- [arxiv 2310](http://arxiv.org/abs/2310.07325)
+- [Eliciting Latent Predictions from Transformers with the Tuned Lens](https://arxiv.org/pdf/2303.08112)
+- [arxiv 2310](https://arxiv.org/pdf/2310.07325)
 - [Future Lens: Anticipating Subsequent Tokens from a Single Hidden State](https://aclanthology.org/2023.conll-1.37)
-- [SelfIE: Self-Interpretation of Large Language Model Embeddings](https://arxiv.org/abs/2403.10949)
+- [SelfIE: Self-Interpretation of Large Language Model Embeddings](https://arxiv.org/pdf/2403.10949)
 - [InversionView: A General-Purpose Method for Reading Information from Neural Activations](https://openreview.net/forum?id=P7MW0FahEq)
-- [Enhancing Neural Network Transparency through Representation Analysis](https://arxiv.org/abs/2310.01405)
-- [Analyzing And Editing Inner Mechanisms of Backdoored Language Models](http://arxiv.org/abs/2302.12461)
-- [Finding Alignments Between Interpretable Causal Variables and Distributed Neural Representations](https://arxiv.org/abs/2303.02536)
-- [Localizing Model Behavior with Path Patching](https://arxiv.org/abs/2304.05969)
+- [Enhancing Neural Network Transparency through Representation Analysis](https://arxiv.org/pdf/2310.01405)
+- [Analyzing And Editing Inner Mechanisms of Backdoored Language Models](https://arxiv.org/pdf/2302.12461)
+- [Finding Alignments Between Interpretable Causal Variables and Distributed Neural Representations](https://arxiv.org/pdf/2303.02536)
+- [Localizing Model Behavior with Path Patching](https://arxiv.org/pdf/2304.05969)
 - [Interpretability at Scale: Identifying Causal Mechanisms in Alpaca](https://proceedings.neurips.cc/paper_files/paper/2023/hash/f6a8b109d4d4fd64c75e94aaf85d9697-Abstract-Conference.html)
 - [Towards Best Practices of Activation Patching in Language Models: Metrics and Methods](https://openreview.net/forum?id=Hf17y6u9BC)
 - [Is This the Subspace You Are Looking for? An Interpretability Illusion for Subspace Activation P](https://openreview.net/forum?id=Ebt7JgMHv1)
-- [CausalGym: Benchmarking causal interpretability methods on linguistic tasks](http://arxiv.org/abs/2402.12560)
-- [🌟How to use and interpret activation patching](http://arxiv.org/abs/2404.15255)
+- [CausalGym: Benchmarking causal interpretability methods on linguistic tasks](https://arxiv.org/pdf/2402.12560)
+- [🌟How to use and interpret activation patching](https://arxiv.org/pdf/2404.15255)
 - [Towards Automated Circuit Discovery for Mechanistic Interpretability](https://proceedings.neurips.cc/paper_files/paper/2023/hash/34e1dbe95d34d7ebaf99b9bcaeb5b2be-Abstract-Conference.html)
-- [Neuron to Graph: Interpreting Language Model Neurons at Scale](https://arxiv.org/abs/2305.19911)
-- [Discovering Variable Binding Circuitry with Desiderata](http://arxiv.org/abs/2307.03637)
+- [Neuron to Graph: Interpreting Language Model Neurons at Scale](https://arxiv.org/pdf/2305.19911)
+- [Discovering Variable Binding Circuitry with Desiderata](https://arxiv.org/pdf/2307.03637)
 - [Discovering Knowledge-Critical Subnetworks in Pretrained Language Models](https://openreview.net/forum?id=Mkdwvl3Y8L)
-- [Attribution Patching Outperforms Automated Circuit Discovery](https://arxiv.org/abs/2310.10348)
-- [Have Faith in Faithfulness: Going Beyond Circuit Overlap When Finding Model Mechanisms](http://arxiv.org/abs/2403.17806)
-- [Sparse Feature Circuits: Discovering and Editing Interpretable Causal Graphs in Language Models](https://arxiv.org/abs/2403.19647)
-- [Automatically Identifying Local and Global Circuits with Linear Computation Graphs](https://arxiv.org/abs/2405.13868)
-- [Sparse Autoencoders Enable Scalable and Reliable Circuit Identification in Language Models](http://arxiv.org/abs/2405.12522)
+- [Attribution Patching Outperforms Automated Circuit Discovery](https://arxiv.org/pdf/2310.10348)
+- [Have Faith in Faithfulness: Going Beyond Circuit Overlap When Finding Model Mechanisms](https://arxiv.org/pdf/2403.17806)
+- [Sparse Feature Circuits: Discovering and Editing Interpretable Causal Graphs in Language Models](https://arxiv.org/pdf/2403.19647)
+- [Automatically Identifying Local and Global Circuits with Linear Computation Graphs](https://arxiv.org/pdf/2405.13868)
+- [Sparse Autoencoders Enable Scalable and Reliable Circuit Identification in Language Models](https://arxiv.org/pdf/2405.12522)
 - [Hypothesis Testing the Circuit Hypothesis in LLMs](https://openreview.net/forum?id=ibSNv9cldu)
 - [Sparse Autoencoders Find Highly Interpretable Features in Language Models](https://openreview.net/forum?id=F76bwRSLeK)
 - [Open Source Sparse Autoencoders for all Residual Stream Layers of GPT2-Small](https://www.alignmentforum.org/posts/f9EgfLSurAiqRJySD/open-source-sparse-autoencoders-for-all-residual-stream)

@@ -26,7 +26,7 @@ ON = ["#fff", "#fff", "#fff", "#1d2227", "#1d2227", "#fff", "#fff"]
 
 REPO = "https://github.com/GISWLH/DataScience-master"
 FILES = sorted((ROOT / "docs").glob("[1-7]-*.md"))
-GENERIC = {"PDF", "GitHub", "课程主页", "官网", "主页", "在线阅读", "课程", "视频", "代码", "教程", "链接", "网站", "电子书"}
+GENERIC = {"PDF", "pdf", "GitHub", "课程主页", "官网", "主页", "在线阅读", "课程", "视频", "代码", "教程", "链接", "网站", "电子书"}
 LINK = re.compile(r"\[((?:[^\[\]]|\[[^\[\]]*\])*)\]\(((?:[^()\s]|\([^()\s]*\))+)\)")
 
 
@@ -100,10 +100,16 @@ def resources(chapter, index):
             continue
         bold = re.search(r"\*\*(.+?)\*\*", row)
         cells = [c.strip() for c in row.strip().strip("|").split("|")] if row.startswith("|") else []
+        last_name = ""
         for text, url in LINK.findall(row):
             name = plain(text)
-            if (name in GENERIC or len(name) < 3) and bold:
-                name = plain(bold.group(1))
+            if name in GENERIC or len(name) < 3:
+                if bold:
+                    name = plain(bold.group(1))
+                elif last_name:
+                    name = f"{last_name} ({name})"
+            else:
+                last_name = name
             if not name or (name, url) in seen:
                 continue
             seen.add((name, url))

@@ -56,8 +56,8 @@
 点封面打开。
 
 <p align="center">
-<a href="books/MATHEMATICS_FOR_MACHINE_LEARNING.pdf"><img src="assets/readme/books/1-1-1.webp" width="25%" align="top" alt="Mathematics for Machine Learning" title="Mathematics for Machine Learning"></a><a href="books/%E6%99%AE%E6%9E%97%E6%96%AF%E9%A1%BF%E5%BE%AE%E7%A7%AF%E5%88%86%E8%AF%BB%E6%9C%AC%28%E8%8B%B1%E6%96%87%E7%89%88%29.pdf"><img src="assets/readme/books/1-1-2.webp" width="25%" align="top" alt="The Calculus Lifesaver" title="The Calculus Lifesaver"></a><a href="https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/"><img src="assets/readme/books/1-1-3.webp" width="25%" align="top" alt="MIT 18.06 线性代数" title="MIT 18.06 线性代数"></a><a href="https://web.stanford.edu/~boyd/vmls/"><img src="assets/readme/books/1-1-4.webp" width="25%" align="top" alt="Introduction to Applied Linear Algebra" title="Introduction to Applied Linear Algebra"></a>
-<a href="https://web.stanford.edu/~boyd/cvxbook/"><img src="assets/readme/books/1-2-1.webp" width="25%" align="top" alt="Convex Optimization" title="Convex Optimization"></a><a href="https://probability4datascience.com/"><img src="assets/readme/books/1-2-2.webp" width="25%" align="top" alt="Introduction to Probability for Data Science" title="Introduction to Probability for Data Science"></a><a href="https://linear.axler.net/"><img src="assets/readme/books/1-2-3.webp" width="25%" align="top" alt="Linear Algebra Done Right" title="Linear Algebra Done Right"></a><a href="https://greenteapress.com/wp/think-dsp/"><img src="assets/readme/books/1-2-4.webp" width="25%" align="top" alt="Think DSP" title="Think DSP"></a>
+<a href="books/MATHEMATICS_FOR_MACHINE_LEARNING.pdf"><img src="assets/readme/books/1-1-1.webp" width="25%" align="top" alt="Mathematics for Machine Learning" title="Mathematics for Machine Learning"></a><a href="books/%E6%99%AE%E6%9E%97%E6%96%AF%E9%A1%BF%E5%BE%AE%E7%A7%AF%E5%88%86%E8%AF%BB%E6%9C%AC%28%E8%8B%B1%E6%96%87%E7%89%88%29.pdf"><img src="assets/readme/books/1-1-2.webp" width="25%" align="top" alt="The Calculus Lifesaver" title="The Calculus Lifesaver"></a><a href="https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/"><img src="assets/readme/books/1-1-3.webp" width="25%" align="top" alt="MIT 18.06 线性代数" title="MIT 18.06 线性代数"></a><a href="library/applied-linear-algebra-vmls.pdf"><img src="assets/readme/books/1-1-4.webp" width="25%" align="top" alt="Introduction to Applied Linear Algebra" title="Introduction to Applied Linear Algebra"></a>
+<a href="library/convex-optimization.pdf"><img src="assets/readme/books/1-2-1.webp" width="25%" align="top" alt="Convex Optimization" title="Convex Optimization"></a><a href="https://probability4datascience.com/"><img src="assets/readme/books/1-2-2.webp" width="25%" align="top" alt="Introduction to Probability for Data Science" title="Introduction to Probability for Data Science"></a><a href="library/linear-algebra-done-right-4e.pdf"><img src="assets/readme/books/1-2-3.webp" width="25%" align="top" alt="Linear Algebra Done Right" title="Linear Algebra Done Right"></a><a href="library/think-dsp.pdf"><img src="assets/readme/books/1-2-4.webp" width="25%" align="top" alt="Think DSP" title="Think DSP"></a>
 </p>
 
 | 书名 / 课程 | 资源 | 说明 |
@@ -70,27 +70,27 @@
 
 | 资源 | 作者 | 适合什么时候读 |
 | --- | --- | --- |
-| [Introduction to Applied Linear Algebra](https://web.stanford.edu/~boyd/vmls/) | Boyd & Vandenberghe | 想要面向应用、少证明的线性代数，官网提供全书 PDF |
+| [Introduction to Applied Linear Algebra](library/applied-linear-algebra-vmls.pdf) | Boyd & Vandenberghe | 想要面向应用、少证明的线性代数，官网提供全书 PDF |
 | [Immersive Linear Algebra](https://immersivemath.com/ila/index.html) | Ström 等 | 每张图都能拖动的线性代数教材 |
 | [Introduction to Probability for Data Science](https://probability4datascience.com/) | Stanley Chan | 概率论与数据科学例子一起讲，附代码 |
 | [Seeing Theory](https://seeing-theory.brown.edu/) | 布朗大学 | 用交互图形理解概率与统计 |
-| [The Matrix Calculus You Need For Deep Learning](https://arxiv.org/abs/1802.01528) | Parr & Howard | 看不懂反向传播里的矩阵求导时 |
-| [Convex Optimization](https://web.stanford.edu/~boyd/cvxbook/) | Boyd & Vandenberghe | 想弄清优化算法为什么收敛 |
-| [Think DSP](https://greenteapress.com/wp/think-dsp/) | Allen Downey | 会写 Python，想从代码入手学信号处理 |
-| [Linear Algebra Done Right](https://linear.axler.net/) | Sheldon Axler | 第 4 版全书免费 PDF，强调线性算子与不变子空间 |
+| [The Matrix Calculus You Need For Deep Learning](library/matrix-calculus-for-dl.pdf) | Parr & Howard | 看不懂反向传播里的矩阵求导时 |
+| [Convex Optimization](library/convex-optimization.pdf) | Boyd & Vandenberghe | 想弄清优化算法为什么收敛 |
+| [Think DSP](library/think-dsp.pdf) | Allen Downey | 会写 Python，想从代码入手学信号处理 |
+| [Linear Algebra Done Right](library/linear-algebra-done-right-4e.pdf) | Sheldon Axler | 第 4 版全书免费 PDF，强调线性算子与不变子空间 |
 | [MIT 18.065 矩阵方法](https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/) | Gilbert Strang | 数据分析、信号处理与机器学习中的矩阵方法 |
-| [The Matrix Cookbook](https://www.math.uwaterloo.ca/~hwolkowi/matrixcookbook.pdf) | Petersen & Pedersen | 矩阵求导、分解与恒等式速查手册（PDF） |
+| [The Matrix Cookbook](library/matrix-cookbook.pdf) | Petersen & Pedersen | 矩阵求导、分解与恒等式速查手册（PDF） |
 | [鸢尾花书 Visualize-ML](https://github.com/Visualize-ML) | 姜伟生 | 全彩图解数学、统计与机器学习的开源书系 |
 | [Stat 110 概率论](https://projects.iq.harvard.edu/stat110) | Joe Blitzstein (Harvard) | 经典概率论公开课，附完整视频与习题 |
 | [High-Dimensional Probability](https://www.math.uci.edu/~rvershyn/papers/HDP-book/HDP-book.html) | Roman Vershynin | 高维概率与随机矩阵理论（官方免费 PDF） |
-| [Information Theory, Inference, and Learning Algorithms](https://www.inference.org.uk/itprnn/book.pdf) | David MacKay | 信息论、贝叶斯推断与机器学习经典（PDF） |
-| [Computational Optimal Transport](https://arxiv.org/abs/1803.00567) | Peyré & Cuturi | 现代机器学习中传输距离与 Sinkhorn 方法 |
+| [Information Theory, Inference, and Learning Algorithms](library/information-theory-mackay.pdf) | David MacKay | 信息论、贝叶斯推断与机器学习经典（PDF） |
+| [Computational Optimal Transport](https://arxiv.org/pdf/1803.00567) | Peyré & Cuturi | 现代机器学习中传输距离与 Sinkhorn 方法 |
 | [Data-Driven Science and Engineering](https://databookuw.com/) | Brunton & Kutz | SVD、傅里叶、小波与动力学系统建模 |
 | [Think Bayes (2e)](https://allendowney.github.io/ThinkBayes2/) | Allen Downey | 用 Python 代码直觉化理解贝叶斯统计 |
 | [Think Stats (3e)](https://allendowney.github.io/ThinkStats/) | Allen Downey | 面向程序员的探索性统计与假设检验 |
 | [Foundations of Signal Processing](https://www.fourierandwavelets.org/) | Vetterli 等 | EPFL 信号处理、采样与小波变换权威教材 |
 | [Algorithms for Optimization](https://algorithmsbook.com/optimization/) | Kochenderfer & Wheeler | 梯度法、拟牛顿、随机与无导数优化（官方 PDF） |
-| [Mathematics of Deep Learning](https://arxiv.org/abs/2112.14364) | Berner 等 | 深度学习理论中的逼近、优化与泛化 |
+| [Mathematics of Deep Learning](library/math-of-deep-learning.pdf) | Berner 等 | 深度学习理论中的逼近、优化与泛化 |
 
 ### 信号处理
 
@@ -134,14 +134,14 @@
 - [Better Explained](https://betterexplained.com/)：直觉化理解 e、傅里叶与向量
 - [Interactive Linear Algebra (Georgia Tech)](https://textbooks.math.gatech.edu/ila/)：带可交互 3D 图的教材
 - [All of Statistics 课程主页](https://www.stat.cmu.edu/~larry/all-of-statistics/)：CMU 统计学精华
-- [Probability Cheatsheet (Harvard)](https://static1.squarespace.com/static/54bf3241e4b0f0d81bf7ff36/t/55e9494fe4b011aed10e48e5/1441352015658/probability_cheatsheet.pdf)：概率论 10 页速查 PDF
+- [Probability Cheatsheet (Harvard)](library/probability-cheatsheet.pdf)：概率论 10 页速查 PDF
 - [SciPy Signal 官方教程](https://docs.scipy.org/doc/scipy/tutorial/signal.html)：滤波、频谱与重采样
 - [PyWavelets 官方文档](https://pywavelets.readthedocs.io/en/latest/)：Python 离散/连续小波变换
 - [Wavelet Tutorial (Torrence & Compo)](https://paos.colorado.edu/research/wavelets/)：气象与地球科学小波经典指南
 - [Visualizing Information Theory (colah)](https://colah.github.io/posts/2015-09-Visual-Information/)：信息论可视化经典
 - [Distill: Why Momentum Really Works](https://distill.pub/2017/momentum/)：交互图解动量优化
 - [Stanford CS224n Math Review](https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf)：矩阵与概率快速复习
-- [Introduction to Probability (Grinstead & Snell)](https://math.dartmouth.edu/~prob/prob/prob.pdf)：开源概率教材 PDF
+- [Introduction to Probability (Grinstead & Snell)](library/probability-grinstead-snell.pdf)：开源概率教材 PDF
 - [Optimal Transport in ML (MIT)](https://github.com/PythonOT/POT)：Python 最优传输库 POT
 - [CVXPY 官方文档](https://www.cvxpy.org/)：Python 凸优化建模工具
 - [SymPy 官方文档](https://docs.sympy.org/latest/index.html)：Python 符号微积分与代数
@@ -176,8 +176,8 @@
 - [Probabilistic Programming Wiki](https://www.probabilitycourse.com/)：免费完整在线概率与随机过程教材
 - [OpenIntro Statistics](https://www.openintro.org/book/os/)：开源免费统计入门教科书
 - [Dive into Linear Algebra (NumPy)](https://numpy.org/doc/stable/reference/routines.linalg.html)：NumPy 线性代数官方参考
-- [Stanford CS229 概率论速查](https://cs229.stanford.edu/section/cs229-prob.pdf)：机器学习必备概率复习 PDF
-- [Stanford CS229 线性代数速查](https://cs229.stanford.edu/section/cs229-linalg.pdf)：机器学习必备线性代数复习 PDF
+- [Stanford CS229 概率论速查](library/cs229-prob-review.pdf)：机器学习必备概率复习 PDF
+- [Stanford CS229 线性代数速查](library/cs229-linalg-review.pdf)：机器学习必备线性代数复习 PDF
 
 </details>
 
@@ -203,7 +203,7 @@
 - [Needham](https://www.vdgf.space)
 - [Borcherds lectures](https://www.youtube.com/playlist?list=PL8yHsr3EFj51F9XZ_Ka4bLnQoxTdMx0AL)
 - [Trefethen & Bau](https://epubs.siam.org/doi/10.1137/1.9781611977165)
-- [Boyd Convex Optimization](https://stanford.edu/~boyd/cvxbook)
+- [Boyd Convex Optimization](library/convex-optimization.pdf)
 - [Milne](https://www.jmilne.org/math/CourseNotes/ANT.pdf)
 - [Borcherds](https://www.youtube.com/playlist?list=PL8yHsr3EFj52Qf7lc3HHvHRdIysxEcj1H)
 - [ISL - Hastie & Tibshirani](https://www.youtube.com/watch?v=5N9V07EIfIg&list=PLOg0ngHtcqbPTlZzRHA2ocQZqB1D_qZ5V)
@@ -212,7 +212,7 @@
 - [MIT Computational Thinking (Julia)](https://computationalthinking.mit.edu/Spring21)
 - [Matrix Methods in Data Analysis, Signal Processing, and Machine Learning](https://ocw.mit.edu/courses/mathematics/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018)
 - [Book of Proof - Richard Hammack](https://richardhammack.github.io/BookOfProof)
-- [Linear Algebra Done Right - Sheldon Axler (4th ed., free)](https://linear.axler.net/LADR4e.pdf)
+- [Linear Algebra Done Right - Sheldon Axler (4th ed., free)](library/linear-algebra-done-right-4e.pdf)
 - [Fourier Analysis - Steve Brunton](https://www.youtube.com/playlist?list=PLMrJAkhIeNNT_Xh3Oy0Y4LTj0Oxo8GqsC)
 - [Complex Analysis - Steven Miller (Williams College)](https://www.youtube.com/playlist?list=PL71JUoXcec_mmLm9psjMKo1FYBXS9WHb7)
 - [Crash Course in Complex Analysis - Steve Brunton](https://www.youtube.com/playlist?list=PLMrJAkhIeNNQBRslPb7I0yTnES981R8Cg)
@@ -243,7 +243,7 @@
 
 1. [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/)：NumPy、pandas、Matplotlib、scikit-learn 一本打通，官网可读全文。
 2. [Python for Data Analysis](https://wesmckinney.com/book)：pandas 作者写的第三版，在线免费。
-3. [Hello 算法](https://www.hello-algo.com/)：动画图解数据结构与算法，中文，可一键运行。
+3. [Hello 算法](library/hello-algo-zh-python.pdf)：动画图解数据结构与算法，中文，可一键运行。
 
 ### 书籍
 
@@ -253,7 +253,7 @@
 <a href="books/Python%E7%BC%96%E7%A8%8B%EF%BC%9A%E4%BB%8E%E5%85%A5%E9%97%A8%E5%88%B0%E5%AE%9E%E8%B7%B5.pdf"><img src="assets/readme/books/2-1-1.webp" width="25%" align="top" alt="Python Crash Course" title="Python Crash Course"></a><a href="books/Python%E6%95%B0%E6%8D%AE%E7%A7%91%E5%AD%A6%E6%89%8B%E5%86%8C.pdf"><img src="assets/readme/books/2-1-2.webp" width="25%" align="top" alt="Python Data Science Handbook" title="Python Data Science Handbook"></a><a href="books/matplotlibbook.pdf"><img src="assets/readme/books/2-1-3.webp" width="25%" align="top" alt="Scientific Visualization: Python + Matplotlib" title="Scientific Visualization: Python + Matplotlib"></a><a href="books/%E6%B5%81%E7%95%85%E7%9A%84python.pdf"><img src="assets/readme/books/2-1-4.webp" width="25%" align="top" alt="Fluent Python" title="Fluent Python"></a>
 <a href="https://wesmckinney.com/book"><img src="assets/readme/books/2-2-1.webp" width="25%" align="top" alt="Python for Data Analysis" title="Python for Data Analysis"></a><a href="books/R%E8%AF%AD%E8%A8%80%E9%AB%98%E7%BA%A7%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%20-%E3%80%8AAdvanced%20R%E3%80%8B%E4%B8%AD%E6%96%87%E7%89%88%28%E9%A2%84%E8%A7%88%E7%89%88%29.pdf"><img src="assets/readme/books/2-2-2.webp" width="25%" align="top" alt="Advanced R" title="Advanced R"></a><a href="books/R%E6%95%B0%E6%8D%AE%E7%A7%91%E5%AD%A6.pdf"><img src="assets/readme/books/2-2-3.webp" width="25%" align="top" alt="R for Data Science" title="R for Data Science"></a><a href="books/R-data%E6%95%99%E7%A8%8B.pdf"><img src="assets/readme/books/2-2-4.webp" width="25%" align="top" alt="R Data Import/Export" title="R Data Import/Export"></a>
 <a href="books/Python%E5%9C%B0%E7%90%86%E7%A9%BA%E9%97%B4%E5%88%86%E6%9E%90%E6%8C%87%E5%8D%97%EF%BC%88%E7%AC%AC2%E7%89%88%EF%BC%89.pdf"><img src="assets/readme/books/2-3-1.webp" width="25%" align="top" alt="Learning Geospatial Analysis with Python" title="Learning Geospatial Analysis with Python"></a><a href="https://www.earthdatascience.org/courses/use-data-open-source-python/"><img src="assets/readme/books/2-3-2.webp" width="25%" align="top" alt="Use Data for Earth and Environmental Science in Open Source Python" title="Use Data for Earth and Environmental Science in Open Source Python"></a><a href="books/Python%E6%B0%94%E8%B1%A1%E6%95%B0%E6%8D%AE%E5%A4%84%E7%90%86%E4%B8%8E%E5%8F%AF%E8%A7%86%E5%8C%96.pdf"><img src="assets/readme/books/2-3-3.webp" width="25%" align="top" alt="Python 气象数据处理与可视化" title="Python 气象数据处理与可视化"></a><a href="https://py.geocompx.org/"><img src="assets/readme/books/2-3-4.webp" width="25%" align="top" alt="Geocomputation with Python" title="Geocomputation with Python"></a>
-<a href="https://www.hello-algo.com/"><img src="assets/readme/books/2-4-1.webp" width="25%" align="top" alt="Hello 算法" title="Hello 算法"></a><a href="https://clauswilke.com/dataviz/"><img src="assets/readme/books/2-4-2.webp" width="25%" align="top" alt="Fundamentals of Data Visualization" title="Fundamentals of Data Visualization"></a><a href="https://r-pkgs.org/"><img src="assets/readme/books/2-4-3.webp" width="25%" align="top" alt="R Packages (2e)" title="R Packages (2e)"></a><a href="https://ggplot2-book.org/"><img src="assets/readme/books/2-4-4.webp" width="25%" align="top" alt="ggplot2: Elegant Graphics for Data Analysis" title="ggplot2: Elegant Graphics for Data Analysis"></a>
+<a href="library/hello-algo-zh-python.pdf"><img src="assets/readme/books/2-4-1.webp" width="25%" align="top" alt="Hello 算法" title="Hello 算法"></a><a href="https://clauswilke.com/dataviz/"><img src="assets/readme/books/2-4-2.webp" width="25%" align="top" alt="Fundamentals of Data Visualization" title="Fundamentals of Data Visualization"></a><a href="https://r-pkgs.org/"><img src="assets/readme/books/2-4-3.webp" width="25%" align="top" alt="R Packages (2e)" title="R Packages (2e)"></a><a href="https://ggplot2-book.org/"><img src="assets/readme/books/2-4-4.webp" width="25%" align="top" alt="ggplot2: Elegant Graphics for Data Analysis" title="ggplot2: Elegant Graphics for Data Analysis"></a>
 <a href="https://geographicdata.science/book/"><img src="assets/readme/books/2-5-1.webp" width="25%" align="top" alt="Geographic Data Science with Python" title="Geographic Data Science with Python"></a><a href="https://r-spatial.org/book/"><img src="assets/readme/books/2-5-2.webp" width="25%" align="top" alt="Spatial Data Science" title="Spatial Data Science"></a><a href="https://www.eefabook.org/"><img src="assets/readme/books/2-5-3.webp" width="25%" align="top" alt="Cloud-Based Remote Sensing with Google Earth Engine" title="Cloud-Based Remote Sensing with Google Earth Engine"></a><a href="https://projectpythia.org/"><img src="assets/readme/books/2-5-4.webp" width="25%" align="top" alt="Project Pythia" title="Project Pythia"></a>
 </p>
 
@@ -460,7 +460,7 @@
 - [earthaccess](https://earthaccess.readthedocs.io/)：一键搜索与流式读取 NASA 地球数据
 - [Segment Geospatial (samgeo)](https://samgeo.gishub.org/)：用 SAM 系列模型分割遥感影像
 - [GeoAI (opengeos)](https://github.com/opengeos/geoai)：地理空间与遥感基础模型工具包
-- [Matplotlib Cheatsheets](https://matplotlib.org/cheatsheets/)：官方速查表 PDF
+- [Matplotlib Cheatsheets](library/matplotlib-cheatsheet-1.pdf)：官方速查表 PDF
 - [Seaborn 官方教程](https://seaborn.pydata.org/tutorial.html)：统计可视化指南
 - [Altair 声明式可视化](https://altair-viz.github.io/)：Vega-Lite 驱动的统计图表
 - [Plotly Python](https://plotly.com/python/)：交互式图表与 3D 可视化
@@ -756,8 +756,8 @@
 <p align="center">
 <a href="books/SIGAI0704-%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E7%AE%97%E6%B3%95%E5%9C%B0%E5%9B%BE.pdf"><img src="assets/readme/books/3-1-1.webp" width="25%" align="top" alt="机器学习算法地图" title="机器学习算法地图"></a><a href="books/%5B2014%5D%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E4%B8%AA%E4%BA%BA%E7%AC%94%E8%AE%B0%E5%AE%8C%E6%95%B4%E7%89%88v5.1.pdf"><img src="assets/readme/books/3-1-2.webp" width="25%" align="top" alt="斯坦福 2014 机器学习课程笔记" title="斯坦福 2014 机器学习课程笔记"></a><a href="books/%E7%BB%9F%E8%AE%A1%E5%AD%A6%E4%B9%A0%E6%96%B9%E6%B3%95.pdf"><img src="assets/readme/books/3-1-3.webp" width="25%" align="top" alt="统计学习方法" title="统计学习方法"></a><a href="https://www.statlearning.com/"><img src="assets/readme/books/3-1-4.webp" width="25%" align="top" alt="An Introduction to Statistical Learning" title="An Introduction to Statistical Learning"></a>
 <a href="books/%E6%A8%A1%E5%BC%8F%E8%AF%86%E5%88%AB%E4%B8%8E%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0PRML_Chinese_vision.pdf"><img src="assets/readme/books/3-2-1.webp" width="25%" align="top" alt="Pattern Recognition and Machine Learning" title="Pattern Recognition and Machine Learning"></a><a href="books/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E5%91%A8%E5%BF%97%E5%8D%8E.pdf"><img src="assets/readme/books/3-2-2.webp" width="25%" align="top" alt="机器学习" title="机器学习"></a><a href="books/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E5%AE%9E%E6%88%98_%E4%B8%AD%E6%96%87%E5%8F%8C%E9%A1%B5%E7%89%88.pdf"><img src="assets/readme/books/3-2-3.webp" width="25%" align="top" alt="Machine Learning in Action" title="Machine Learning in Action"></a><a href="https://hastie.su.domains/ElemStatLearn/"><img src="assets/readme/books/3-2-4.webp" width="25%" align="top" alt="The Elements of Statistical Learning" title="The Elements of Statistical Learning"></a>
-<a href="https://probml.github.io/pml-book/"><img src="assets/readme/books/3-3-1.webp" width="25%" align="top" alt="Probabilistic Machine Learning" title="Probabilistic Machine Learning"></a><a href="https://mlstory.org/"><img src="assets/readme/books/3-3-2.webp" width="25%" align="top" alt="Patterns, Predictions, and Actions" title="Patterns, Predictions, and Actions"></a><a href="https://github.com/datawhalechina/pumpkin-book"><img src="assets/readme/books/3-3-3.webp" width="25%" align="top" alt="南瓜书 PumpkinBook" title="南瓜书 PumpkinBook"></a><a href="https://gaussianprocess.org/gpml/"><img src="assets/readme/books/3-3-4.webp" width="25%" align="top" alt="Gaussian Processes for Machine Learning" title="Gaussian Processes for Machine Learning"></a>
-<a href="https://otexts.com/fpp3/"><img src="assets/readme/books/3-4-1.webp" width="25%" align="top" alt="Forecasting: Principles and Practice (3e)" title="Forecasting: Principles and Practice (3e)"></a><a href="https://www.hsph.harvard.edu/miguel-hernan/causal-inference-book/"><img src="assets/readme/books/3-4-2.webp" width="25%" align="top" alt="Causal Inference: What If" title="Causal Inference: What If"></a><a href="https://fairmlbook.org/"><img src="assets/readme/books/3-4-3.webp" width="25%" align="top" alt="Fairness and Machine Learning" title="Fairness and Machine Learning"></a><a href="https://arxiv.org/abs/1603.02754"><img src="assets/readme/books/3-4-4.webp" width="25%" align="top" alt="XGBoost" title="XGBoost"></a>
+<a href="https://github.com/probml/pml-book/releases/download/2025-04-18/book1.pdf"><img src="assets/readme/books/3-3-1.webp" width="25%" align="top" alt="Probabilistic Machine Learning" title="Probabilistic Machine Learning"></a><a href="library/patterns-predictions-actions.pdf"><img src="assets/readme/books/3-3-2.webp" width="25%" align="top" alt="Patterns, Predictions, and Actions" title="Patterns, Predictions, and Actions"></a><a href="library/pumpkin-book.pdf"><img src="assets/readme/books/3-3-3.webp" width="25%" align="top" alt="南瓜书 PumpkinBook" title="南瓜书 PumpkinBook"></a><a href="library/gpml.pdf"><img src="assets/readme/books/3-3-4.webp" width="25%" align="top" alt="Gaussian Processes for Machine Learning" title="Gaussian Processes for Machine Learning"></a>
+<a href="https://otexts.com/fpp3/"><img src="assets/readme/books/3-4-1.webp" width="25%" align="top" alt="Forecasting: Principles and Practice (3e)" title="Forecasting: Principles and Practice (3e)"></a><a href="library/causal-what-if.pdf"><img src="assets/readme/books/3-4-2.webp" width="25%" align="top" alt="Causal Inference: What If" title="Causal Inference: What If"></a><a href="library/fairmlbook.pdf"><img src="assets/readme/books/3-4-3.webp" width="25%" align="top" alt="Fairness and Machine Learning" title="Fairness and Machine Learning"></a><a href="library/xgboost.pdf"><img src="assets/readme/books/3-4-4.webp" width="25%" align="top" alt="XGBoost" title="XGBoost"></a>
 </p>
 
 #### 机器学习入门
@@ -783,15 +783,15 @@
 | [The Elements of Statistical Learning](https://hastie.su.domains/ElemStatLearn/) | Hastie, Tibshirani & Friedman | 读完 ISL，想看推导 |
 | [Pattern Recognition and Machine Learning](https://www.microsoft.com/en-us/research/publication/pattern-recognition-machine-learning/) | Christopher Bishop | 贝叶斯视角的经典，微软研究院官方页面提供 PDF |
 | [Probabilistic Machine Learning](https://probml.github.io/pml-book/) | Kevin Murphy | 需要一套覆盖到近年方法的参考书 |
-| [CS229 讲义](https://cs229.stanford.edu/main_notes.pdf) | 斯坦福大学 | 想要一份紧凑、完整的数学推导 |
-| [Patterns, Predictions, and Actions](https://mlstory.org/) | Hardt & Recht | 关心数据集、因果与社会影响 |
+| [CS229 讲义](library/cs229-notes.pdf) | 斯坦福大学 | 想要一份紧凑、完整的数学推导 |
+| [Patterns, Predictions, and Actions](library/patterns-predictions-actions.pdf) | Hardt & Recht | 关心数据集、因果与社会影响 |
 | [Interpretable Machine Learning](https://christophm.github.io/interpretable-ml-book/) | Christoph Molnar | 需要解释模型为什么这样预测 |
-| [南瓜书 PumpkinBook](https://github.com/datawhalechina/pumpkin-book) | Datawhale | 西瓜书公式推不动时 |
-| [XGBoost](https://arxiv.org/abs/1603.02754) | Chen & Guestrin | 表格数据的首选方法，读原论文 |
-| [Gaussian Processes for Machine Learning](https://gaussianprocess.org/gpml/) | Rasmussen & Williams | 高斯过程与核方法经典，官网免费 PDF |
+| [南瓜书 PumpkinBook](library/pumpkin-book.pdf) | Datawhale | 西瓜书公式推不动时 |
+| [XGBoost](library/xgboost.pdf) | Chen & Guestrin | 表格数据的首选方法，读原论文 |
+| [Gaussian Processes for Machine Learning](library/gpml.pdf) | Rasmussen & Williams | 高斯过程与核方法经典，官网免费 PDF |
 | [Forecasting: Principles and Practice (3e)](https://otexts.com/fpp3/) | Hyndman & Athanasopoulos | 时间序列预测权威开源教材 |
-| [Causal Inference: What If](https://www.hsph.harvard.edu/miguel-hernan/causal-inference-book/) | Hernán & Robins | 因果推断标准教材（官方免费 PDF） |
-| [Fairness and Machine Learning](https://fairmlbook.org/) | Barocas, Hardt & Narayanan | 算法公平性与可信机器学习开源书 |
+| [Causal Inference: What If](library/causal-what-if.pdf) | Hernán & Robins | 因果推断标准教材（官方免费 PDF） |
+| [Fairness and Machine Learning](library/fairmlbook.pdf) | Barocas, Hardt & Narayanan | 算法公平性与可信机器学习开源书 |
 | [Bayesian Methods for Hackers](https://github.com/CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers) | Cameron Davidson-Pilon | 用 PyMC 概率编程学贝叶斯 |
 | [The Effect](https://theeffectbook.net/) | Nick Huntington-Klein | 因果识别与研究设计通俗教材 |
 | [Elements of Causal Inference](https://mitpress.mit.edu/9780262037310/elements-of-causal-inference/) | Peters, Janzing & Schölkopf | 因果发现与结构因果模型经典 |
@@ -1003,18 +1003,18 @@
 - [Optuna](https://optuna.org/)：现代超参数自动优化框架
 - [AutoGluon](https://auto.gluon.ai/)：表格/多模态高性能 AutoML 工具包
 - [FLAML](https://microsoft.github.io/FLAML/)：微软轻量快速 AutoML 库
-- [TabNet (arXiv:1908.07442)](https://arxiv.org/abs/1908.07442)：注意力驱动的表格神经网络
-- [FT-Transformer (arXiv:2106.11959)](https://arxiv.org/abs/2106.11959)：系统评估深度学习在表格数据上的表现
-- [Why Trees Outperform DL on Tabular Data (arXiv:2207.08815)](https://arxiv.org/abs/2207.08815)：树模型与神经网络表格基准对比
-- [TabPFN (arXiv:2207.01848)](https://arxiv.org/abs/2207.01848)：基于上下文学习的表格基础模型
+- [TabNet (arXiv:1908.07442)](library/tabnet.pdf)：注意力驱动的表格神经网络
+- [FT-Transformer (arXiv:2106.11959)](library/ft-transformer.pdf)：系统评估深度学习在表格数据上的表现
+- [Why Trees Outperform DL on Tabular Data (arXiv:2207.08815)](library/trees-vs-dl-tabular.pdf)：树模型与神经网络表格基准对比
+- [TabPFN (arXiv:2207.01848)](library/tabpfn.pdf)：基于上下文学习的表格基础模型
 - [TabPFN-v2 (Nature 2025)](https://www.nature.com/articles/s41586-024-08328-6)：新一代小样本表格基础模型
 - [PyOD 异常检测工具包](https://pyod.readthedocs.io/)：覆盖 50+ 异常检测算法的 Python 库
-- [UMAP (arXiv:1802.03426)](https://arxiv.org/abs/1802.03426)：比 t-SNE 更快保持全局结构的降维
+- [UMAP (arXiv:1802.03426)](library/umap.pdf)：比 t-SNE 更快保持全局结构的降维
 - [PaCMAP](https://github.com/YingfanWang/PaCMAP)：兼顾局部与全局拓扑的降维方法
-- [SHAP (arXiv:1705.07874)](https://arxiv.org/abs/1705.07874)：Shapley 值可解释性统一框架
+- [SHAP (arXiv:1705.07874)](library/shap.pdf)：Shapley 值可解释性统一框架
 - [LIME](https://github.com/marcotcr/lime)：局部代理可解释性库
 - [MAPIE 共形预测](https://mapie.readthedocs.io/)：提供分布无关不确定性区间
-- [A Gentle Introduction to Conformal Prediction (arXiv:2107.07511)](https://arxiv.org/abs/2107.07511)：共形预测最佳入门综述
+- [A Gentle Introduction to Conformal Prediction (arXiv:2107.07511)](library/conformal-prediction-intro.pdf)：共形预测最佳入门综述
 - [PyMC 概率编程](https://www.pymc.io/)：Python 贝叶斯建模与 MCMC
 - [Stan 统计建模平台](https://mc-stan.org/)：哈密顿蒙特卡洛概率推断
 - [GPyTorch](https://gpytorch.ai/)：GPU 加速的可扩展高斯过程
@@ -1241,7 +1241,7 @@ CNN、GAN、RNN、GNN，以及让训练真正收敛的优化与调参经验。
 
 ### 从这里开始
 
-1. [动手学深度学习](https://zh.d2l.ai/)：中文、可运行、覆盖面广，跟着敲一遍就能训练自己的模型。
+1. [动手学深度学习](library/d2l-zh-pytorch.pdf)：中文、可运行、覆盖面广，跟着敲一遍就能训练自己的模型。
 2. [Neural Networks: Zero to Hero](https://karpathy.ai/zero-to-hero.html)：Andrej Karpathy 从一个标量的反向传播写到 GPT。
 3. [Understanding Deep Learning](https://udlbook.github.io/udlbook/)：插图极好的现代教材，官网提供 PDF 与 Notebook。
 
@@ -1254,9 +1254,9 @@ CNN、GAN、RNN、GNN，以及让训练真正收敛的优化与调参经验。
 <a href="https://github.com/iamtrask/Grokking-Deep-Learning"><img src="assets/readme/books/4-2-1.webp" width="25%" align="top" alt="Grokking Deep Learning" title="Grokking Deep Learning"></a><a href="books/%5B%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C%E4%B8%8E%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%5D%5B%E9%82%B1%E9%94%A1%E9%B9%8F%5D/nndl-book.pdf"><img src="assets/readme/books/4-2-2.webp" width="25%" align="top" alt="神经网络与深度学习" title="神经网络与深度学习"></a><a href="https://web.stanford.edu/class/cs230/"><img src="assets/readme/books/4-2-3.webp" width="25%" align="top" alt="CS230: Deep Learning" title="CS230: Deep Learning"></a><a href="books/%E3%80%8A%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E5%85%A5%E9%97%A8%EF%BC%9A%E5%9F%BA%E4%BA%8EPython%E7%9A%84%E7%90%86%E8%AE%BA%E4%B8%8E%E5%AE%9E%E7%8E%B0%E3%80%8B%E9%AB%98%E6%B8%85%E4%B8%AD%E6%96%87%E7%89%88.pdf"><img src="assets/readme/books/4-2-4.webp" width="25%" align="top" alt="Deep Learning from Scratch" title="Deep Learning from Scratch"></a>
 <a href="books/Deep_Learning_Yoshua_Bengio.pdf"><img src="assets/readme/books/4-3-1.webp" width="25%" align="top" alt="Deep Learning" title="Deep Learning"></a><a href="books/Deep_Learning_with_Python.pdf"><img src="assets/readme/books/4-3-2.webp" width="25%" align="top" alt="Deep Learning with Python" title="Deep Learning with Python"></a><a href="books/Python_Machine_Learning.%20Machine_Learning_and_Deep_Learning_with_Python_scikit-learn_and_TensorFlow.pdf"><img src="assets/readme/books/4-3-3.webp" width="25%" align="top" alt="Python Machine Learning" title="Python Machine Learning"></a><a href="books/OReilly.Hands-On.Machine.Learning.with.Scikit-Learn.and.TensorFlow.2017.3.pdf"><img src="assets/readme/books/4-3-4.webp" width="25%" align="top" alt="Hands-On Machine Learning with Scikit-Learn &amp; TensorFlow" title="Hands-On Machine Learning with Scikit-Learn &amp; TensorFlow"></a>
 <a href="books/%E3%80%8Apytorch%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E5%AE%9E%E6%88%98%E3%80%8B%E4%B8%AD%E6%96%87PDF%2B%E4%BC%8A%E8%8E%B1.pdf"><img src="assets/readme/books/4-4-1.webp" width="25%" align="top" alt="Deep Learning with PyTorch" title="Deep Learning with PyTorch"></a><a href="books/PyTorch%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E5%AE%9E%E6%88%98.pdf"><img src="assets/readme/books/4-4-2.webp" width="25%" align="top" alt="PyTorch 深度学习实战" title="PyTorch 深度学习实战"></a><a href="books/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E4%B9%8BPyTorch%E7%89%A9%E4%BD%93%E6%A3%80%E6%B5%8B%E5%AE%9E%E6%88%98.pdf"><img src="assets/readme/books/4-4-3.webp" width="25%" align="top" alt="深度学习之 PyTorch 物体检测实战" title="深度学习之 PyTorch 物体检测实战"></a><a href="books/iml_chinese.pdf"><img src="assets/readme/books/4-4-4.webp" width="25%" align="top" alt="Interpretable Machine Learning" title="Interpretable Machine Learning"></a>
-<a href="https://zh.d2l.ai/"><img src="assets/readme/books/4-5-1.webp" width="25%" align="top" alt="动手学深度学习" title="动手学深度学习"></a><a href="https://udlbook.github.io/udlbook/"><img src="assets/readme/books/4-5-2.webp" width="25%" align="top" alt="Understanding Deep Learning" title="Understanding Deep Learning"></a><a href="https://www.bishopbook.com/"><img src="assets/readme/books/4-5-3.webp" width="25%" align="top" alt="Deep Learning: Foundations and Concepts" title="Deep Learning: Foundations and Concepts"></a><a href="https://fleuret.org/francois/lbdl.html"><img src="assets/readme/books/4-5-4.webp" width="25%" align="top" alt="The Little Book of Deep Learning" title="The Little Book of Deep Learning"></a>
-<a href="https://www.cs.mcgill.ca/~wlh/grl_book/"><img src="assets/readme/books/4-6-1.webp" width="25%" align="top" alt="Graph Representation Learning" title="Graph Representation Learning"></a><a href="https://physicsbaseddeeplearning.org/"><img src="assets/readme/books/4-6-2.webp" width="25%" align="top" alt="Physics-based Deep Learning" title="Physics-based Deep Learning"></a><a href="https://arxiv.org/abs/1706.03762"><img src="assets/readme/books/4-6-3.webp" width="25%" align="top" alt="Attention Is All You Need" title="Attention Is All You Need"></a><a href="https://arxiv.org/abs/2010.11929"><img src="assets/readme/books/4-6-4.webp" width="25%" align="top" alt="An Image is Worth 16x16 Words (ViT)" title="An Image is Worth 16x16 Words (ViT)"></a>
-<a href="library/swin-transformer-2021.pdf"><img src="assets/readme/books/4-7-1.webp" width="25%" align="top" alt="Swin Transformer" title="Swin Transformer"></a><a href="https://arxiv.org/abs/2205.14135"><img src="assets/readme/books/4-7-2.webp" width="25%" align="top" alt="FlashAttention" title="FlashAttention"></a><a href="library/mamba-2023.pdf"><img src="assets/readme/books/4-7-3.webp" width="25%" align="top" alt="Mamba" title="Mamba"></a><a href="https://arxiv.org/abs/2212.09748"><img src="assets/readme/books/4-7-4.webp" width="25%" align="top" alt="DiT (Scalable Diffusion Models with Transformers)" title="DiT (Scalable Diffusion Models with Transformers)"></a>
+<a href="library/d2l-zh-pytorch.pdf"><img src="assets/readme/books/4-5-1.webp" width="25%" align="top" alt="动手学深度学习" title="动手学深度学习"></a><a href="https://udlbook.github.io/udlbook/"><img src="assets/readme/books/4-5-2.webp" width="25%" align="top" alt="Understanding Deep Learning" title="Understanding Deep Learning"></a><a href="https://www.bishopbook.com/"><img src="assets/readme/books/4-5-3.webp" width="25%" align="top" alt="Deep Learning: Foundations and Concepts" title="Deep Learning: Foundations and Concepts"></a><a href="library/little-book-of-deep-learning.pdf"><img src="assets/readme/books/4-5-4.webp" width="25%" align="top" alt="The Little Book of Deep Learning" title="The Little Book of Deep Learning"></a>
+<a href="library/graph-representation-learning.pdf"><img src="assets/readme/books/4-6-1.webp" width="25%" align="top" alt="Graph Representation Learning" title="Graph Representation Learning"></a><a href="library/physics-based-deep-learning.pdf"><img src="assets/readme/books/4-6-2.webp" width="25%" align="top" alt="Physics-based Deep Learning" title="Physics-based Deep Learning"></a><a href="library/attention-is-all-you-need.pdf"><img src="assets/readme/books/4-6-3.webp" width="25%" align="top" alt="Attention Is All You Need" title="Attention Is All You Need"></a><a href="library/vit.pdf"><img src="assets/readme/books/4-6-4.webp" width="25%" align="top" alt="An Image is Worth 16x16 Words (ViT)" title="An Image is Worth 16x16 Words (ViT)"></a>
+<a href="library/swin-transformer-2021.pdf"><img src="assets/readme/books/4-7-1.webp" width="25%" align="top" alt="Swin Transformer" title="Swin Transformer"></a><a href="library/flashattention.pdf"><img src="assets/readme/books/4-7-2.webp" width="25%" align="top" alt="FlashAttention" title="FlashAttention"></a><a href="library/mamba-2023.pdf"><img src="assets/readme/books/4-7-3.webp" width="25%" align="top" alt="Mamba" title="Mamba"></a><a href="https://arxiv.org/pdf/2212.09748"><img src="assets/readme/books/4-7-4.webp" width="25%" align="top" alt="DiT (Scalable Diffusion Models with Transformers)" title="DiT (Scalable Diffusion Models with Transformers)"></a>
 </p>
 
 #### 深度学习入门
@@ -1291,13 +1291,13 @@ CNN、GAN、RNN、GNN，以及让训练真正收敛的优化与调参经验。
 | --- | --- | --- |
 | [Deep Learning](https://www.deeplearningbook.org/) | Goodfellow, Bengio & Courville | “花书”，官网可读全文 |
 | [Deep Learning: Foundations and Concepts](https://www.bishopbook.com/) | Bishop & Bishop | PRML 作者的新书，官网可在线阅读 |
-| [The Little Book of Deep Learning](https://fleuret.org/francois/lbdl.html) | François Fleuret | 手机上就能读完的小册子 |
+| [The Little Book of Deep Learning](library/little-book-of-deep-learning.pdf) | François Fleuret | 手机上就能读完的小册子 |
 | [CS231n](https://cs231n.github.io/) | 斯坦福大学 | 学计算机视觉与卷积网络 |
 | [PyTorch Tutorials](https://docs.pytorch.org/tutorials/) | PyTorch | 查官方写法 |
 | [Deep Learning Tuning Playbook](https://github.com/google-research/tuning_playbook) | Google Research | 模型能跑，但不知道怎么调 |
-| [Alice's Adventures in a Differentiable Wonderland](https://arxiv.org/abs/2404.17625) | Simone Scardapane | 面向现代架构的深度学习导论（官方 PDF） |
-| [Physics-based Deep Learning](https://physicsbaseddeeplearning.org/) | Nils Thuerey 等 | 微分方程、可微模拟与物理引导深度学习 |
-| [Graph Representation Learning](https://www.cs.mcgill.ca/~wlh/grl_book/) | William L. Hamilton | 图神经网络与图表示学习标准开源书 |
+| [Alice's Adventures in a Differentiable Wonderland](library/differentiable-wonderland.pdf) | Simone Scardapane | 面向现代架构的深度学习导论（官方 PDF） |
+| [Physics-based Deep Learning](library/physics-based-deep-learning.pdf) | Nils Thuerey 等 | 微分方程、可微模拟与物理引导深度学习 |
+| [Graph Representation Learning](library/graph-representation-learning.pdf) | William L. Hamilton | 图神经网络与图表示学习标准开源书 |
 | [UvA Deep Learning Tutorials](https://uvadlc-notebooks.readthedocs.io/) | 阿姆斯特丹大学 | 高质量 PyTorch Notebook 覆盖 ViT/GNN/扩散 |
 | [NYU Deep Learning](https://atcold.github.io/NYU-DLSP21/) | Yann LeCun & Alfredo Canziani | 纽约大学深度学习完整课程与中文笔记 |
 | [Datawhale thorough-pytorch](https://github.com/datawhalechina/thorough-pytorch) | Datawhale | 中文 PyTorch 实战与进阶教程 |
@@ -1310,22 +1310,22 @@ CNN、GAN、RNN、GNN，以及让训练真正收敛的优化与调参经验。
 
 | 论文 | 年份 | 带来了什么 |
 | --- | :---: | --- |
-| [Generative Adversarial Networks](https://arxiv.org/abs/1406.2661) | 2014 | 让两个网络对抗来生成数据 |
-| [Adam](https://arxiv.org/abs/1412.6980) | 2014 | 至今仍是默认选项的优化器 |
-| [Batch Normalization](https://arxiv.org/abs/1502.03167) | 2015 | 让深层网络训练得更快更稳 |
-| [U-Net](https://arxiv.org/abs/1505.04597) | 2015 | 图像分割的基本结构，遥感中也常用 |
-| [Deep Residual Learning (ResNet)](https://arxiv.org/abs/1512.03385) | 2015 | 残差连接，让网络可以做到上百层 |
-| [Attention Is All You Need](https://arxiv.org/abs/1706.03762) | 2017 | Transformer，第 5 章的起点 |
-| [Denoising Diffusion Probabilistic Models](https://arxiv.org/abs/2006.11239) | 2020 | 当代图像生成的基础 |
-| [An Image is Worth 16x16 Words (ViT)](https://arxiv.org/abs/2010.11929) | 2020 | 把 Transformer 用到图像上 |
+| [Generative Adversarial Networks](library/gans.pdf) | 2014 | 让两个网络对抗来生成数据 |
+| [Adam](library/adam.pdf) | 2014 | 至今仍是默认选项的优化器 |
+| [Batch Normalization](library/batchnorm.pdf) | 2015 | 让深层网络训练得更快更稳 |
+| [U-Net](library/unet.pdf) | 2015 | 图像分割的基本结构，遥感中也常用 |
+| [Deep Residual Learning (ResNet)](library/resnet.pdf) | 2015 | 残差连接，让网络可以做到上百层 |
+| [Attention Is All You Need](library/attention-is-all-you-need.pdf) | 2017 | Transformer，第 5 章的起点 |
+| [Denoising Diffusion Probabilistic Models](library/ddpm.pdf) | 2020 | 当代图像生成的基础 |
+| [An Image is Worth 16x16 Words (ViT)](library/vit.pdf) | 2020 | 把 Transformer 用到图像上 |
 | [Swin Transformer](https://arxiv.org/abs/2103.14030) | 2021 | 滑动窗口分层视觉 Transformer（[PDF](library/swin-transformer-2021.pdf)） |
-| [RoFormer (RoPE)](https://arxiv.org/abs/2104.09864) | 2021 | 旋转位置编码，现代大模型标配 |
-| [FlashAttention](https://arxiv.org/abs/2205.14135) | 2022 | IO 感知的精确快速注意力 |
+| [RoFormer (RoPE)](library/rope-roformer.pdf) | 2021 | 旋转位置编码，现代大模型标配 |
+| [FlashAttention](library/flashattention.pdf) | 2022 | IO 感知的精确快速注意力 |
 | [ConvNeXt](https://arxiv.org/abs/2201.03545) | 2022 | 用现代设计重塑纯卷积网络（[PDF](library/convnext-2022.pdf)） |
-| [DiT (Scalable Diffusion Models with Transformers)](https://arxiv.org/abs/2212.09748) | 2022 | 用 Transformer 取代 U-Net 的扩散主干 |
+| [DiT (Scalable Diffusion Models with Transformers)](https://arxiv.org/pdf/2212.09748) | 2022 | 用 Transformer 取代 U-Net 的扩散主干 |
 | [DINOv2](https://arxiv.org/abs/2304.07193) | 2023 | 通用强鲁棒自监督视觉特征（[PDF](library/dinov2-2023.pdf)） |
 | [RWKV](https://arxiv.org/abs/2305.13048) | 2023 | 可并行训练、线性推理的循环架构（[PDF](library/rwkv-2023.pdf)） |
-| [3D Gaussian Splatting](https://arxiv.org/abs/2308.04079) | 2023 | 实时高保真三维辐射场渲染 |
+| [3D Gaussian Splatting](https://arxiv.org/pdf/2308.04079) | 2023 | 实时高保真三维辐射场渲染 |
 | [Mamba](https://arxiv.org/abs/2312.00752) | 2023 | 选择性状态空间模型，线性序列建模（[PDF](library/mamba-2023.pdf)） |
 | [Mixtral of Experts](https://arxiv.org/abs/2401.04088) | 2024 | 开源稀疏混合专家大模型标杆（[PDF](library/mixtral-2024.pdf)） |
 | [Mamba-2 (Transformers are SSMs)](https://arxiv.org/abs/2405.21060) | 2024 | 统一结构化状态空间与注意力的对偶理论（[PDF](library/mamba2-2024.pdf)） |
@@ -1562,7 +1562,7 @@ CNN、GAN、RNN、GNN，以及让训练真正收敛的优化与调参经验。
 - [目标检测|YOLOv2原理与实现(附YOLOv3)](https://zhuanlan.zhihu.com/p/35325884?group_id=966229905398362112) · [YOLO2](https://zhuanlan.zhihu.com/p/25167153) · [【论文解读】Yolo三部曲解读——Yolov2](https://zhuanlan.zhihu.com/p/74540100)
 - [<机器爱学习>YOLO v3深入理解](https://zhuanlan.zhihu.com/p/49556105) · [【论文解读】Yolo三部曲解读——Yolov3](https://zhuanlan.zhihu.com/p/76802514)
 - [YOLOv4](https://zhuanlan.zhihu.com/p/138510087)
-- [目标检测之CornerNet](https://arxiv.org/abs/1808.01244), [1](https://zhuanlan.zhihu.com/p/41825737), [2](https://blog.csdn.net/Hibercraft/article/details/81637451), [3](https://zhuanlan.zhihu.com/p/41759548)
+- [目标检测之CornerNet](https://arxiv.org/pdf/1808.01244), [1](https://zhuanlan.zhihu.com/p/41825737), [2](https://blog.csdn.net/Hibercraft/article/details/81637451), [3](https://zhuanlan.zhihu.com/p/41759548)
 - [目标检测小tricks--样本不均衡处理](https://zhuanlan.zhihu.com/p/60612064)
 
 **图像分割网络详解**
@@ -1877,60 +1877,60 @@ CNN、GAN、RNN、GNN，以及让训练真正收敛的优化与调参经验。
 
 - [The Annotated Transformer](https://nlp.seas.harvard.edu/annotated-transformer/)：逐行带注释的 PyTorch 实现
 - [The Illustrated Transformer](https://jalammar.github.io/illustrated-transformer/)：最经典的图解入门
-- [RMSNorm (arXiv:1910.07467)](https://arxiv.org/abs/1910.07467)：现代大模型默认归一化层
-- [GLU Variants / SwiGLU (arXiv:2002.05202)](https://arxiv.org/abs/2002.05202)：主流 Transformer 前馈网络门控激活
-- [ALiBi (arXiv:2108.12409)](https://arxiv.org/abs/2108.12409)：线性偏置长度外推位置编码
-- [xPos (arXiv:2212.10554)](https://arxiv.org/abs/2212.10554)：可外推的旋转位置编码变体
-- [LongRoPE (arXiv:2402.13753)](https://arxiv.org/abs/2402.13753)：将上下文窗口扩展至百万 token
-- [Multi-Query Attention (MQA, arXiv:1911.02150)](https://arxiv.org/abs/1911.02150)：共享 KV 头降低解码显存
-- [Grouped-Query Attention (GQA, arXiv:2305.13245)](https://arxiv.org/abs/2305.13245)：Llama/Qwen 默认折中注意力
+- [RMSNorm (arXiv:1910.07467)](library/rmsnorm.pdf)：现代大模型默认归一化层
+- [GLU Variants / SwiGLU (arXiv:2002.05202)](library/swiglu.pdf)：主流 Transformer 前馈网络门控激活
+- [ALiBi (arXiv:2108.12409)](library/alibi.pdf)：线性偏置长度外推位置编码
+- [xPos (arXiv:2212.10554)](https://arxiv.org/pdf/2212.10554)：可外推的旋转位置编码变体
+- [LongRoPE (arXiv:2402.13753)](https://arxiv.org/pdf/2402.13753)：将上下文窗口扩展至百万 token
+- [Multi-Query Attention (MQA, arXiv:1911.02150)](https://arxiv.org/pdf/1911.02150)：共享 KV 头降低解码显存
+- [Grouped-Query Attention (GQA, arXiv:2305.13245)](library/gqa.pdf)：Llama/Qwen 默认折中注意力
 - [FlashAttention 官方仓库](https://github.com/Dao-AILab/flash-attention)：FlashAttention-1/2/3 高效内核
-- [FlashAttention-2 (arXiv:2307.08691)](https://arxiv.org/abs/2307.08691)：更优并行切分与 warp 分工
-- [FlashAttention-3 (arXiv:2407.08608)](https://arxiv.org/abs/2407.08608)：Hopper 异步与 FP8 加速
-- [Ring Attention (arXiv:2310.01889)](https://arxiv.org/abs/2310.01889)：分布式近乎无限长上下文
-- [StreamingLLM (arXiv:2309.17453)](https://arxiv.org/abs/2309.17453)：注意力汇聚点实现无限流式推理
-- [Differential Transformer (arXiv:2410.05258)](https://arxiv.org/abs/2410.05258)：差分注意力抑制上下文噪声
-- [Native Sparse Attention (arXiv:2502.11089)](https://arxiv.org/abs/2502.11089)：硬件对齐的可训练原生稀疏注意力
+- [FlashAttention-2 (arXiv:2307.08691)](library/flashattention-2.pdf)：更优并行切分与 warp 分工
+- [FlashAttention-3 (arXiv:2407.08608)](library/flashattention-3.pdf)：Hopper 异步与 FP8 加速
+- [Ring Attention (arXiv:2310.01889)](library/ring-attention.pdf)：分布式近乎无限长上下文
+- [StreamingLLM (arXiv:2309.17453)](https://arxiv.org/pdf/2309.17453)：注意力汇聚点实现无限流式推理
+- [Differential Transformer (arXiv:2410.05258)](library/differential-transformer.pdf)：差分注意力抑制上下文噪声
+- [Native Sparse Attention (arXiv:2502.11089)](library/native-sparse-attention.pdf)：硬件对齐的可训练原生稀疏注意力
 - [Awesome-Efficient-Arch](https://github.com/weigao266/Awesome-Efficient-Arch)：高效 LLM 架构与变体论文大全
 - [PyTorch FlexAttention 教程](https://pytorch.org/blog/flexattention/)：一行代码自定义任意注意力掩码
-- [LongNet: Scaling Transformers to 1,000,000,000 Tokens](https://arxiv.org/abs/2307.02486)
+- [LongNet: Scaling Transformers to 1,000,000,000 Tokens](https://arxiv.org/pdf/2307.02486)
 - [Open-Sora: Democratizing Efficient Video Production for All](https://github.com/hpcaitech/Open-Sora)
-- [LongT5: Efficient Text-to-Text Transformer for Long Sequences](https://arxiv.org/abs/2112.07916)
-- [Blockwise Self-Attention for Long Document Understanding](https://arxiv.org/abs/1911.02972)
-- [Longformer: The Long-Document Transformer](https://arxiv.org/abs/2004.05150)
-- [GMAT: Global Memory Augmentation for Transformers](https://arxiv.org/abs/2006.03274)
-- [ETC: Encoding Long and Structured Inputs in Transformers](https://arxiv.org/abs/2004.08483)
-- [BigBird: Transformers for Longer Sequences](https://arxiv.org/abs/2007.14062)
-- [Axial Attention in Multidimensional Transformers](https://arxiv.org/abs/1912.12180)
-- [Generating Long Sequences with Sparse Transformers](https://arxiv.org/abs/1904.10509)
-- [Star-Transformer](https://arxiv.org/abs/1902.09113)
-- [Polar Sparsity: High Throughput Batched LLM Inferencing with Scalable Contextual Sparsity](https://arxiv.org/abs/2505.14884)
-- [Mixture of Sparse Attention: Content-Based Learnable Sparse Attention via Expert-Choice Routing](https://arxiv.org/abs/2505.00315)
-- [The Sparse Frontier: Sparse Attention Trade-offs in Transformer LLMs](https://arxiv.org/abs/2504.17768)
+- [LongT5: Efficient Text-to-Text Transformer for Long Sequences](https://arxiv.org/pdf/2112.07916)
+- [Blockwise Self-Attention for Long Document Understanding](https://arxiv.org/pdf/1911.02972)
+- [Longformer: The Long-Document Transformer](https://arxiv.org/pdf/2004.05150)
+- [GMAT: Global Memory Augmentation for Transformers](https://arxiv.org/pdf/2006.03274)
+- [ETC: Encoding Long and Structured Inputs in Transformers](https://arxiv.org/pdf/2004.08483)
+- [BigBird: Transformers for Longer Sequences](https://arxiv.org/pdf/2007.14062)
+- [Axial Attention in Multidimensional Transformers](https://arxiv.org/pdf/1912.12180)
+- [Generating Long Sequences with Sparse Transformers](https://arxiv.org/pdf/1904.10509)
+- [Star-Transformer](https://arxiv.org/pdf/1902.09113)
+- [Polar Sparsity: High Throughput Batched LLM Inferencing with Scalable Contextual Sparsity](https://arxiv.org/pdf/2505.14884)
+- [Mixture of Sparse Attention: Content-Based Learnable Sparse Attention via Expert-Choice Routing](https://arxiv.org/pdf/2505.00315)
+- [The Sparse Frontier: Sparse Attention Trade-offs in Transformer LLMs](https://arxiv.org/pdf/2504.17768)
 - [Unlimiformer: Long-Range Transformers with Unlimited Length Input](https://proceedings.neurips.cc/paper_files/paper/2024/hash/849d0ae15110a1a15c4ec99e4d91b99a-Abstract.html)
-- [ColT5: Faster Long-Range Transformers with Conditional Computation](https://arxiv.org/abs/2303.09752)
-- [Memorizing Transformers](https://arxiv.org/abs/2203.08913)
+- [ColT5: Faster Long-Range Transformers with Conditional Computation](https://arxiv.org/pdf/2303.09752)
+- [Memorizing Transformers](https://arxiv.org/pdf/2203.08913)
 - [Efficient Content-Based Sparse Attention with Routing Transformers](https://aclanthology.org/2021.tacl-1.5)
 - [Sparse Sinkhorn Attention](https://proceedings.mlr.press/v119/tay20a.html)
-- [Reformer: The Efficient Transformer](https://arxiv.org/abs/2001.04451)
-- [Transformer-XL: Attentive Language Models Beyond a Fixed-Length Context](https://arxiv.org/abs/1901.02860)
-- [Compressive Transformers for Long-Range Sequence Modelling](https://arxiv.org/abs/1911.05507)
-- [Adaptive Attention Span in Transformers](https://arxiv.org/abs/1905.07799)
-- [LServe: Efficient long-sequence llm serving with unified sparse attention](https://arxiv.org/abs/2502.14866)
-- [XAttention: Block sparse attention with antidiagonal scoring](https://arxiv.org/abs/2503.16428)
-- [Minference 1.0: Accelerating pre-filling for long-context llms via dynamic sparse attention](https://arxiv.org/abs/2407.02490)
-- [MoA: Mixture of sparse attention for automatic large language model compression](https://arxiv.org/abs/2406.14909)
-- [SeerAttention: Learning Intrinsic Sparse Attention in Your LLMs](https://arxiv.org/abs/2410.13276)
-- [SeerAttention-R: Sparse Attention Adaptation for Long Reasoning](https://arxiv.org/abs/2506.08889)
-- [RetrievalAttention: Accelerating Long-context LLM Inference via Vector Retrieval](https://arxiv.org/abs/2409.10516)
-- [LongHeads: Multi-Head Attention is Secretly a Long Context Processor](https://arxiv.org/abs/2402.10685)
-- [ShadowKV: KV Cache in Shadows for High-throughput Long-context LLM Inference](https://arxiv.org/abs/2410.21465)
+- [Reformer: The Efficient Transformer](https://arxiv.org/pdf/2001.04451)
+- [Transformer-XL: Attentive Language Models Beyond a Fixed-Length Context](https://arxiv.org/pdf/1901.02860)
+- [Compressive Transformers for Long-Range Sequence Modelling](https://arxiv.org/pdf/1911.05507)
+- [Adaptive Attention Span in Transformers](https://arxiv.org/pdf/1905.07799)
+- [LServe: Efficient long-sequence llm serving with unified sparse attention](https://arxiv.org/pdf/2502.14866)
+- [XAttention: Block sparse attention with antidiagonal scoring](https://arxiv.org/pdf/2503.16428)
+- [Minference 1.0: Accelerating pre-filling for long-context llms via dynamic sparse attention](https://arxiv.org/pdf/2407.02490)
+- [MoA: Mixture of sparse attention for automatic large language model compression](https://arxiv.org/pdf/2406.14909)
+- [SeerAttention: Learning Intrinsic Sparse Attention in Your LLMs](https://arxiv.org/pdf/2410.13276)
+- [SeerAttention-R: Sparse Attention Adaptation for Long Reasoning](https://arxiv.org/pdf/2506.08889)
+- [RetrievalAttention: Accelerating Long-context LLM Inference via Vector Retrieval](https://arxiv.org/pdf/2409.10516)
+- [LongHeads: Multi-Head Attention is Secretly a Long Context Processor](https://arxiv.org/pdf/2402.10685)
+- [ShadowKV: KV Cache in Shadows for High-throughput Long-context LLM Inference](https://arxiv.org/pdf/2410.21465)
 - [PQCache: Product Quantization-based KVCache for Long Context LLM Inference](https://doi.org/10.1145/3695900)
-- [H2O: Heavy-hitter oracle for efficient generative inference of large language models](https://arxiv.org/abs/2406.14590)
-- [Model tells you what to discard: Adaptive kv cache compression for llms](https://arxiv.org/abs/2310.01801)
-- [Quest: Query-Aware Sparsity for Efficient Long-Context LLM Inference](https://arxiv.org/abs/2406.10774)
-- [DuoAttention: Efficient long-context llm inference with retrieval and streaming heads](https://arxiv.org/abs/2410.10819)
-- [LongLoRA: Efficient Fine-tuning of Long-context Large Language Models](https://arxiv.org/abs/2309.12307)
+- [H2O: Heavy-hitter oracle for efficient generative inference of large language models](https://arxiv.org/pdf/2406.14590)
+- [Model tells you what to discard: Adaptive kv cache compression for llms](https://arxiv.org/pdf/2310.01801)
+- [Quest: Query-Aware Sparsity for Efficient Long-Context LLM Inference](https://arxiv.org/pdf/2406.10774)
+- [DuoAttention: Efficient long-context llm inference with retrieval and streaming heads](https://arxiv.org/pdf/2410.10819)
+- [LongLoRA: Efficient Fine-tuning of Long-context Large Language Models](https://arxiv.org/pdf/2309.12307)
 - [Spatten: Efficient sparse attention architecture with cascade token and head pruning](https://doi.org/10.1109/HPCA51647.2021.00020)
 
 </details>
@@ -1938,166 +1938,166 @@ CNN、GAN、RNN、GNN，以及让训练真正收敛的优化与调参经验。
 <details>
 <summary><b>状态空间模型与后注意力序列架构（SSM / 线性注意力）</b>（126 个链接）</summary>
 
-- [S4 (arXiv:2111.00396)](https://arxiv.org/abs/2111.00396)：结构化状态空间序列建模奠基
-- [Hyena Hierarchy (arXiv:2302.10866)](https://arxiv.org/abs/2302.10866)：基于隐式长卷积的次二次替代
+- [S4 (arXiv:2111.00396)](library/s4.pdf)：结构化状态空间序列建模奠基
+- [Hyena Hierarchy (arXiv:2302.10866)](https://arxiv.org/pdf/2302.10866)：基于隐式长卷积的次二次替代
 - [Mamba 官方仓库](https://github.com/state-spaces/mamba)：Mamba 与 Mamba-2 官方实现
 - [RWKV-LM 官方仓库](https://github.com/BlinkDL/RWKV-LM)：RWKV 开源训练与推理代码
 - [flash-linear-attention (FLA)](https://github.com/fla-org/flash-linear-attention)：GLA/DeltaNet/RetNet 高效 Triton 内核库
-- [RetNet (arXiv:2307.08621)](https://arxiv.org/abs/2307.08621)：保留网络：并行训练与循环推理统一
-- [xLSTM (arXiv:2405.04517)](https://arxiv.org/abs/2405.04517)：指数门控扩展的长短期记忆网络
-- [Griffin / Hawk (arXiv:2402.19427)](https://arxiv.org/abs/2402.19427)：门控线性循环与局部注意力混合
-- [Jamba (arXiv:2403.17887)](https://arxiv.org/abs/2403.17887)：Transformer + Mamba + MoE 混合大模型
-- [Gated DeltaNet (arXiv:2412.06464)](https://arxiv.org/abs/2412.06464)：结合遗忘门与 Delta 规则的线性注意力
-- [TTT: Test-Time Training (arXiv:2407.04620)](https://arxiv.org/abs/2407.04620)：将隐藏状态视为可学习模型
-- [Titans (arXiv:2501.00663)](https://arxiv.org/abs/2501.00663)：测试时神经长期记忆模块
+- [RetNet (arXiv:2307.08621)](library/retnet.pdf)：保留网络：并行训练与循环推理统一
+- [xLSTM (arXiv:2405.04517)](library/xlstm.pdf)：指数门控扩展的长短期记忆网络
+- [Griffin / Hawk (arXiv:2402.19427)](library/griffin-hawk.pdf)：门控线性循环与局部注意力混合
+- [Jamba (arXiv:2403.17887)](library/jamba.pdf)：Transformer + Mamba + MoE 混合大模型
+- [Gated DeltaNet (arXiv:2412.06464)](library/gated-deltanet.pdf)：结合遗忘门与 Delta 规则的线性注意力
+- [TTT: Test-Time Training (arXiv:2407.04620)](https://arxiv.org/pdf/2407.04620)：将隐藏状态视为可学习模型
+- [Titans (arXiv:2501.00663)](library/titans.pdf)：测试时神经长期记忆模块
 - [Awesome-Mamba-Collection](https://github.com/XiudingCai/Awesome-Mamba-Collection)：Mamba 跨模态论文与代码集合
-- [Log-Linear Attention](https://arxiv.org/abs/2506.04761)
-- [EdgeInfinite: A Memory-Efficient Infinite-Context Transformer for Edge Devices](https://arxiv.org/abs/2503.22196)
+- [Log-Linear Attention](https://arxiv.org/pdf/2506.04761)
+- [EdgeInfinite: A Memory-Efficient Infinite-Context Transformer for Edge Devices](https://arxiv.org/pdf/2503.22196)
 - [MoM: Linear Sequence Modeling with Mixture-of-Memories](https://www.arxiv.org/abs/2502.13685)
-- [ReGLA: Refining Gated Linear Attention](https://arxiv.org/abs/2502.01578)
-- [MetaLA: Unified Optimal Linear Approximation to Softmax Attention Map](https://arxiv.org/abs/2411.10741)
-- [Gated Slot Attention for Efficient Linear-Time Sequence Modeling](https://arxiv.org/abs/2409.07146)
-- [Scaling Laws for Linear Complexity Language Models](https://arxiv.org/abs/2406.16690)
-- [Various Lengths, Constant Speed: Efficient Language Modeling with Lightning Attention](https://arxiv.org/abs/2405.17381)
-- [Linear Transformers with Learnable Kernel Functions are Better In-Context Models](https://arxiv.org/abs/2402.10644v2)
-- [Simple linear attention language models balance the recall-throughput tradeoff](https://arxiv.org/abs/2402.18668)
-- [The Hedgehog & the Porcupine: Expressive Linear Attentions with Softmax Mimicry](https://arxiv.org/abs/2402.04347)
-- [Transformers are Multi-State RNNs](https://arxiv.org/abs/2401.06104)
-- [Lightning Attention-2: A Free Lunch for Handling Unlimited Sequence Lengths in Large Language Mo](https://arxiv.org/abs/2401.04658)
-- [Gated Linear Attention Transformers with Hardware-efficient Training](https://arxiv.org/abs/2312.06635)
-- [GateLoop: Fully Data-Controlled Linear Recurrence for Sequence Modeling](https://arxiv.org/abs/2311.01927)
-- [AGaLiTe: Approximate Gated Linear Transformers for Online Reinforcement Learning](https://arxiv.org/abs/2310.15719)
-- [Recurrent Linear Transformers](https://arxiv.org/abs/2310.15719v1)
-- [TransNormerLLM: A Faster and Better Large Language Model with Improved TransNormer](https://arxiv.org/abs/2307.14995)
-- [The Devil in Linear Transformer](https://arxiv.org/abs/2210.10340)
-- [Transformer Quality in Linear Time](https://arxiv.org/abs/2202.10447)
-- [ABC: Attention with Bounded-memory Control](https://arxiv.org/abs/2110.02488)
-- [Going Beyond Linear Transformers with Recurrent Fast Weight Programmers](https://arxiv.org/abs/2106.06295)
-- [Random Feature Attention](https://arxiv.org/abs/2103.02143)
-- [Transformers are RNNs: Fast Autoregressive Transformers with Linear Attention](https://arxiv.org/abs/2006.16236)
-- [Comba: Improving Nonlinear RNNs with Closed‑loop Control](https://arxiv.org/abs/2506.02475)
-- [S5: Simplified State Space Layers for Sequence Modeling](https://arxiv.org/abs/2208.04933)
-- [Hippo: Recurrent Memory with Optimal Polynomial Projections](https://arxiv.org/abs/2008.07669)
+- [ReGLA: Refining Gated Linear Attention](https://arxiv.org/pdf/2502.01578)
+- [MetaLA: Unified Optimal Linear Approximation to Softmax Attention Map](https://arxiv.org/pdf/2411.10741)
+- [Gated Slot Attention for Efficient Linear-Time Sequence Modeling](https://arxiv.org/pdf/2409.07146)
+- [Scaling Laws for Linear Complexity Language Models](https://arxiv.org/pdf/2406.16690)
+- [Various Lengths, Constant Speed: Efficient Language Modeling with Lightning Attention](https://arxiv.org/pdf/2405.17381)
+- [Linear Transformers with Learnable Kernel Functions are Better In-Context Models](https://arxiv.org/pdf/2402.10644v2)
+- [Simple linear attention language models balance the recall-throughput tradeoff](https://arxiv.org/pdf/2402.18668)
+- [The Hedgehog & the Porcupine: Expressive Linear Attentions with Softmax Mimicry](https://arxiv.org/pdf/2402.04347)
+- [Transformers are Multi-State RNNs](https://arxiv.org/pdf/2401.06104)
+- [Lightning Attention-2: A Free Lunch for Handling Unlimited Sequence Lengths in Large Language Mo](https://arxiv.org/pdf/2401.04658)
+- [Gated Linear Attention Transformers with Hardware-efficient Training](https://arxiv.org/pdf/2312.06635)
+- [GateLoop: Fully Data-Controlled Linear Recurrence for Sequence Modeling](https://arxiv.org/pdf/2311.01927)
+- [AGaLiTe: Approximate Gated Linear Transformers for Online Reinforcement Learning](https://arxiv.org/pdf/2310.15719)
+- [Recurrent Linear Transformers](https://arxiv.org/pdf/2310.15719v1)
+- [TransNormerLLM: A Faster and Better Large Language Model with Improved TransNormer](https://arxiv.org/pdf/2307.14995)
+- [The Devil in Linear Transformer](https://arxiv.org/pdf/2210.10340)
+- [Transformer Quality in Linear Time](https://arxiv.org/pdf/2202.10447)
+- [ABC: Attention with Bounded-memory Control](https://arxiv.org/pdf/2110.02488)
+- [Going Beyond Linear Transformers with Recurrent Fast Weight Programmers](https://arxiv.org/pdf/2106.06295)
+- [Random Feature Attention](https://arxiv.org/pdf/2103.02143)
+- [Transformers are RNNs: Fast Autoregressive Transformers with Linear Attention](https://arxiv.org/pdf/2006.16236)
+- [Comba: Improving Nonlinear RNNs with Closed‑loop Control](https://arxiv.org/pdf/2506.02475)
+- [S5: Simplified State Space Layers for Sequence Modeling](https://arxiv.org/pdf/2208.04933)
+- [Hippo: Recurrent Memory with Optimal Polynomial Projections](https://arxiv.org/pdf/2008.07669)
 - [Diagonal State Spaces are as Effective as Structured State Spaces](https://proceedings.neurips.cc/paper_files/paper/2022/file/9156b0f6dfa9bbd18c79cc459ef5d61c-Paper-Conference.pdf)
 - [On the parameterization and initialization of diagonal state space models](https://papers.neurips.cc/paper_files/paper/2022/file/e9a32fade47b906de908431991440f7c-Paper-Conference.pdf)
-- [Liquid‑S4: Liquid Structural State‑Space Models](https://arxiv.org/abs/2209.12951)
-- [Longhorn: State Space Models Are Amortized Online Learners](https://arxiv.org/abs/2407.14207)
-- [Time‑SSM: Simplifying and Unifying State Space Models for Time Series Forecasting](https://arxiv.org/abs/2405.16312)
-- [Effectively Modeling Time Series with Simple Discrete State Spaces](https://arxiv.org/abs/2303.09489)
-- [Attractor Memory for Long‑Term Time Series Forecasting: A Chaos Perspective](https://arxiv.org/abs/2402.11463)
-- [How to Train Your HiPPO: State Space Models with Generalized Orthogonal Basis Projections](https://arxiv.org/abs/2206.12037)
-- [LSSL: Combining Recurrent, Convolutional, and Continuous‑Time Models with Linear State‑Space Lay](https://arxiv.org/abs/2110.13985)
-- [On-the-Fly Adaptive Distillation of Transformer to Dual-State Linear Attention](https://arxiv.org/abs/2506.09316)
-- [LoLA: Low-Rank Linear Attention With Sparse Caching](https://arxiv.org/abs/2505.23666)
-- [M1: Towards scalable test-time compute with mamba reasoning models](https://arxiv.org/abs/2504.10449)
-- [Liger: Linearizing Large Language Models to Gated Recurrent Structures](https://arxiv.org/abs/2503.01496)
-- [Thinking slow, fast: Scaling inference compute with distilled reasoners](https://arxiv.org/abs/2502.20339)
-- [Llamba: Scaling Distilled Recurrent Models for Efficient Language Processing](https://arxiv.org/abs/2502.14458)
-- [LoLCATs: On Low-Rank Linearizing of Large Language Models](https://arxiv.org/abs/2410.10254)
-- [The Mamba in the Llama: Distilling and Accelerating Hybrid Models](https://arxiv.org/abs/2408.15237)
-- [Transformers to SSMs: Distilling Quadratic Knowledge to Subquadratic Models](https://arxiv.org/abs/2408.10189)
-- [Linearizing Large Language Models](https://arxiv.org/abs/2405.06640)
-- [DiJiang: Efficient Large Language Models through Compact Kernelization](https://arxiv.org/abs/2403.19928)
-- [Fine-Tuning Pre-trained Transformers into Decaying Fast Weights](https://arxiv.org/abs/2210.04243)
-- [Finetuning Pretrained Transformers into RNNs](https://arxiv.org/abs/2103.13076)
-- [Zamba: A Compact 7B SSM Hybrid Model](https://arxiv.org/abs/2405.16712)
-- [Zamba2 Suite: Technical Report](https://arxiv.org/abs/2411.15242)
-- [Samba: Simple Hybrid State Space Models for Efficient Unlimited Context Language Modeling](https://arxiv.org/abs/2406.07522)
-- [Jamba: A Hybrid Transformer-Mamba Language Model](https://arxiv.org/abs/2403.19887)
-- [RWKV-X: A Linear Complexity Hybrid Language Model](https://arxiv.org/abs/2504.21463)
-- [Minimax-01: Scaling Foundation Models with Lightning Attention](https://arxiv.org/abs/2501.08313)
+- [Liquid‑S4: Liquid Structural State‑Space Models](https://arxiv.org/pdf/2209.12951)
+- [Longhorn: State Space Models Are Amortized Online Learners](https://arxiv.org/pdf/2407.14207)
+- [Time‑SSM: Simplifying and Unifying State Space Models for Time Series Forecasting](https://arxiv.org/pdf/2405.16312)
+- [Effectively Modeling Time Series with Simple Discrete State Spaces](https://arxiv.org/pdf/2303.09489)
+- [Attractor Memory for Long‑Term Time Series Forecasting: A Chaos Perspective](https://arxiv.org/pdf/2402.11463)
+- [How to Train Your HiPPO: State Space Models with Generalized Orthogonal Basis Projections](https://arxiv.org/pdf/2206.12037)
+- [LSSL: Combining Recurrent, Convolutional, and Continuous‑Time Models with Linear State‑Space Lay](https://arxiv.org/pdf/2110.13985)
+- [On-the-Fly Adaptive Distillation of Transformer to Dual-State Linear Attention](https://arxiv.org/pdf/2506.09316)
+- [LoLA: Low-Rank Linear Attention With Sparse Caching](https://arxiv.org/pdf/2505.23666)
+- [M1: Towards scalable test-time compute with mamba reasoning models](https://arxiv.org/pdf/2504.10449)
+- [Liger: Linearizing Large Language Models to Gated Recurrent Structures](https://arxiv.org/pdf/2503.01496)
+- [Thinking slow, fast: Scaling inference compute with distilled reasoners](https://arxiv.org/pdf/2502.20339)
+- [Llamba: Scaling Distilled Recurrent Models for Efficient Language Processing](https://arxiv.org/pdf/2502.14458)
+- [LoLCATs: On Low-Rank Linearizing of Large Language Models](https://arxiv.org/pdf/2410.10254)
+- [The Mamba in the Llama: Distilling and Accelerating Hybrid Models](https://arxiv.org/pdf/2408.15237)
+- [Transformers to SSMs: Distilling Quadratic Knowledge to Subquadratic Models](https://arxiv.org/pdf/2408.10189)
+- [Linearizing Large Language Models](https://arxiv.org/pdf/2405.06640)
+- [DiJiang: Efficient Large Language Models through Compact Kernelization](https://arxiv.org/pdf/2403.19928)
+- [Fine-Tuning Pre-trained Transformers into Decaying Fast Weights](https://arxiv.org/pdf/2210.04243)
+- [Finetuning Pretrained Transformers into RNNs](https://arxiv.org/pdf/2103.13076)
+- [Zamba: A Compact 7B SSM Hybrid Model](https://arxiv.org/pdf/2405.16712)
+- [Zamba2 Suite: Technical Report](https://arxiv.org/pdf/2411.15242)
+- [Samba: Simple Hybrid State Space Models for Efficient Unlimited Context Language Modeling](https://arxiv.org/pdf/2406.07522)
+- [Jamba: A Hybrid Transformer-Mamba Language Model](https://arxiv.org/pdf/2403.19887)
+- [RWKV-X: A Linear Complexity Hybrid Language Model](https://arxiv.org/pdf/2504.21463)
+- [Minimax-01: Scaling Foundation Models with Lightning Attention](https://arxiv.org/pdf/2501.08313)
 - [The mamba in the llama: Distilling and Accelerating Hybrid Models](https://nips.cc/virtual/2024/paper/62432)
-- [HunYuan-TurboS: Advancing Large Language Models through Mamba-Transformer Synergy and Adaptive C](https://arxiv.org/abs/2505.15431)
-- [Zebra-Llama: Towards Extremely Efficient Hybrid Models](https://arxiv.org/abs/2505.17272)
+- [HunYuan-TurboS: Advancing Large Language Models through Mamba-Transformer Synergy and Adaptive C](https://arxiv.org/pdf/2505.15431)
+- [Zebra-Llama: Towards Extremely Efficient Hybrid Models](https://arxiv.org/pdf/2505.17272)
 - [YOCO: You Only Cache Once: Decoder-Decoder Architectures for Language Models](https://nips.cc/virtual/2024/paper/7339)
-- [RecurrentGemma: Moving Past Transformers for Efficient Open Language Models](https://arxiv.org/abs/2404.07839)
-- [Hymba: A Hybrid-head Architecture for Small Language Models](https://arxiv.org/abs/2411.13676)
-- [WuNeng: Hybrid State with Attention](https://arxiv.org/abs/2504.19191)
-- [TransMamba: Flexibly Switching between Transformer and Mamba](https://arxiv.org/abs/2503.24067)
-- [Falcon-H1: A Family of Hybrid-Head Language Models Redefining Efficiency and Performance](https://arxiv.org/abs/2507.22448)
-- [MoE-Mamba: Efficient Selective State Space Models with Mixture of Experts](https://arxiv.org/abs/2401.04081) · [Code](https://github.com/llm-random/llm-random)
-- [BlackMamba: Mixture of Experts for State-Space Models](https://arxiv.org/abs/2402.01771) · [Code](https://github.com/zyphra/blackmamba)
-- [Hierarchical State Space Models for Continuous Sequence-to-Sequence Modeling](https://arxiv.org/abs/2402.10211)
-- [DenseMamba: State Space Models with Dense Hidden Connection for Efficient Large Language Models](https://arxiv.org/abs/2403.00818) · [Code](https://github.com/WailordHe/DenseSSM)
+- [RecurrentGemma: Moving Past Transformers for Efficient Open Language Models](https://arxiv.org/pdf/2404.07839)
+- [Hymba: A Hybrid-head Architecture for Small Language Models](https://arxiv.org/pdf/2411.13676)
+- [WuNeng: Hybrid State with Attention](https://arxiv.org/pdf/2504.19191)
+- [TransMamba: Flexibly Switching between Transformer and Mamba](https://arxiv.org/pdf/2503.24067)
+- [Falcon-H1: A Family of Hybrid-Head Language Models Redefining Efficiency and Performance](https://arxiv.org/pdf/2507.22448)
+- [MoE-Mamba: Efficient Selective State Space Models with Mixture of Experts](https://arxiv.org/pdf/2401.04081) · [Code](https://github.com/llm-random/llm-random)
+- [BlackMamba: Mixture of Experts for State-Space Models](https://arxiv.org/pdf/2402.01771) · [Code](https://github.com/zyphra/blackmamba)
+- [Hierarchical State Space Models for Continuous Sequence-to-Sequence Modeling](https://arxiv.org/pdf/2402.10211)
+- [DenseMamba: State Space Models with Dense Hidden Connection for Efficient Large Language Models](https://arxiv.org/pdf/2403.00818) · [Code](https://github.com/WailordHe/DenseSSM)
 - [poster](https://icml.cc/virtual/2024/poster/32613)
-- [Jamba-1.5: Hybrid Transformer-Mamba Models at Scale](https://arxiv.org/abs/2408.12570)
-- [S7: Selective and Simplified State Space Layers for Sequence Modeling](https://arxiv.org/abs/2410.03464)
-- [StableSSM: Alleviating the Curse of Memory in State-space Models through Stable Reparameterizati](https://arxiv.org/abs/2311.14495)
-- [The Hidden Attention of Mamba Models](https://arxiv.org/abs/2403.01590) · [Code](https://github.com/AmeenAli/HiddenMambaAttn)
-- [Understanding Robustness of Visual State Space Models for Image Classification](https://arxiv.org/abs/2403.10935)
-- [From Generalization Analysis to Optimization Designs for State Space Models](https://arxiv.org/abs/2405.02670)
-- [Demystify Mamba in Vision: A Linear Attention Perspective](https://arxiv.org/abs/2405.16605) · [Code](https://github.com/LeapLabTHU/MLLA)
-- [A Unified Implicit Attention Formulation for Gated-Linear Recurrent Sequence Models](https://arxiv.org/abs/2405.16504)
-- [The Expressive Capacity of State Space Models: A Formal Language Perspective](https://arxiv.org/abs/2405.17394)
-- [Unlocking the Secrets of Linear Complexity Sequence Model from A Unified Perspective](https://arxiv.org/abs/2405.17383)
-- [Parallelizing Linear Transformers with the Delta Rule over Sequence Length](https://arxiv.org/abs/2406.06484) · [Code](https://github.com/sustcsonglin/flash-linear-attention)
-- [MambaLRP: Explaining Selective State Space Sequence Models](https://arxiv.org/abs/2406.07592)
-- [Towards a theory of learning dynamics in deep state space models](https://arxiv.org/abs/2407.07279)
-- [Lambda-Skip Connections: the architectural component that prevents Rank Collapse](https://arxiv.org/abs/2410.10609)
-- [Generalization Error Analysis for Selective State-Space Models Through the Lens of Attention](https://arxiv.org/abs/2502.01473)
-- [EVM-Fusion: An Explainable Vision Mamba Architecture with Neural Algorithmic Fusion](https://arxiv.org/abs/2505.17367)
-- [MambaByte: Token-free Selective State Space Model](https://arxiv.org/abs/2401.13660) · [Code](https://github.com/lucidrains/MEGABYTE-pytorch)
-- [Is Mamba Capable of In-Context Learning?](https://arxiv.org/abs/2402.03170)
-- [SpaceByte: Towards Deleting Tokenization from Large Language Modeling](https://arxiv.org/abs/2404.14408)
-- [State-Free Inference of State-Space Models: The Transfer Function Approach](https://arxiv.org/abs/2405.06147)
-- [Mamba4KT:An Efficient and Effective Mamba-based Knowledge Tracing Model](https://arxiv.org/abs/2405.16542)
-- [State Space Models are Comparable to Transformers in Estimating Functions with Dynamic Smoothnes](https://arxiv.org/abs/2405.19036)
-- [Mamba State-Space Models Can Be Strong Downstream Learners](https://arxiv.org/abs/2406.00209)
+- [Jamba-1.5: Hybrid Transformer-Mamba Models at Scale](https://arxiv.org/pdf/2408.12570)
+- [S7: Selective and Simplified State Space Layers for Sequence Modeling](https://arxiv.org/pdf/2410.03464)
+- [StableSSM: Alleviating the Curse of Memory in State-space Models through Stable Reparameterizati](https://arxiv.org/pdf/2311.14495)
+- [The Hidden Attention of Mamba Models](https://arxiv.org/pdf/2403.01590) · [Code](https://github.com/AmeenAli/HiddenMambaAttn)
+- [Understanding Robustness of Visual State Space Models for Image Classification](https://arxiv.org/pdf/2403.10935)
+- [From Generalization Analysis to Optimization Designs for State Space Models](https://arxiv.org/pdf/2405.02670)
+- [Demystify Mamba in Vision: A Linear Attention Perspective](https://arxiv.org/pdf/2405.16605) · [Code](https://github.com/LeapLabTHU/MLLA)
+- [A Unified Implicit Attention Formulation for Gated-Linear Recurrent Sequence Models](https://arxiv.org/pdf/2405.16504)
+- [The Expressive Capacity of State Space Models: A Formal Language Perspective](https://arxiv.org/pdf/2405.17394)
+- [Unlocking the Secrets of Linear Complexity Sequence Model from A Unified Perspective](https://arxiv.org/pdf/2405.17383)
+- [Parallelizing Linear Transformers with the Delta Rule over Sequence Length](https://arxiv.org/pdf/2406.06484) · [Code](https://github.com/sustcsonglin/flash-linear-attention)
+- [MambaLRP: Explaining Selective State Space Sequence Models](https://arxiv.org/pdf/2406.07592)
+- [Towards a theory of learning dynamics in deep state space models](https://arxiv.org/pdf/2407.07279)
+- [Lambda-Skip Connections: the architectural component that prevents Rank Collapse](https://arxiv.org/pdf/2410.10609)
+- [Generalization Error Analysis for Selective State-Space Models Through the Lens of Attention](https://arxiv.org/pdf/2502.01473)
+- [EVM-Fusion: An Explainable Vision Mamba Architecture with Neural Algorithmic Fusion](https://arxiv.org/pdf/2505.17367)
+- [MambaByte: Token-free Selective State Space Model](https://arxiv.org/pdf/2401.13660) · [Code](https://github.com/lucidrains/MEGABYTE-pytorch)
+- [Is Mamba Capable of In-Context Learning?](https://arxiv.org/pdf/2402.03170)
+- [SpaceByte: Towards Deleting Tokenization from Large Language Modeling](https://arxiv.org/pdf/2404.14408)
+- [State-Free Inference of State-Space Models: The Transfer Function Approach](https://arxiv.org/pdf/2405.06147)
+- [Mamba4KT:An Efficient and Effective Mamba-based Knowledge Tracing Model](https://arxiv.org/pdf/2405.16542)
+- [State Space Models are Comparable to Transformers in Estimating Functions with Dynamic Smoothnes](https://arxiv.org/pdf/2405.19036)
+- [Mamba State-Space Models Can Be Strong Downstream Learners](https://arxiv.org/pdf/2406.00209)
 - [Learning to Estimate System Specifications in Linear Temporal Logic using Transformers and Mamba](https://arxiv.org/pdf/2405.20917)
-- [Pretrained Hybrids with MAD Skills](https://arxiv.org/abs/2406.00894)
-- [LongSSM: On the Length Extension of State-space Models in Language Modelling](https://arxiv.org/abs/2406.02080)
-- [How Effective are State Space Models for Machine Translation?](https://arxiv.org/abs/2407.05489)
-- [State Soup: In-Context Skill Learning, Retrieval and Mixing](https://arxiv.org/abs/2406.08423)
-- [An Empirical Study of Mamba-based Language Models](https://arxiv.org/abs/2406.07887)
-- [DeciMamba: Exploring the Length Extrapolation Potential of Mamba](https://arxiv.org/abs/2406.14528) · [Code](https://github.com/assafbk/DeciMamba)
-- [Hydra: Bidirectional State Space Models Through Generalized Matrix Mixers](https://arxiv.org/abs/2407.09941) · [Code](https://github.com/goombalab/hydra)
-- [ReMamba: Equip Mamba with Effective Long-Sequence Modeling](https://arxiv.org/abs/2408.15496)
-- [Sparse Mamba: Reinforcing Controllability In Structural State Space Models](https://arxiv.org/abs/2409.00563)
-- [DocMamba: Efficient Document Pre-training with State Space Model](https://arxiv.org/abs/2409.11887)
-- [Can Mamba Always Enjoy the "Free Lunch"?](https://arxiv.org/abs/2410.03810)
+- [Pretrained Hybrids with MAD Skills](https://arxiv.org/pdf/2406.00894)
+- [LongSSM: On the Length Extension of State-space Models in Language Modelling](https://arxiv.org/pdf/2406.02080)
+- [How Effective are State Space Models for Machine Translation?](https://arxiv.org/pdf/2407.05489)
+- [State Soup: In-Context Skill Learning, Retrieval and Mixing](https://arxiv.org/pdf/2406.08423)
+- [An Empirical Study of Mamba-based Language Models](https://arxiv.org/pdf/2406.07887)
+- [DeciMamba: Exploring the Length Extrapolation Potential of Mamba](https://arxiv.org/pdf/2406.14528) · [Code](https://github.com/assafbk/DeciMamba)
+- [Hydra: Bidirectional State Space Models Through Generalized Matrix Mixers](https://arxiv.org/pdf/2407.09941) · [Code](https://github.com/goombalab/hydra)
+- [ReMamba: Equip Mamba with Effective Long-Sequence Modeling](https://arxiv.org/pdf/2408.15496)
+- [Sparse Mamba: Reinforcing Controllability In Structural State Space Models](https://arxiv.org/pdf/2409.00563)
+- [DocMamba: Efficient Document Pre-training with State Space Model](https://arxiv.org/pdf/2409.11887)
+- [Can Mamba Always Enjoy the "Free Lunch"?](https://arxiv.org/pdf/2410.03810)
 
 </details>
 
 <details>
 <summary><b>混合专家架构（Mixture of Experts, MoE）</b>（39 个链接）</summary>
 
-- [Switch Transformer (arXiv:2101.03961)](https://arxiv.org/abs/2101.03961)：简化为 Top-1 路由的大规模 MoE
-- [ST-MoE (arXiv:2202.08906)](https://arxiv.org/abs/2202.08906)：稳定可迁移稀疏专家设计手册
-- [MegaBlocks (arXiv:2211.15841)](https://arxiv.org/abs/2211.15841)：块稀疏矩阵乘高效 MoE 训练
-- [DeepSeekMoE (arXiv:2401.06066)](https://arxiv.org/abs/2401.06066)：细粒度专家分割与共享专家设计
+- [Switch Transformer (arXiv:2101.03961)](library/switch-transformer.pdf)：简化为 Top-1 路由的大规模 MoE
+- [ST-MoE (arXiv:2202.08906)](https://arxiv.org/pdf/2202.08906)：稳定可迁移稀疏专家设计手册
+- [MegaBlocks (arXiv:2211.15841)](https://arxiv.org/pdf/2211.15841)：块稀疏矩阵乘高效 MoE 训练
+- [DeepSeekMoE (arXiv:2401.06066)](library/deepseekmoe.pdf)：细粒度专家分割与共享专家设计
 - [Mixture-of-Depths (arXiv:2404.02258)](https://arxiv.org/abs/2404.02258)：按 token 动态分配计算深度（[PDF](library/mixture-of-depths-2024.pdf)）
 - [Hugging Face: Mixture of Experts Explained](https://huggingface.co/blog/moe)：最清晰的 MoE 原理与工程图文指南
-- [GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding](https://arxiv.org/abs/2006.16668)
-- [Mixture-of-Experts with Expert Choice Routing](https://arxiv.org/abs/2202.09368)
-- [BASE Layers: Simplifying Training of Large, Sparse Models](https://arxiv.org/abs/2103.16716)
-- [Hash Layers For Large Sparse Models](https://arxiv.org/abs/2106.04426)
-- [Harder Tasks Need More Experts: Dynamic Routing in MoE Models](https://arxiv.org/abs/2403.07652)
-- [Dynamic Mixture of Experts: An Auto-Tuning Approach for Efficient Transformer Models](https://arxiv.org/abs/2405.14297)
-- [Ada-K Routing: Boosting the Efficiency of MoE-based LLMs](https://arxiv.org/abs/2410.10456v1)
+- [GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding](https://arxiv.org/pdf/2006.16668)
+- [Mixture-of-Experts with Expert Choice Routing](https://arxiv.org/pdf/2202.09368)
+- [BASE Layers: Simplifying Training of Large, Sparse Models](https://arxiv.org/pdf/2103.16716)
+- [Hash Layers For Large Sparse Models](https://arxiv.org/pdf/2106.04426)
+- [Harder Tasks Need More Experts: Dynamic Routing in MoE Models](https://arxiv.org/pdf/2403.07652)
+- [Dynamic Mixture of Experts: An Auto-Tuning Approach for Efficient Transformer Models](https://arxiv.org/pdf/2405.14297)
+- [Ada-K Routing: Boosting the Efficiency of MoE-based LLMs](https://arxiv.org/pdf/2410.10456v1)
 - [AdaMoE: Token-Adaptive Routing with Null Experts for Mixture-of-Experts Language Models](https://www.arxiv.org/abs/2406.13233v2)
-- [MoE++: Accelerating Mixture-of-Experts Methods with Zero-Computation Experts](https://arxiv.org/abs/2410.07348)
-- [ReMoE: Fully Differentiable Mixture-of-Experts with ReLU Routing](https://arxiv.org/abs/2412.14711)
-- [BlockFFN: Towards End-Side Acceleration-Friendly Mixture-of-Experts with Chunk-Level Activation ](https://arxiv.org/abs/2507.08771)
-- [Demons in the Detail: On Implementing Load Balancing Loss for Training Specialized Mixture-of-Ex](https://arxiv.org/abs/2501.11873)
-- [Auxiliary-Loss-Free Load Balancing Strategy for Mixture-of-Experts](https://arxiv.org/abs/2408.15664)
-- [From Sparse to Soft Mixtures of Experts](https://arxiv.org/abs/2308.00951)
-- [OLMoE: Open Mixture-of-Experts Language Models](https://arxiv.org/abs/2409.02060)
+- [MoE++: Accelerating Mixture-of-Experts Methods with Zero-Computation Experts](https://arxiv.org/pdf/2410.07348)
+- [ReMoE: Fully Differentiable Mixture-of-Experts with ReLU Routing](https://arxiv.org/pdf/2412.14711)
+- [BlockFFN: Towards End-Side Acceleration-Friendly Mixture-of-Experts with Chunk-Level Activation ](https://arxiv.org/pdf/2507.08771)
+- [Demons in the Detail: On Implementing Load Balancing Loss for Training Specialized Mixture-of-Ex](https://arxiv.org/pdf/2501.11873)
+- [Auxiliary-Loss-Free Load Balancing Strategy for Mixture-of-Experts](https://arxiv.org/pdf/2408.15664)
+- [From Sparse to Soft Mixtures of Experts](https://arxiv.org/pdf/2308.00951)
+- [OLMoE: Open Mixture-of-Experts Language Models](https://arxiv.org/pdf/2409.02060)
 - [Qwen1.5-MoE: Matching 7B Model Performance with 1/3 Activated Parameters](https://qwenlm.github.io/blog/qwen-moe)
-- [Mixture-of-Recursions: Learning Dynamic Recursive Depths for Adaptive Token-Level Computation](https://arxiv.org/abs/2507.10524)
-- [ModuleFormer: Modularity Emerges from Mixture-of-Experts](https://arxiv.org/abs/2306.04640)
-- [LoRAMoE: Alleviate World Knowledge Forgetting in Large Language Models via MoE-Style Plugin](https://arxiv.org/abs/2312.09979)
-- [MoELoRA: Contrastive Learning Guided Mixture of Experts on Parameter-Efficient Fine-Tuning for L](https://arxiv.org/abs/2402.12851)
-- [Mixture of LoRA Experts](https://arxiv.org/abs/2404.13628)
-- [Mixture of A Million Experts](https://arxiv.org/abs/2407.04153)
+- [Mixture-of-Recursions: Learning Dynamic Recursive Depths for Adaptive Token-Level Computation](https://arxiv.org/pdf/2507.10524)
+- [ModuleFormer: Modularity Emerges from Mixture-of-Experts](https://arxiv.org/pdf/2306.04640)
+- [LoRAMoE: Alleviate World Knowledge Forgetting in Large Language Models via MoE-Style Plugin](https://arxiv.org/pdf/2312.09979)
+- [MoELoRA: Contrastive Learning Guided Mixture of Experts on Parameter-Efficient Fine-Tuning for L](https://arxiv.org/pdf/2402.12851)
+- [Mixture of LoRA Experts](https://arxiv.org/pdf/2404.13628)
+- [Mixture of A Million Experts](https://arxiv.org/pdf/2407.04153)
 - [(https://github.com/dvmazur/mixtral-offloading):star: Fast Inference of Mixture-of-Experts Langu](https://github.com/dvmazur/mixtral-offloading)
 - [(https://github.com/duterscmy/CD-MoE) Condense, Don't Just Prune: Enhancing Efficiency and Perfo](https://github.com/duterscmy/CD-MoE)
-- [Mixture of Cache-Conditional Experts for Efficient Mobile Device Inference (https://arxiv.org/ab](https://arxiv.org/abs/2412.00099)
+- [Mixture of Cache-Conditional Experts for Efficient Mobile Device Inference (https://arxiv.org/ab](https://arxiv.org/pdf/2412.00099)
 - [(https://github.com/EnflameTechnology/DeepSpeed) MoNTA: Accelerating Mixture-of-Experts Training](https://github.com/EnflameTechnology/DeepSpeed)
 - [(https://github.com/xiaochengsky/MoEI-2) MoE-I2: Compressing Mixture of Experts Models through I](https://github.com/xiaochengsky/MoEI-2)
-- [HOBBIT: A Mixed Precision Expert Offloading System for Fast MoE Inference (https://arxiv.org/abs](https://arxiv.org/abs/2411.01433)
-- [ProMoE: Fast MoE-based LLM Serving using Proactive Caching (https://arxiv.org/abs/2410.22134) Xi](https://arxiv.org/abs/2410.22134)
-- [ExpertFlow: Optimized Expert Activation and Token Allocation for Efficient Mixture-of-Experts In](https://arxiv.org/abs/2410.17954)
-- [EPS-MoE: Expert Pipeline Scheduler for Cost-Efficient MoE Inference (https://arxiv.org/abs/2410.](https://arxiv.org/abs/2410.12247)
+- [HOBBIT: A Mixed Precision Expert Offloading System for Fast MoE Inference (https://arxiv.org/abs](https://arxiv.org/pdf/2411.01433)
+- [ProMoE: Fast MoE-based LLM Serving using Proactive Caching (https://arxiv.org/abs/2410.22134) Xi](https://arxiv.org/pdf/2410.22134)
+- [ExpertFlow: Optimized Expert Activation and Token Allocation for Efficient Mixture-of-Experts In](https://arxiv.org/pdf/2410.17954)
+- [EPS-MoE: Expert Pipeline Scheduler for Cost-Efficient MoE Inference (https://arxiv.org/abs/2410.](https://arxiv.org/pdf/2410.12247)
 - [(https://github.com/Aaronhuang-778/MC-MoE) MC-MoE: Mixture Compressor for Mixture-of-Experts LLM](https://github.com/Aaronhuang-778/MC-MoE)
 
 </details>
@@ -2105,205 +2105,205 @@ CNN、GAN、RNN、GNN，以及让训练真正收敛的优化与调参经验。
 <details>
 <summary><b>视觉 Transformer 与视觉基础模型（ViT / SAM / DETR）</b>（211 个链接）</summary>
 
-- [DINO (arXiv:2104.14294)](https://arxiv.org/abs/2104.14294)：自监督 ViT 涌现语义分割特性
-- [MAE (arXiv:2111.06377)](https://arxiv.org/abs/2111.06377)：掩码自编码器视觉预训练
-- [SegFormer (arXiv:2105.15203)](https://arxiv.org/abs/2105.15203)：简洁高效的分层语义分割 Transformer
-- [Mask2Former (arXiv:2112.01527)](https://arxiv.org/abs/2112.01527)：掩码注意力统一全景/实例/语义分割
-- [Grounding DINO (arXiv:2303.05499)](https://arxiv.org/abs/2303.05499)：开放词汇文本提示目标检测
-- [RT-DETR (arXiv:2304.08069)](https://arxiv.org/abs/2304.08069)：超越 YOLO 的实时端到端检测 Transformer
-- [SAM 2 (arXiv:2408.00714)](https://arxiv.org/abs/2408.00714)：图像与视频统一的万物分割模型
-- [I-JEPA (arXiv:2301.08243)](https://arxiv.org/abs/2301.08243)：联合嵌入预测架构视觉自监督
-- [ConvNeXt V2 (arXiv:2301.00808)](https://arxiv.org/abs/2301.00808)：全卷积掩码自编码器与 GRN
-- [MLP-Mixer (arXiv:2105.01601)](https://arxiv.org/abs/2105.01601)：纯 MLP 架构在视觉上的探索
-- [MetaFormer (arXiv:2111.11418)](https://arxiv.org/abs/2111.11418)：通用架构骨架比 token mixer 更关键
-- [SigLIP (arXiv:2303.03378)](https://arxiv.org/abs/2303.03378)：Sigmoid 损失替代 Softmax 的图文预训练
-- [Swin V2 (arXiv:2111.14858)](https://arxiv.org/abs/2111.14858)：面向高分辨率与十亿参数的缩放 Swin
+- [DINO (arXiv:2104.14294)](library/dino.pdf)：自监督 ViT 涌现语义分割特性
+- [MAE (arXiv:2111.06377)](library/mae.pdf)：掩码自编码器视觉预训练
+- [SegFormer (arXiv:2105.15203)](library/segformer.pdf)：简洁高效的分层语义分割 Transformer
+- [Mask2Former (arXiv:2112.01527)](library/mask2former.pdf)：掩码注意力统一全景/实例/语义分割
+- [Grounding DINO (arXiv:2303.05499)](library/grounding-dino.pdf)：开放词汇文本提示目标检测
+- [RT-DETR (arXiv:2304.08069)](library/rt-detr.pdf)：超越 YOLO 的实时端到端检测 Transformer
+- [SAM 2 (arXiv:2408.00714)](library/sam2.pdf)：图像与视频统一的万物分割模型
+- [I-JEPA (arXiv:2301.08243)](https://arxiv.org/pdf/2301.08243)：联合嵌入预测架构视觉自监督
+- [ConvNeXt V2 (arXiv:2301.00808)](https://arxiv.org/pdf/2301.00808)：全卷积掩码自编码器与 GRN
+- [MLP-Mixer (arXiv:2105.01601)](https://arxiv.org/pdf/2105.01601)：纯 MLP 架构在视觉上的探索
+- [MetaFormer (arXiv:2111.11418)](https://arxiv.org/pdf/2111.11418)：通用架构骨架比 token mixer 更关键
+- [SigLIP (arXiv:2303.03378)](https://arxiv.org/pdf/2303.03378)：Sigmoid 损失替代 Softmax 的图文预训练
+- [Swin V2 (arXiv:2111.14858)](library/swin-v2.pdf)：面向高分辨率与十亿参数的缩放 Swin
 - [Detectron2](https://github.com/facebookresearch/detectron2)：Meta 检测与分割研究框架
 - [MMDetection](https://github.com/open-mmlab/mmdetection)：OpenMMLab 通用目标检测工具箱
 - [MMSegmentation](https://github.com/open-mmlab/mmsegmentation)：OpenMMLab 语义分割工具箱
-- [LLaDA-V: Large Language Diffusion Models with Visual Instruction Tuning](https://arxiv.org/abs/2505.16933)
-- [Unified Multimodal Discrete Diffusion](https://arxiv.org/abs/2503.20853)
-- [LaViDa: A Large Diffusion Language Model for Multimodal Understanding](https://arxiv.org/abs/2505.16839)
-- [MMaDA: Multimodal Large Diffusion Language Models](https://arxiv.org/abs/2505.15809)
-- [Dimple: Discrete Diffusion Multimodal Large Language Model with Parallel Decoding](https://arxiv.org/abs/2505.16990)
-- [AuroraLong: Bringing RNNs Back to Efficient Open-Ended Video Understanding](https://arxiv.org/abs/2507.02591)
-- [Res-vmamba: Fine-grained food category visual classification using selective state space models ](https://arxiv.org/abs/2402.15761)
-- [Rsmamba: Remote sensing image classification with state space model](https://arxiv.org/abs/2403.19654)
+- [LLaDA-V: Large Language Diffusion Models with Visual Instruction Tuning](https://arxiv.org/pdf/2505.16933)
+- [Unified Multimodal Discrete Diffusion](https://arxiv.org/pdf/2503.20853)
+- [LaViDa: A Large Diffusion Language Model for Multimodal Understanding](https://arxiv.org/pdf/2505.16839)
+- [MMaDA: Multimodal Large Diffusion Language Models](https://arxiv.org/pdf/2505.15809)
+- [Dimple: Discrete Diffusion Multimodal Large Language Model with Parallel Decoding](https://arxiv.org/pdf/2505.16990)
+- [AuroraLong: Bringing RNNs Back to Efficient Open-Ended Video Understanding](https://arxiv.org/pdf/2507.02591)
+- [Res-vmamba: Fine-grained food category visual classification using selective state space models ](https://arxiv.org/pdf/2402.15761)
+- [Rsmamba: Remote sensing image classification with state space model](https://arxiv.org/pdf/2403.19654)
 - [InsectMamba: State Space Model with Adaptive Composite Features for Insect Recognition](https://ieeexplore.ieee.org/document/10888139)
-- [Spectralmamba: Efficient mamba for hyperspectral image classification](https://arxiv.org/abs/2404.08489)
-- [Medmamba: Vision mamba for medical image classification](https://arxiv.org/abs/2403.03849)
-- [Mammil: Multiple instance learning for whole slide images with state space models](https://arxiv.org/abs/2403.05160)
-- [Memorymamba: Memory-augmented state space model for defect recognition](https://arxiv.org/abs/2405.03673)
-- [Scaling Vision with Sparse Mixture of Experts](https://arxiv.org/abs/2106.05974)
-- [Robust Mixture-of-Expert Training for Convolutional Neural Networks](https://arxiv.org/abs/2308.10110)
-- [Patch-level Routing in Mixture-of-Experts is Provably Sample-efficient for Convolutional Neural ](https://arxiv.org/abs/2306.04073)
-- [Fusion-Mamba for Cross-Modality Object Detection](https://arxiv.org/abs/2404.09146)
-- [SOAR: Advancements in Small Body Object Detection for Aerial Imagery Using State Space Models an](https://arxiv.org/abs/2405.01699)
-- [Mamba YOLO: SSMs-based YOLO for Object Detection](https://arxiv.org/abs/2406.05835v1)
-- [MiM-ISTD: Mamba-in-Mamba for Efficient Infrared Small Target Detection](https://arxiv.org/abs/2403.02148)
-- [Voxel Mamba: Group-Free State Space Models for Point Cloud Based 3D Object Detection](https://arxiv.org/abs/2406.10700)
-- [HTD-Mamba: Efficient Hyperspectral Target Detection with Pyramid State Space Model](https://arxiv.org/abs/2407.06841)
-- [ViG: Linear-Complexity Visual Sequence Learning with Gated Linear Attention](https://arxiv.org/abs/2405.18425)
-- [Vision-RWKV: Efficient and Scalable Visual Perception with RWKV-Like Architectures](https://arxiv.org/abs/2403.02308)
-- [Tutel: Adaptive Mixture-of-Experts at Scale](https://arxiv.org/abs/2206.03382)
-- [Mamba or RWKV: Exploring High-Quality and High-Efficiency Segment Anything Model](https://arxiv.org/abs/2406.19369)
-- [Vision Mamba-based Autonomous Crack Segmentation on Concrete, Asphalt, and Masonry Surfaces](https://arxiv.org/abs/2406.16518)
-- [SegMAN: Omni-scale Context Modeling with State Space Models and Local Attention for Semantic Seg](https://arxiv.org/abs/2412.11890)
-- [PyramidMamba: Rethinking Pyramid Feature Fusion with Selective Space State Model for Semantic Se](https://arxiv.org/abs/2406.10828)
-- [PixMamba: Leveraging State Space Models in a Dual-Level Architecture for Underwater Image Enhanc](https://arxiv.org/abs/2406.08444)
-- [WaterMamba: Visual State Space Model for Underwater Image Enhancement](https://arxiv.org/abs/2405.08419)
-- [MambaUIE&SR: Unraveling the Ocean's Secrets with Only 2.8 GFLOPs](https://arxiv.org/abs/2404.13884)
-- [RetinexMamba: Retinex-Based Mamba for Low-Light Image Enhancement](https://arxiv.org/abs/2405.03349)
-- [LLEMamba: Low-Light Enhancement via Relighting-Guided Mamba with Deep Unfolding Network](https://arxiv.org/abs/2406.01028)
-- [FourierMamba: Fourier Learning Integration with State Space Models for Image Deraining](https://arxiv.org/abs/2405.19450)
-- [Mamba-based Light Field Super-Resolution with Efficient Subspace Scanning](https://arxiv.org/abs/2406.16083)
-- [LFMamba: Light Field Image Super-Resolution with State Space Model](https://arxiv.org/abs/2406.12463)
-- [HDMba: Hyperspectral Remote Sensing Imagery Dehazing with State Space Model](https://arxiv.org/abs/2406.05700)
-- [BVI-RLV: A Fully Registered Dataset and Benchmarks for Low-Light Video Enhancement](https://arxiv.org/abs/2407.03535)
-- [FD-Vision Mamba for Endoscopic Exposure Correction](https://arxiv.org/abs/2402.06378)
-- [StyleRWKV: High-Quality and High-Efficiency Style Transfer with RWKV-like Architecture](https://arxiv.org/abs/2412.19535)
-- [U-Shaped Vision Mamba for Single Image Dehazing](https://arxiv.org/abs/2402.04139)
-- [DVMSR: Distillated Vision Mamba for Efficient Super-Resolution](https://arxiv.org/abs/2405.03008)
-- [Sparse Reconstruction of Optical Doppler Tomography Based on State Space Model](https://arxiv.org/abs/2404.17484)
-- [VmambaIR: Visual State Space Model for Image Restoration](https://arxiv.org/abs/2403.11423)
-- [CU-Mamba: Selective State Space Models with Channel Learning for Image Restoration](https://arxiv.org/abs/2404.11778)
-- [Serpent: Scalable and Efficient Image Restoration via Multi-Scale Structured State Space Models](https://arxiv.org/abs/2403.17902)
-- [GMSR: Gradient-Guided Mamba for Spectral Reconstruction from RGB Images](https://arxiv.org/abs/2405.07777)
-- [Q-MambaIR: Accurate Quantized Mamba for Efficient Image Restoration](https://arxiv.org/abs/2503.21970)
-- [MatIR: A Hybrid Mamba-Transformer Image Restoration Model](https://arxiv.org/abs/2501.18401)
-- [Exploring Real & Synthetic Dataset and Linear Attention in Image Restoration](https://arxiv.org/abs/2412.03814)
-- [Restore-RWKV: Efficient and Effective Medical Image Restoration with RWKV](https://arxiv.org/abs/2407.11087)
+- [Spectralmamba: Efficient mamba for hyperspectral image classification](https://arxiv.org/pdf/2404.08489)
+- [Medmamba: Vision mamba for medical image classification](https://arxiv.org/pdf/2403.03849)
+- [Mammil: Multiple instance learning for whole slide images with state space models](https://arxiv.org/pdf/2403.05160)
+- [Memorymamba: Memory-augmented state space model for defect recognition](https://arxiv.org/pdf/2405.03673)
+- [Scaling Vision with Sparse Mixture of Experts](https://arxiv.org/pdf/2106.05974)
+- [Robust Mixture-of-Expert Training for Convolutional Neural Networks](https://arxiv.org/pdf/2308.10110)
+- [Patch-level Routing in Mixture-of-Experts is Provably Sample-efficient for Convolutional Neural ](https://arxiv.org/pdf/2306.04073)
+- [Fusion-Mamba for Cross-Modality Object Detection](https://arxiv.org/pdf/2404.09146)
+- [SOAR: Advancements in Small Body Object Detection for Aerial Imagery Using State Space Models an](https://arxiv.org/pdf/2405.01699)
+- [Mamba YOLO: SSMs-based YOLO for Object Detection](https://arxiv.org/pdf/2406.05835v1)
+- [MiM-ISTD: Mamba-in-Mamba for Efficient Infrared Small Target Detection](https://arxiv.org/pdf/2403.02148)
+- [Voxel Mamba: Group-Free State Space Models for Point Cloud Based 3D Object Detection](https://arxiv.org/pdf/2406.10700)
+- [HTD-Mamba: Efficient Hyperspectral Target Detection with Pyramid State Space Model](https://arxiv.org/pdf/2407.06841)
+- [ViG: Linear-Complexity Visual Sequence Learning with Gated Linear Attention](https://arxiv.org/pdf/2405.18425)
+- [Vision-RWKV: Efficient and Scalable Visual Perception with RWKV-Like Architectures](https://arxiv.org/pdf/2403.02308)
+- [Tutel: Adaptive Mixture-of-Experts at Scale](https://arxiv.org/pdf/2206.03382)
+- [Mamba or RWKV: Exploring High-Quality and High-Efficiency Segment Anything Model](https://arxiv.org/pdf/2406.19369)
+- [Vision Mamba-based Autonomous Crack Segmentation on Concrete, Asphalt, and Masonry Surfaces](https://arxiv.org/pdf/2406.16518)
+- [SegMAN: Omni-scale Context Modeling with State Space Models and Local Attention for Semantic Seg](https://arxiv.org/pdf/2412.11890)
+- [PyramidMamba: Rethinking Pyramid Feature Fusion with Selective Space State Model for Semantic Se](https://arxiv.org/pdf/2406.10828)
+- [PixMamba: Leveraging State Space Models in a Dual-Level Architecture for Underwater Image Enhanc](https://arxiv.org/pdf/2406.08444)
+- [WaterMamba: Visual State Space Model for Underwater Image Enhancement](https://arxiv.org/pdf/2405.08419)
+- [MambaUIE&SR: Unraveling the Ocean's Secrets with Only 2.8 GFLOPs](https://arxiv.org/pdf/2404.13884)
+- [RetinexMamba: Retinex-Based Mamba for Low-Light Image Enhancement](https://arxiv.org/pdf/2405.03349)
+- [LLEMamba: Low-Light Enhancement via Relighting-Guided Mamba with Deep Unfolding Network](https://arxiv.org/pdf/2406.01028)
+- [FourierMamba: Fourier Learning Integration with State Space Models for Image Deraining](https://arxiv.org/pdf/2405.19450)
+- [Mamba-based Light Field Super-Resolution with Efficient Subspace Scanning](https://arxiv.org/pdf/2406.16083)
+- [LFMamba: Light Field Image Super-Resolution with State Space Model](https://arxiv.org/pdf/2406.12463)
+- [HDMba: Hyperspectral Remote Sensing Imagery Dehazing with State Space Model](https://arxiv.org/pdf/2406.05700)
+- [BVI-RLV: A Fully Registered Dataset and Benchmarks for Low-Light Video Enhancement](https://arxiv.org/pdf/2407.03535)
+- [FD-Vision Mamba for Endoscopic Exposure Correction](https://arxiv.org/pdf/2402.06378)
+- [StyleRWKV: High-Quality and High-Efficiency Style Transfer with RWKV-like Architecture](https://arxiv.org/pdf/2412.19535)
+- [U-Shaped Vision Mamba for Single Image Dehazing](https://arxiv.org/pdf/2402.04139)
+- [DVMSR: Distillated Vision Mamba for Efficient Super-Resolution](https://arxiv.org/pdf/2405.03008)
+- [Sparse Reconstruction of Optical Doppler Tomography Based on State Space Model](https://arxiv.org/pdf/2404.17484)
+- [VmambaIR: Visual State Space Model for Image Restoration](https://arxiv.org/pdf/2403.11423)
+- [CU-Mamba: Selective State Space Models with Channel Learning for Image Restoration](https://arxiv.org/pdf/2404.11778)
+- [Serpent: Scalable and Efficient Image Restoration via Multi-Scale Structured State Space Models](https://arxiv.org/pdf/2403.17902)
+- [GMSR: Gradient-Guided Mamba for Spectral Reconstruction from RGB Images](https://arxiv.org/pdf/2405.07777)
+- [Q-MambaIR: Accurate Quantized Mamba for Efficient Image Restoration](https://arxiv.org/pdf/2503.21970)
+- [MatIR: A Hybrid Mamba-Transformer Image Restoration Model](https://arxiv.org/pdf/2501.18401)
+- [Exploring Real & Synthetic Dataset and Linear Attention in Image Restoration](https://arxiv.org/pdf/2412.03814)
+- [Restore-RWKV: Efficient and Effective Medical Image Restoration with RWKV](https://arxiv.org/pdf/2407.11087)
 - [RainRWKV: A Deep RWKV Model for Video Deraining](https://link.springer.com/article/10.1007/s00371-025-03965-y)
 - [Multiple Span Bidirectional RWKV Network for Infrared Image Super-Resolution](https://link.springer.com/article/10.1007/s13042-025-02644-7)
-- [Multi-View Learning with Context-Guided Receptance for Image Denoising](https://arxiv.org/abs/2505.02705)
+- [Multi-View Learning with Context-Guided Receptance for Image Denoising](https://arxiv.org/pdf/2505.02705)
 - [ID-RWKV: Image Deraining RWKV](https://ieeexplore.ieee.org/abstract/document/10889384)
-- [Scalable Diffusion Models with State Space Backbone](https://arxiv.org/abs/2402.05608)
-- [Gamba: Marry Gaussian Splatting With Mamba for Single-View 3D Reconstruction](https://arxiv.org/abs/2403.18795)
-- [Zigma: A DiT-Style Zigzag Mamba Diffusion Model](https://arxiv.org/abs/2403.13802)
-- [DiM: Diffusion Mamba for Efficient High-Resolution Image Synthesis](https://arxiv.org/abs/2405.14224)
-- [Efficient 3D Shape Generation via Diffusion Mamba with Bidirectional SSMs](https://arxiv.org/abs/2406.05038)
-- [Scaling Diffusion Mamba with Bidirectional SSMs for Efficient Image and Video Generation](https://arxiv.org/abs/2405.15881)
-- [Dimba: Transformer-Mamba Diffusion Models](https://arxiv.org/abs/2406.01159)
-- [Scalable Autoregressive Image Generation with Mamba](https://arxiv.org/abs/2408.12245)
-- [MaskMamba: A Hybrid Mamba-Transformer Model for Masked Image Generation](https://arxiv.org/abs/2409.19937)
-- [SDiT: Spiking Diffusion Model with Transformer](https://arxiv.org/abs/2402.11588)
-- [Diffusion-RWKV: Scaling RWKV-like Architectures for Diffusion Models](https://arxiv.org/abs/2404.04478)
-- [Vision Mamba for Classification of Breast Ultrasound Images](https://arxiv.org/abs/2407.03552)
-- [MambaMIL: Enhancing Long Sequence Modeling with Sequence Reordering in Computational Pathology](https://arxiv.org/abs/2403.06800)
-- [U-Mamba: Enhancing Long-Range Dependency for Biomedical Image Segmentation](https://arxiv.org/abs/2401.04722)
-- [VM-UNet: Vision Mamba UNet for Medical Image Segmentation](https://arxiv.org/abs/2402.02491)
-- [SegMamba: Long-Range Sequential Modeling Mamba for 3D Medical Image Segmentation](https://arxiv.org/abs/2401.13560)
-- [MambaMIR: An Arbitrary-Masked Mamba for Joint Medical Image Reconstruction and Uncertainty Estim](https://arxiv.org/abs/2402.18451)
-- [MMR-Mamba: Multi-Contrast MRI Reconstruction with Mamba and Spatial-Frequency Information Fusion](https://arxiv.org/abs/2406.18950)
-- [VMambaMorph: A Visual Mamba-Based Framework with Cross-Scan Module for Deformable 3D Image Regis](https://arxiv.org/abs/2404.05105)
-- [I2I-Mamba: Multi-Modal Medical Image Synthesis via Selective State Space Modeling](https://arxiv.org/abs/2405.14022)
-- [Motion-Guided Dual-Camera Tracker for Endoscope Tracking and Motion Analysis in a Mechanical Gas](https://arxiv.org/abs/2403.05146)
+- [Scalable Diffusion Models with State Space Backbone](https://arxiv.org/pdf/2402.05608)
+- [Gamba: Marry Gaussian Splatting With Mamba for Single-View 3D Reconstruction](https://arxiv.org/pdf/2403.18795)
+- [Zigma: A DiT-Style Zigzag Mamba Diffusion Model](https://arxiv.org/pdf/2403.13802)
+- [DiM: Diffusion Mamba for Efficient High-Resolution Image Synthesis](https://arxiv.org/pdf/2405.14224)
+- [Efficient 3D Shape Generation via Diffusion Mamba with Bidirectional SSMs](https://arxiv.org/pdf/2406.05038)
+- [Scaling Diffusion Mamba with Bidirectional SSMs for Efficient Image and Video Generation](https://arxiv.org/pdf/2405.15881)
+- [Dimba: Transformer-Mamba Diffusion Models](https://arxiv.org/pdf/2406.01159)
+- [Scalable Autoregressive Image Generation with Mamba](https://arxiv.org/pdf/2408.12245)
+- [MaskMamba: A Hybrid Mamba-Transformer Model for Masked Image Generation](https://arxiv.org/pdf/2409.19937)
+- [SDiT: Spiking Diffusion Model with Transformer](https://arxiv.org/pdf/2402.11588)
+- [Diffusion-RWKV: Scaling RWKV-like Architectures for Diffusion Models](https://arxiv.org/pdf/2404.04478)
+- [Vision Mamba for Classification of Breast Ultrasound Images](https://arxiv.org/pdf/2407.03552)
+- [MambaMIL: Enhancing Long Sequence Modeling with Sequence Reordering in Computational Pathology](https://arxiv.org/pdf/2403.06800)
+- [U-Mamba: Enhancing Long-Range Dependency for Biomedical Image Segmentation](https://arxiv.org/pdf/2401.04722)
+- [VM-UNet: Vision Mamba UNet for Medical Image Segmentation](https://arxiv.org/pdf/2402.02491)
+- [SegMamba: Long-Range Sequential Modeling Mamba for 3D Medical Image Segmentation](https://arxiv.org/pdf/2401.13560)
+- [MambaMIR: An Arbitrary-Masked Mamba for Joint Medical Image Reconstruction and Uncertainty Estim](https://arxiv.org/pdf/2402.18451)
+- [MMR-Mamba: Multi-Contrast MRI Reconstruction with Mamba and Spatial-Frequency Information Fusion](https://arxiv.org/pdf/2406.18950)
+- [VMambaMorph: A Visual Mamba-Based Framework with Cross-Scan Module for Deformable 3D Image Regis](https://arxiv.org/pdf/2404.05105)
+- [I2I-Mamba: Multi-Modal Medical Image Synthesis via Selective State Space Modeling](https://arxiv.org/pdf/2405.14022)
+- [Motion-Guided Dual-Camera Tracker for Endoscope Tracking and Motion Analysis in a Mechanical Gas](https://arxiv.org/pdf/2403.05146)
 - [BSBP-RWKV: Background Suppression with Boundary Preservation for Efficient Medical Image Segment](https://dl.acm.org/doi/10.1145/3664647.3681033)
 - [Zig-RiR: Zigzag RWKV-in-RWKV for Efficient Medical Image Segmentation](https://ieeexplore.ieee.org/document/10969076)
-- [RWKV-UNet: Improving UNet with Long-Range Cooperation for Effective Medical Image Segmentation](https://arxiv.org/abs/2501.08458)
-- [VMamba: Visual State Space Model](https://arxiv.org/abs/2401.10166) · [Code](https://github.com/MzeroMiko/VMamba)
-- [Mamba-ND: Selective State Space Modeling for Multi-Dimensional Data](https://arxiv.org/abs/2402.05892)
-- [Pan-Mamba: Effective pan-sharpening with State Space Model](https://arxiv.org/abs/2402.12192)
-- [Motion Mamba: Efficient and Long Sequence Motion Generation with Hierarchical and Bidirectional ](https://arxiv.org/abs/2403.07487) · [Code](https://github.com/steve-zeyu-zhang/MotionMamba)
-- [LocalMamba: Visual State Space Model with Windowed Selective Scan](https://arxiv.org/abs/2403.09338) · [Code](https://github.com/hunto/LocalMamba)
-- [EfficientVMamba: Atrous Selective Scan for Light Weight Visual Mamba](https://arxiv.org/abs/2403.09977)
-- [Exploring Learning-based Motion Models in Multi-Object Tracking](https://arxiv.org/abs/2403.10826)
-- [SiMBA: Simplified Mamba-Based Architecture for Vision and Multivariate Time series](https://arxiv.org/abs/2403.15360)
-- [PlainMamba: Improving Non-Hierarchical Mamba in Visual Recognition](https://arxiv.org/abs/2403.17695) · [Code](https://github.com/ChenhongyiYang/PlainMamba)
-- [ReMamber: Referring Image Segmentation with Mamba Twister](https://arxiv.org/abs/2403.17839)
-- [MambaMixer: Efficient Selective State Space Models with Dual Token and Channel Selection](https://arxiv.org/abs/2403.19888)
-- [HSIMamba: Hyperpsectral Imaging Efficient Feature Learning with Bidirectional State Space for Cl](https://arxiv.org/abs/2404.00272)
-- [Samba: Semantic Segmentation of Remotely Sensed Images with State Space Model](https://arxiv.org/abs/2404.01705) · [Code](https://github.com/zhuqinfeng1999/Samba)
-- [RS-Mamba for Large Remote Sensing Image Dense Prediction](https://arxiv.org/abs/2404.02668) · [Code](https://github.com/walking-shadow/Official_Remote_Sensing_Mamba)
-- [RS3Mamba: Visual State Space Model for Remote Sensing Images Semantic Segmentation](https://arxiv.org/abs/2404.02457)
-- [InsectMamba: Insect Pest Classification with State Space Model](https://arxiv.org/abs/2404.03611)
-- [RhythmMamba: Fast Remote Physiological Measurement with Arbitrary Length Videos](https://arxiv.org/abs/2404.06483) · [Code](https://github.com/zizheng-guo/RhythmMamba)
-- [Simba: Mamba augmented U-ShiftGCN for Skeletal Action Recognition in Videos](https://arxiv.org/abs/2404.07645)
-- [FusionMamba: Efficient Image Fusion with State Space Model](https://arxiv.org/abs/2404.07932)
-- [DGMamba: Domain Generalization via Generalized State Space Model](https://arxiv.org/abs/2404.07794) · [Code](https://github.com/longshaocong/DGMamba)
-- [FreqMamba: Viewing Mamba from a Frequency Perspective for Image Deraining](https://arxiv.org/abs/2404.09476)
-- [HSIDMamba: Exploring Bidirectional State-Space Models for Hyperspectral Denoising](https://arxiv.org/abs/2404.09697)
-- [A Novel State Space Model with Local Enhancement and State Sharing for Image Fusion](https://arxiv.org/abs/2404.09293)
-- [FusionMamba: Dynamic Feature Enhancement for Multimodal Image Fusion with Mamba](https://arxiv.org/abs/2404.09498) · [Code](https://github.com/millieXie/FusionMamba)
-- [MambaAD: Exploring State Space Models for Multi-class Unsupervised Anomaly Detection](https://arxiv.org/abs/2404.06564)
-- [Text-controlled Motion Mamba: Text-Instructed Temporal Grounding of Human Motion](https://arxiv.org/abs/2404.11375)
-- [MambaPupil: Bidirectional Selective Recurrent model for Event-based Eye tracking](https://arxiv.org/abs/2404.12083)
-- [MambaMOS: LiDAR-based 3D Moving Object Segmentation with Motion-aware State Space Model](https://arxiv.org/abs/2404.12794) · [Code](https://github.com/Terminal-K/MambaMOS)
-- [ST-SSMs: Spatial-Temporal Selective State of Space Model for Traffic Forecasting](https://arxiv.org/abs/2404.13257)
-- [Spectral-Spatial Mamba for Hyperspectral Image Classification](https://arxiv.org/abs/2404.18401)
-- [CLIP-Mamba: CLIP Pretrained Mamba Models with OOD and Hessian Evaluation](https://arxiv.org/abs/2404.19394) · [Code](https://github.com/raytrun/mamba-clip)
-- [SSUMamba: Spatial-Spectral Selective State Space Model for Hyperspectral Image Denoising](https://arxiv.org/abs/2405.01726) · [Code](https://github.com/lronkitty/SSUMamba)
-- [FER-YOLO-Mamba: Facial Expression Detection and Classification Based on Selective State Space](https://arxiv.org/abs/2405.01828) · [Code](https://github.com/SwjtuMa/FER-YOLO-Mamba)
-- [Matten: Video Generation with Mamba-Attention](https://arxiv.org/abs/2405.03025)
-- [MambaJSCC: Deep Joint Source-Channel Coding with Visual State Space Model](https://arxiv.org/abs/2405.03125)
-- [SMCD: High Realism Motion Style Transfer via Mamba-based Diffusion](https://arxiv.org/abs/2405.02844)
-- [VMambaCC: A Visual State Space Model for Crowd Counting](https://arxiv.org/abs/2405.03978)
-- [Frequency-Assisted Mamba for Remote Sensing Image Super-Resolution](https://arxiv.org/abs/2405.04964)
-- [StyleMamba : State Space Model for Efficient Text-driven Image Style Transfer](https://arxiv.org/abs/2405.05027)
-- [MambaOut: Do We Really Need Mamba for Vision?](https://arxiv.org/abs/2405.07992) · [Code](https://github.com/yuweihao/MambaOut)
-- [OverlapMamba: Novel Shift State Space Model for LiDAR-based Place Recognition](https://arxiv.org/abs/2405.07966) · [Code](https://github.com/SCNU-RISLAB/OverlapMamba)
+- [RWKV-UNet: Improving UNet with Long-Range Cooperation for Effective Medical Image Segmentation](https://arxiv.org/pdf/2501.08458)
+- [VMamba: Visual State Space Model](https://arxiv.org/pdf/2401.10166) · [Code](https://github.com/MzeroMiko/VMamba)
+- [Mamba-ND: Selective State Space Modeling for Multi-Dimensional Data](https://arxiv.org/pdf/2402.05892)
+- [Pan-Mamba: Effective pan-sharpening with State Space Model](https://arxiv.org/pdf/2402.12192)
+- [Motion Mamba: Efficient and Long Sequence Motion Generation with Hierarchical and Bidirectional ](https://arxiv.org/pdf/2403.07487) · [Code](https://github.com/steve-zeyu-zhang/MotionMamba)
+- [LocalMamba: Visual State Space Model with Windowed Selective Scan](https://arxiv.org/pdf/2403.09338) · [Code](https://github.com/hunto/LocalMamba)
+- [EfficientVMamba: Atrous Selective Scan for Light Weight Visual Mamba](https://arxiv.org/pdf/2403.09977)
+- [Exploring Learning-based Motion Models in Multi-Object Tracking](https://arxiv.org/pdf/2403.10826)
+- [SiMBA: Simplified Mamba-Based Architecture for Vision and Multivariate Time series](https://arxiv.org/pdf/2403.15360)
+- [PlainMamba: Improving Non-Hierarchical Mamba in Visual Recognition](https://arxiv.org/pdf/2403.17695) · [Code](https://github.com/ChenhongyiYang/PlainMamba)
+- [ReMamber: Referring Image Segmentation with Mamba Twister](https://arxiv.org/pdf/2403.17839)
+- [MambaMixer: Efficient Selective State Space Models with Dual Token and Channel Selection](https://arxiv.org/pdf/2403.19888)
+- [HSIMamba: Hyperpsectral Imaging Efficient Feature Learning with Bidirectional State Space for Cl](https://arxiv.org/pdf/2404.00272)
+- [Samba: Semantic Segmentation of Remotely Sensed Images with State Space Model](https://arxiv.org/pdf/2404.01705) · [Code](https://github.com/zhuqinfeng1999/Samba)
+- [RS-Mamba for Large Remote Sensing Image Dense Prediction](https://arxiv.org/pdf/2404.02668) · [Code](https://github.com/walking-shadow/Official_Remote_Sensing_Mamba)
+- [RS3Mamba: Visual State Space Model for Remote Sensing Images Semantic Segmentation](https://arxiv.org/pdf/2404.02457)
+- [InsectMamba: Insect Pest Classification with State Space Model](https://arxiv.org/pdf/2404.03611)
+- [RhythmMamba: Fast Remote Physiological Measurement with Arbitrary Length Videos](https://arxiv.org/pdf/2404.06483) · [Code](https://github.com/zizheng-guo/RhythmMamba)
+- [Simba: Mamba augmented U-ShiftGCN for Skeletal Action Recognition in Videos](https://arxiv.org/pdf/2404.07645)
+- [FusionMamba: Efficient Image Fusion with State Space Model](https://arxiv.org/pdf/2404.07932)
+- [DGMamba: Domain Generalization via Generalized State Space Model](https://arxiv.org/pdf/2404.07794) · [Code](https://github.com/longshaocong/DGMamba)
+- [FreqMamba: Viewing Mamba from a Frequency Perspective for Image Deraining](https://arxiv.org/pdf/2404.09476)
+- [HSIDMamba: Exploring Bidirectional State-Space Models for Hyperspectral Denoising](https://arxiv.org/pdf/2404.09697)
+- [A Novel State Space Model with Local Enhancement and State Sharing for Image Fusion](https://arxiv.org/pdf/2404.09293)
+- [FusionMamba: Dynamic Feature Enhancement for Multimodal Image Fusion with Mamba](https://arxiv.org/pdf/2404.09498) · [Code](https://github.com/millieXie/FusionMamba)
+- [MambaAD: Exploring State Space Models for Multi-class Unsupervised Anomaly Detection](https://arxiv.org/pdf/2404.06564)
+- [Text-controlled Motion Mamba: Text-Instructed Temporal Grounding of Human Motion](https://arxiv.org/pdf/2404.11375)
+- [MambaPupil: Bidirectional Selective Recurrent model for Event-based Eye tracking](https://arxiv.org/pdf/2404.12083)
+- [MambaMOS: LiDAR-based 3D Moving Object Segmentation with Motion-aware State Space Model](https://arxiv.org/pdf/2404.12794) · [Code](https://github.com/Terminal-K/MambaMOS)
+- [ST-SSMs: Spatial-Temporal Selective State of Space Model for Traffic Forecasting](https://arxiv.org/pdf/2404.13257)
+- [Spectral-Spatial Mamba for Hyperspectral Image Classification](https://arxiv.org/pdf/2404.18401)
+- [CLIP-Mamba: CLIP Pretrained Mamba Models with OOD and Hessian Evaluation](https://arxiv.org/pdf/2404.19394) · [Code](https://github.com/raytrun/mamba-clip)
+- [SSUMamba: Spatial-Spectral Selective State Space Model for Hyperspectral Image Denoising](https://arxiv.org/pdf/2405.01726) · [Code](https://github.com/lronkitty/SSUMamba)
+- [FER-YOLO-Mamba: Facial Expression Detection and Classification Based on Selective State Space](https://arxiv.org/pdf/2405.01828) · [Code](https://github.com/SwjtuMa/FER-YOLO-Mamba)
+- [Matten: Video Generation with Mamba-Attention](https://arxiv.org/pdf/2405.03025)
+- [MambaJSCC: Deep Joint Source-Channel Coding with Visual State Space Model](https://arxiv.org/pdf/2405.03125)
+- [SMCD: High Realism Motion Style Transfer via Mamba-based Diffusion](https://arxiv.org/pdf/2405.02844)
+- [VMambaCC: A Visual State Space Model for Crowd Counting](https://arxiv.org/pdf/2405.03978)
+- [Frequency-Assisted Mamba for Remote Sensing Image Super-Resolution](https://arxiv.org/pdf/2405.04964)
+- [StyleMamba : State Space Model for Efficient Text-driven Image Style Transfer](https://arxiv.org/pdf/2405.05027)
+- [MambaOut: Do We Really Need Mamba for Vision?](https://arxiv.org/pdf/2405.07992) · [Code](https://github.com/yuweihao/MambaOut)
+- [OverlapMamba: Novel Shift State Space Model for LiDAR-based Place Recognition](https://arxiv.org/pdf/2405.07966) · [Code](https://github.com/SCNU-RISLAB/OverlapMamba)
 - [Multiscale Global Attention for Abnormal Geological Hazard Segmentation](https://ieeexplore.ieee.org/abstract/document/10492495)
-- [IRSRMamba: Infrared Image Super-Resolution via Mamba-based Wavelet Transform Feature Modulation ](https://arxiv.org/abs/2405.09873)
-- [RSDehamba: Lightweight Vision Mamba for Remote Sensing Satellite Image Dehazing](https://arxiv.org/abs/2405.10030)
-- [CM-UNet: Hybrid CNN-Mamba UNet for Remote Sensing Image Semantic Segmentation](https://arxiv.org/abs/2405.10530) · [Code](https://github.com/XiaoBuL/CM-UNet)
-- [NetMamba: Efficient Network Traffic Classification via Pre-training Unidirectional Mamba](https://arxiv.org/abs/2405.11449)
-- [Mamba-in-Mamba: Centralized Mamba-Cross-Scan in Tokenized Mamba Model for Hyperspectral Image Cl](https://arxiv.org/abs/2405.12003)
-- [3DSS-Mamba: 3D-Spectral-Spatial Mamba for Hyperspectral Image Classification](https://arxiv.org/abs/2405.12487)
-- [Multi-Scale VMamba: Hierarchy in Hierarchy Visual State Space Model](https://arxiv.org/abs/2405.14174) · [Code](https://github.com/YuHengsss/MSVMamba)
-- [Efficient Visual State Space Model for Image Deblurring](https://arxiv.org/abs/2405.14343)
-- [Scalable Visual State Space Model with Fractal Scanning](https://arxiv.org/abs/2405.14480)
-- [Mamba-R: Vision Mamba ALSO Needs Registers](https://arxiv.org/abs/2405.14858) · [Code](https://github.com/wangf3014/Mamba-Reg)
-- [MambaVC: Learned Visual Compression with Selective State Spaces](https://arxiv.org/abs/2405.15413) · [Code](https://github.com/QinSY123/2024-MambaVC)
-- [MambaLLIE: Implicit Retinex-Aware Low Light Enhancement with Global-then-Local State Space](https://arxiv.org/abs/2405.16105)
-- [Image Deraining with Frequency-Enhanced State Space Model](https://arxiv.org/abs/2405.16470)
-- [Vim-F: Visual State Space Model Benefiting from Learning in the Frequency Domain](https://arxiv.org/abs/2405.18679) · [Code](https://github.com/yws-wxs/Vim-F)
-- [DeMamba: AI-Generated Video Detection on Million-Scale GenVideo Benchmark](https://arxiv.org/abs/2405.19707) · [Code](https://github.com/chenhaoxing/DeMamba)
-- [Dual Hyperspectral Mamba for Efficient Spectral Compressive Imaging](https://arxiv.org/abs/2406.00449)
-- [GrootVL: Tree Topology is All You Need in State Space Model](https://arxiv.org/abs/2406.02395) · [Code](https://github.com/EasonXiao-888/GrootVL)
-- [Feasibility of State Space Models for Network Traffic Generation](https://arxiv.org/abs/2406.02784)
-- [Learning 1D Causal Visual Representation with De-focus Attention Networks](https://arxiv.org/abs/2406.04342)
-- [MambaDepth: Enhancing Long-range Dependency for Self-Supervised Fine-Structured Monocular Depth ](https://arxiv.org/abs/2406.04532)
-- [Mamba YOLO: SSMs-Based YOLO For Object Detection](https://arxiv.org/abs/2406.05835) · [Code](https://github.com/HZAI-ZJNU/Mamba-YOLO)
-- [MVGamba: Unify 3D Content Generation as State Space Sequence Modeling](https://arxiv.org/abs/2406.06367)
-- [MHS-VM: Multi-Head Scanning in Parallel Subspaces for Vision Mamba](https://arxiv.org/abs/2406.05992)
-- [DualMamba: A Lightweight Spectral-Spatial Mamba-Convolution Network for Hyperspectral Image Clas](https://arxiv.org/abs/2406.07050)
-- [Autoregressive Pretraining with Mamba in Vision](https://arxiv.org/abs/2406.07537) · [Code](https://github.com/OliverRensu/ARM)
-- [Slot State Space Models](https://arxiv.org/abs/2406.12272)
-- [Soft Masked Mamba Diffusion Model for CT to MRI Conversion](https://arxiv.org/abs/2406.17815) · [Code](https://github.com/wongzbb/DiffMa-Diffusion-Mamba)
-- [A Mamba-based Siamese Network for Remote Sensing Change Detection](https://arxiv.org/abs/2407.06839) · [Code](https://github.com/JayParanjape/M-CD)
-- [Mamba-FSCIL: Dynamic Adaptation with Selective State Space Model for Few-Shot Class-Incremental ](https://arxiv.org/abs/2407.06136)
-- [MambaVision: A Hybrid Mamba-Transformer Vision Backbone](https://arxiv.org/abs/2407.08083) · [Code](https://github.com/NVlabs/MambaVision)
-- [Parallelizing Autoregressive Generation with Variational State Space Models](https://arxiv.org/abs/2407.08415)
-- [GraphMamba: An Efficient Graph Structure Learning Vision Mamba for Hyperspectral Image Classific](https://arxiv.org/abs/2407.08255)
-- [ST-Mamba: Spatial-Temporal Mamba for Traffic Flow Estimation Recovery using Limited Data](https://arxiv.org/abs/2407.08558)
-- [SR-Mamba: Effective Surgical Phase Recognition with State Space Model](https://arxiv.org/abs/2407.08333) · [Code](https://github.com/rcao-hk/SR-Mamba)
-- [DMM: Disparity-guided Multispectral Mamba for Oriented Object Detection in Remote Sensing](https://arxiv.org/abs/2407.08132) · [Code](https://github.com/Another-0/DMM)
-- [Hamba: Single-view 3D Hand Reconstruction with Graph-guided Bi-Scanning Mamba](https://arxiv.org/abs/2407.09646)
-- [InfiniMotion: Mamba Boosts Memory in Transformer for Arbitrary Long Motion Generation](https://arxiv.org/abs/2407.10061)
-- [OPa-Ma: Text Guided Mamba for 360-degree Image Out-painting](https://arxiv.org/abs/2407.10923)
-- [Enhancing Temporal Action Localization: Advanced S6 Modeling with Recurrent Mechanism](https://arxiv.org/abs/2407.13078)
-- [GroupMamba: Parameter-Efficient and Accurate Group Visual State Space Model](https://arxiv.org/abs/2407.13772) · [Code](https://github.com/Amshaker/GroupMamba)
+- [IRSRMamba: Infrared Image Super-Resolution via Mamba-based Wavelet Transform Feature Modulation ](https://arxiv.org/pdf/2405.09873)
+- [RSDehamba: Lightweight Vision Mamba for Remote Sensing Satellite Image Dehazing](https://arxiv.org/pdf/2405.10030)
+- [CM-UNet: Hybrid CNN-Mamba UNet for Remote Sensing Image Semantic Segmentation](https://arxiv.org/pdf/2405.10530) · [Code](https://github.com/XiaoBuL/CM-UNet)
+- [NetMamba: Efficient Network Traffic Classification via Pre-training Unidirectional Mamba](https://arxiv.org/pdf/2405.11449)
+- [Mamba-in-Mamba: Centralized Mamba-Cross-Scan in Tokenized Mamba Model for Hyperspectral Image Cl](https://arxiv.org/pdf/2405.12003)
+- [3DSS-Mamba: 3D-Spectral-Spatial Mamba for Hyperspectral Image Classification](https://arxiv.org/pdf/2405.12487)
+- [Multi-Scale VMamba: Hierarchy in Hierarchy Visual State Space Model](https://arxiv.org/pdf/2405.14174) · [Code](https://github.com/YuHengsss/MSVMamba)
+- [Efficient Visual State Space Model for Image Deblurring](https://arxiv.org/pdf/2405.14343)
+- [Scalable Visual State Space Model with Fractal Scanning](https://arxiv.org/pdf/2405.14480)
+- [Mamba-R: Vision Mamba ALSO Needs Registers](https://arxiv.org/pdf/2405.14858) · [Code](https://github.com/wangf3014/Mamba-Reg)
+- [MambaVC: Learned Visual Compression with Selective State Spaces](https://arxiv.org/pdf/2405.15413) · [Code](https://github.com/QinSY123/2024-MambaVC)
+- [MambaLLIE: Implicit Retinex-Aware Low Light Enhancement with Global-then-Local State Space](https://arxiv.org/pdf/2405.16105)
+- [Image Deraining with Frequency-Enhanced State Space Model](https://arxiv.org/pdf/2405.16470)
+- [Vim-F: Visual State Space Model Benefiting from Learning in the Frequency Domain](https://arxiv.org/pdf/2405.18679) · [Code](https://github.com/yws-wxs/Vim-F)
+- [DeMamba: AI-Generated Video Detection on Million-Scale GenVideo Benchmark](https://arxiv.org/pdf/2405.19707) · [Code](https://github.com/chenhaoxing/DeMamba)
+- [Dual Hyperspectral Mamba for Efficient Spectral Compressive Imaging](https://arxiv.org/pdf/2406.00449)
+- [GrootVL: Tree Topology is All You Need in State Space Model](https://arxiv.org/pdf/2406.02395) · [Code](https://github.com/EasonXiao-888/GrootVL)
+- [Feasibility of State Space Models for Network Traffic Generation](https://arxiv.org/pdf/2406.02784)
+- [Learning 1D Causal Visual Representation with De-focus Attention Networks](https://arxiv.org/pdf/2406.04342)
+- [MambaDepth: Enhancing Long-range Dependency for Self-Supervised Fine-Structured Monocular Depth ](https://arxiv.org/pdf/2406.04532)
+- [Mamba YOLO: SSMs-Based YOLO For Object Detection](https://arxiv.org/pdf/2406.05835) · [Code](https://github.com/HZAI-ZJNU/Mamba-YOLO)
+- [MVGamba: Unify 3D Content Generation as State Space Sequence Modeling](https://arxiv.org/pdf/2406.06367)
+- [MHS-VM: Multi-Head Scanning in Parallel Subspaces for Vision Mamba](https://arxiv.org/pdf/2406.05992)
+- [DualMamba: A Lightweight Spectral-Spatial Mamba-Convolution Network for Hyperspectral Image Clas](https://arxiv.org/pdf/2406.07050)
+- [Autoregressive Pretraining with Mamba in Vision](https://arxiv.org/pdf/2406.07537) · [Code](https://github.com/OliverRensu/ARM)
+- [Slot State Space Models](https://arxiv.org/pdf/2406.12272)
+- [Soft Masked Mamba Diffusion Model for CT to MRI Conversion](https://arxiv.org/pdf/2406.17815) · [Code](https://github.com/wongzbb/DiffMa-Diffusion-Mamba)
+- [A Mamba-based Siamese Network for Remote Sensing Change Detection](https://arxiv.org/pdf/2407.06839) · [Code](https://github.com/JayParanjape/M-CD)
+- [Mamba-FSCIL: Dynamic Adaptation with Selective State Space Model for Few-Shot Class-Incremental ](https://arxiv.org/pdf/2407.06136)
+- [MambaVision: A Hybrid Mamba-Transformer Vision Backbone](https://arxiv.org/pdf/2407.08083) · [Code](https://github.com/NVlabs/MambaVision)
+- [Parallelizing Autoregressive Generation with Variational State Space Models](https://arxiv.org/pdf/2407.08415)
+- [GraphMamba: An Efficient Graph Structure Learning Vision Mamba for Hyperspectral Image Classific](https://arxiv.org/pdf/2407.08255)
+- [ST-Mamba: Spatial-Temporal Mamba for Traffic Flow Estimation Recovery using Limited Data](https://arxiv.org/pdf/2407.08558)
+- [SR-Mamba: Effective Surgical Phase Recognition with State Space Model](https://arxiv.org/pdf/2407.08333) · [Code](https://github.com/rcao-hk/SR-Mamba)
+- [DMM: Disparity-guided Multispectral Mamba for Oriented Object Detection in Remote Sensing](https://arxiv.org/pdf/2407.08132) · [Code](https://github.com/Another-0/DMM)
+- [Hamba: Single-view 3D Hand Reconstruction with Graph-guided Bi-Scanning Mamba](https://arxiv.org/pdf/2407.09646)
+- [InfiniMotion: Mamba Boosts Memory in Transformer for Arbitrary Long Motion Generation](https://arxiv.org/pdf/2407.10061)
+- [OPa-Ma: Text Guided Mamba for 360-degree Image Out-painting](https://arxiv.org/pdf/2407.10923)
+- [Enhancing Temporal Action Localization: Advanced S6 Modeling with Recurrent Mechanism](https://arxiv.org/pdf/2407.13078)
+- [GroupMamba: Parameter-Efficient and Accurate Group Visual State Space Model](https://arxiv.org/pdf/2407.13772) · [Code](https://github.com/Amshaker/GroupMamba)
 - [openreview](https://openreview.net/forum?id=lq7ZaYuwub)
-- [MxT: Mamba x Transformer for Image Inpainting](https://arxiv.org/abs/2407.16126)
-- [ALMRR: Anomaly Localization Mamba on Industrial Textured Surface with Feature Reconstruction and](https://arxiv.org/abs/2407.17705)
+- [MxT: Mamba x Transformer for Image Inpainting](https://arxiv.org/pdf/2407.16126)
+- [ALMRR: Anomaly Localization Mamba on Industrial Textured Surface with Feature Reconstruction and](https://arxiv.org/pdf/2407.17705)
 
 </details>
 
 <details>
 <summary><b>扩散模型、流匹配与多模态生成（Diffusion / DiT / Flow Matching）</b>（34 个链接）</summary>
 
-- [Flow Matching (arXiv:2210.02747)](https://arxiv.org/abs/2210.02747)：连续归一化流与最优传输流匹配
-- [SiT (arXiv:2401.08740)](https://arxiv.org/abs/2401.08740)：在插值框架下统一流与扩散 Transformer
-- [Stable Diffusion 3 (arXiv:2403.03206)](https://arxiv.org/abs/2403.03206)：MMDiT 与 Rectified Flow 缩放法则
-- [ControlNet (arXiv:2302.05543)](https://arxiv.org/abs/2302.05543)：为扩散模型添加空间条件控制
-- [IP-Adapter (arXiv:2308.06721)](https://arxiv.org/abs/2308.06721)：轻量图像提示解耦交叉注意力
-- [Consistency Models (arXiv:2303.01469)](https://arxiv.org/abs/2303.01469)：一步或少步高质量生成
-- [VAR (arXiv:2404.02905)](https://arxiv.org/abs/2404.02905)：下一尺度预测的视觉自回归生成
-- [MAR (arXiv:2406.11838)](https://arxiv.org/abs/2406.11838)：无向量量化的自回归扩散图像生成
-- [Transfusion (arXiv:2408.11039)](https://arxiv.org/abs/2408.11039)：单一 Transformer 联合预测离散文本与连续图像
-- [CogVideoX (arXiv:2408.06072)](https://arxiv.org/abs/2408.06072)：开源专家 Transformer 文本生成视频模型
-- [HunyuanVideo (arXiv:2412.03603)](https://arxiv.org/abs/2412.03603)：开源大参数视频生成基础模型
-- [Wan2.1 (arXiv:2503.20314)](https://arxiv.org/abs/2503.20314)：阿里开源高质量视频生成套件
+- [Flow Matching (arXiv:2210.02747)](library/flow-matching.pdf)：连续归一化流与最优传输流匹配
+- [SiT (arXiv:2401.08740)](library/sit-2024.pdf)：在插值框架下统一流与扩散 Transformer
+- [Stable Diffusion 3 (arXiv:2403.03206)](https://arxiv.org/pdf/2403.03206)：MMDiT 与 Rectified Flow 缩放法则
+- [ControlNet (arXiv:2302.05543)](https://arxiv.org/pdf/2302.05543)：为扩散模型添加空间条件控制
+- [IP-Adapter (arXiv:2308.06721)](https://arxiv.org/pdf/2308.06721)：轻量图像提示解耦交叉注意力
+- [Consistency Models (arXiv:2303.01469)](https://arxiv.org/pdf/2303.01469)：一步或少步高质量生成
+- [VAR (arXiv:2404.02905)](https://arxiv.org/pdf/2404.02905)：下一尺度预测的视觉自回归生成
+- [MAR (arXiv:2406.11838)](https://arxiv.org/pdf/2406.11838)：无向量量化的自回归扩散图像生成
+- [Transfusion (arXiv:2408.11039)](https://arxiv.org/pdf/2408.11039)：单一 Transformer 联合预测离散文本与连续图像
+- [CogVideoX (arXiv:2408.06072)](https://arxiv.org/pdf/2408.06072)：开源专家 Transformer 文本生成视频模型
+- [HunyuanVideo (arXiv:2412.03603)](https://arxiv.org/pdf/2412.03603)：开源大参数视频生成基础模型
+- [Wan2.1 (arXiv:2503.20314)](https://arxiv.org/pdf/2503.20314)：阿里开源高质量视频生成套件
 - [Hugging Face Diffusion Course](https://huggingface.co/learn/diffusion-course/unit0/1)：从零实现与微调扩散模型免费课程
 - [Awesome-Diffusion-Models](https://github.com/diff-usion/Awesome-Diffusion-Models)：扩散模型论文与代码总览
 - [Website-Part 1](https://developer.nvidia.com/blog/improving-diffusion-models-as-an-alternative-to-gans-part-1)
@@ -2319,13 +2319,13 @@ CNN、GAN、RNN、GNN，以及让训练真正收敛的优化与调参经验。
 - [Notebook](https://colab.research.google.com/github/entmike/disco-diffusion-1/blob/main/Simplified_Disco_Diffusion.ipynb)
 - [Notebook](https://colab.research.google.com/github/WASasquatch/disco-diffusion-portrait-playground/blob/main/WAS's_Disco_Diffusion_v5_6_9_%5BPortrait_Generator_Playground%5D.ipynb)
 - [Notebook](https://colab.research.google.com/github/huggingface/notebooks/blob/main/diffusers/diffusers_intro.ipynb)
-- [Large Language Diffusion Models](https://arxiv.org/abs/2502.09992)
-- [Discrete Diffusion Modeling by Estimating the Ratios of the Data Distribution](https://arxiv.org/abs/2310.16834)
-- [Likelihood-Based Diffusion Language Models](https://arxiv.org/abs/2305.18619)
-- [DiffuSeq: Sequence to Sequence Text Generation with Diffusion Models](https://arxiv.org/abs/2210.08933)
-- [Diffusion-LM Improves Controllable Text Generation](https://arxiv.org/abs/2205.14217)
-- [BLOCK DIFFUSION: INTERPOLATING BETWEEN AUTOREGRESSIVE AND DIFFUSION LANGUAGE MODELS](https://arxiv.org/abs/2503.09573)
-- [Scaling Diffusion Language Models via Adaptation from Autoregressive Models](https://arxiv.org/abs/2410.17891)
+- [Large Language Diffusion Models](library/llada.pdf)
+- [Discrete Diffusion Modeling by Estimating the Ratios of the Data Distribution](https://arxiv.org/pdf/2310.16834)
+- [Likelihood-Based Diffusion Language Models](https://arxiv.org/pdf/2305.18619)
+- [DiffuSeq: Sequence to Sequence Text Generation with Diffusion Models](https://arxiv.org/pdf/2210.08933)
+- [Diffusion-LM Improves Controllable Text Generation](https://arxiv.org/pdf/2205.14217)
+- [BLOCK DIFFUSION: INTERPOLATING BETWEEN AUTOREGRESSIVE AND DIFFUSION LANGUAGE MODELS](https://arxiv.org/pdf/2503.09573)
+- [Scaling Diffusion Language Models via Adaptation from Autoregressive Models](https://arxiv.org/pdf/2410.17891)
 
 </details>
 
@@ -2333,19 +2333,19 @@ CNN、GAN、RNN、GNN，以及让训练真正收敛的优化与调参经验。
 <summary><b>三维视觉、时序、图与语音 Transformer</b>（167 个链接）</summary>
 
 - [Nerfstudio](https://docs.nerf.studio/)：模块化 NeRF 与 3DGS 实验框架
-- [DUSt3R (arXiv:2312.14135)](https://arxiv.org/abs/2312.14135)：端到端无标定稠密三维重建
-- [Depth Anything V2 (arXiv:2406.09414)](https://arxiv.org/abs/2406.09414)：更精细鲁棒的单目深度估计
-- [VGGT (arXiv:2503.11651)](https://arxiv.org/abs/2503.11651)：前馈式视觉几何基础 Transformer
-- [PatchTST (arXiv:2211.14730)](https://arxiv.org/abs/2211.14730)：分块通道独立的长期时序 Transformer
-- [iTransformer (arXiv:2310.06625)](https://arxiv.org/abs/2310.06625)：倒置维度建模变量间相关性的时序模型
+- [DUSt3R (arXiv:2312.14135)](https://arxiv.org/pdf/2312.14135)：端到端无标定稠密三维重建
+- [Depth Anything V2 (arXiv:2406.09414)](https://arxiv.org/pdf/2406.09414)：更精细鲁棒的单目深度估计
+- [VGGT (arXiv:2503.11651)](library/vggt.pdf)：前馈式视觉几何基础 Transformer
+- [PatchTST (arXiv:2211.14730)](library/patchtst.pdf)：分块通道独立的长期时序 Transformer
+- [iTransformer (arXiv:2310.06625)](library/itransformer.pdf)：倒置维度建模变量间相关性的时序模型
 - [Chronos (arXiv:2403.07815)](https://arxiv.org/abs/2403.07815)：将时序离散化为 token 的预训练基础模型（[PDF](library/chronos-2024.pdf)）
-- [TimesFM (arXiv:2402.02592)](https://arxiv.org/abs/2402.02592)：Google 仅解码器时序预测基础模型
+- [TimesFM (arXiv:2402.02592)](https://arxiv.org/pdf/2402.02592)：Google 仅解码器时序预测基础模型
 - [Time-Series-Library (TSLib)](https://github.com/thuml/Time-Series-Library)：清华统一时序模型评测与实现库
 - [PyTorch Geometric (PyG)](https://pytorch-geometric.readthedocs.io/)：主流图神经网络与图 Transformer 框架
 - [Whisper (OpenAI)](https://github.com/openai/whisper)：大规模弱监督多语言语音识别
-- [Lion Optimizer (arXiv:2302.06675)](https://arxiv.org/abs/2302.06675)：符号动量高效优化器
-- [Sophia Optimizer (arXiv:2305.14342)](https://arxiv.org/abs/2305.14342)：轻量二阶曲率大模型优化器
-- [µP / Tensor Programs V (arXiv:2203.03466)](https://arxiv.org/abs/2203.03466)：小模型调超参零样本迁移到大模型
+- [Lion Optimizer (arXiv:2302.06675)](https://arxiv.org/pdf/2302.06675)：符号动量高效优化器
+- [Sophia Optimizer (arXiv:2305.14342)](https://arxiv.org/pdf/2305.14342)：轻量二阶曲率大模型优化器
+- [µP / Tensor Programs V (arXiv:2203.03466)](https://arxiv.org/pdf/2203.03466)：小模型调超参零样本迁移到大模型
 - [MIT Inverse Rendering Lectures (Module 2)](https://www.scenerepresentations.org/courses/inverse-graphics-23)
 - [3DGS Tutorial](https://3dgstutorial.github.io)
 - [NERDS 360 Multi-View dataset](https://zubair-irshad.github.io/projects/neo360.html)
@@ -2403,80 +2403,80 @@ CNN、GAN、RNN、GNN，以及让训练真正收敛的优化与调参经验。
 - [Gaussian Head Avatars: A Summary](https://towardsdatascience.com/gaussian-head-avatars-a-summary-2bd17bd48500)
 - [3D in Geospatial: NeRFs, Gaussian Splatting, and Spatial Computing](https://ckoziol.com/blog/2024/radiance_methods)
 - [Capture Guide](https://medium.com/@heyulei/capture-images-for-gaussian-splatting-81d081bbc826)
-- [Long-LRM: Long-sequence Large Reconstruction Model for Wide-coverage Gaussian Splats](https://arxiv.org/abs/2410.12781)
-- [Mesh Mamba: A Unified State Space Model for Saliency Prediction in Non-Textured and Textured Mes](https://arxiv.org/abs/2504.01466)
-- [Video Mamba Suite: State Space Model as a Versatile Alternative for Video Understanding](https://arxiv.org/abs/2403.09626) · [Code](https://github.com/opengvlab/video-mamba-suite)
-- [ST-MambaSync: The Confluence of Mamba Structure and Spatio-Temporal Transformers for Precipitous](https://arxiv.org/abs/2404.15899)
-- [SpoT-Mamba: Learning Long-Range Dependency on Spatio-Temporal Graphs with Selective State Spaces](https://arxiv.org/abs/2406.11244) · [Code](https://github.com/bdi-lab/SpoT-Mamba)
-- [VideoMambaPro: A Leap Forward for Mamba in Video Understanding](https://arxiv.org/abs/2406.19006)
-- [VFIMamba: Video Frame Interpolation with State Space Models](https://arxiv.org/abs/2407.02315) · [Code](https://github.com/MCG-NJU/VFIMamba)
-- [VideoMamba: Spatio-Temporal Selective State Space Model](https://arxiv.org/abs/2407.08476) · [Code](https://github.com/jinyjelly/videomamba)
-- [MambaVT: Spatio-Temporal Contextual Modeling for robust RGB-T Tracking](https://arxiv.org/abs/2408.07889)
-- [DemMamba: Alignment-free Raw Video Demoireing with Frequency-assisted Spatio-Temporal Mamba](https://arxiv.org/abs/2408.10679)
-- [Self-Supervised State Space Model for Real-Time Traffic Accident Prediction Using eKAN Networks](https://arxiv.org/abs/2409.05933) · [Code](http://github.com/KevinT618/SSL-eKamba)
-- [Graph-Mamba: Towards Long-Range Graph Sequence Modeling with Selective State Spaces](https://arxiv.org/abs/2402.00789) · [Code](https://github.com/bowang-lab/Graph-Mamba)
-- [Graph Mamba: Towards Learning on Graphs with State Space Models](https://arxiv.org/abs/2402.08678) · [Code](https://github.com/graphmamba/gmn)
-- [STG-Mamba: Spatial-Temporal Graph Learning via Selective State Space Model](https://arxiv.org/abs/2403.12418)
-- [HeteGraph-Mamba: Heterogeneous Graph Learning via Selective State Space Model](https://arxiv.org/abs/2405.13915)
-- [State Space Models on Temporal Graphs: A First-Principles Study](https://arxiv.org/abs/2406.00943)
-- [Learning Long Range Dependencies on Graphs via Random Walks](https://arxiv.org/abs/2406.03386) · [Code](https://github.com/BorgwardtLab/NeuralWalker)
-- [What Can We Learn from State Space Models for Machine Learning on Graphs?](https://arxiv.org/abs/2406.05815) · [Code](https://github.com/Graph-COM/GSSC)
-- [DyGMamba: Efficiently Modeling Long-Term Temporal Dependency on Continuous-Time Dynamic Graphs w](https://arxiv.org/abs/2408.04713)
-- [DyG-Mamba: Continuous State Space Modeling on Dynamic Graphs](https://arxiv.org/abs/2408.06966)
-- [Geometry Informed Tokenization of Molecules for Language Model Generation](https://arxiv.org/abs/2408.10120)
-- [Mamba Meets Financial Markets: A Graph-Mamba Approach for Stock Price Prediction](https://arxiv.org/abs/2410.03707) · [Code](http://github.com/Ali-Meh619/SAMBA)
-- [DG-Mamba: Robust and Efficient Dynamic Graph Structure Learning with Selective State Space Model](https://arxiv.org/abs/2412.08160)
-- [XYScanNet: An Interpretable State Space Model for Perceptual Image Deblurring](https://arxiv.org/abs/2412.10338)
-- [Mamba-Based Graph Convolutional Networks: Tackling Over-smoothing with Selective State Space](https://arxiv.org/abs/2501.15461)
-- [PointMamba: A Simple State Space Model for Point Cloud Analysis](https://arxiv.org/abs/2402.10739)
-- [Point Could Mamba: Point Cloud Learning via State Space Model](https://arxiv.org/abs/2403.00762) · [Code](https://github.com/zhang-tao-whu/pcm)
-- [3DMambaIPF: A State Space Model for Iterative Point Cloud Filtering via Differentiable Rendering](https://arxiv.org/abs/2404.05522)
-- [3DMambaComplete: Exploring Structured State Space Model for Point Cloud Completion](https://arxiv.org/abs/2404.07106)
-- [Mamba3D: Enhancing Local Features for 3D Point Cloud Analysis via State Space Model](https://arxiv.org/abs/2404.14966) · [Code](https://github.com/xhanxu/Mamba3D)
-- [MAMBA4D: Efficient Long-Sequence Point Cloud Video Understanding with Disentangled Spatial-Tempo](https://arxiv.org/abs/2405.14338)
-- [PoinTramba: A Hybrid Transformer-Mamba Framework for Point Cloud Analysis](https://arxiv.org/abs/2405.15463) · [Code](https://github.com/xiaoyao3302/PoinTramba)
-- [LCM: Locally Constrained Compact Point Cloud Model for Masked Point Modeling](https://arxiv.org/abs/2405.17149)
-- [PointABM:Integrating Bidirectional State Space Model with Multi-Head Self-Attention for Point Cl](https://arxiv.org/abs/2406.06069)
-- [Mamba24/8D: Enhancing Global Interaction in Point Clouds via State Space Model](https://arxiv.org/abs/2406.17442)
-- [Unleashing the Potential of Mamba: Boosting a LiDAR 3D Sparse Detector by Using Cross-Model Know](https://arxiv.org/abs/2409.11018)
-- [Spectral Informed Mamba for Robust Point Cloud Processing](https://arxiv.org/abs/2503.04953)
-- [TFDM: Time-Variant Frequency-Based Point Cloud Diffusion with Mamba](https://arxiv.org/abs/2503.13004)
-- [PillarMamba: Learning Local-Global Context for Roadside Point Cloud via Hybrid State Space Model](https://arxiv.org/abs/2505.05397)
-- [SRMamba: Mamba for Super-Resolution of LiDAR Point Clouds](https://arxiv.org/abs/2505.10601)
-- [Latent Mamba Operator for Partial Differential Equations](https://arxiv.org/abs/2505.19105)
-- [PointLAMA: Latent Attention meets Mamba for Efficient Point Cloud Pretraining](https://arxiv.org/abs/2507.17296)
-- [MambaStock: Selective state space model for stock prediction](https://arxiv.org/abs/2402.18959) · [Code](https://github.com/zshicode/MambaStock)
-- [TimeMachine: A Time Series is Worth 4 Mambas for Long-term Forecasting](https://arxiv.org/abs/2403.09898) · [Code](https://github.com/atik-ahamed/timemachine)
-- [Is Mamba Effective for Time Series Forecasting?](https://arxiv.org/abs/2403.11144) · [Code](https://github.com/wzhwzhwzh0921/S-D-Mamba)
-- [HARMamba: Efficient Wearable Sensor Human Activity Recognition Based on Bidirectional Selective ](https://arxiv.org/abs/2403.20183)
-- [Integrating Mamba and Transformer for Long-Short Range Time Series Forecasting](https://arxiv.org/abs/2404.14757) · [Code](https://github.com/XiongxiaoXu/Mambaformer-in-Time-Series)
-- [Bi-Mamba4TS: Bidirectional Mamba for Time Series Forecasting](https://arxiv.org/abs/2404.15772) · [Code](https://github.com/davidwynter/Bi-Mamba4TS)
-- [MAMCA -- Optimal on Accuracy and Efficiency for Automatic Modulation Classification with Extende](https://arxiv.org/abs/2405.11263) · [Code](https://github.com/ZhangYezhuo/MAMCA)
-- [MambaTS: Improved Selective State Space Models for Long-term Time Series Forecasting](https://arxiv.org/abs/2405.16440) · [Code](https://github.com/XiudingCai/MambaTS-pytorch)
-- [Efficient Time Series Processing for Transformers and State-Space Models through Token Merging](https://arxiv.org/abs/2405.17951)
-- [Joint Selective State Space Model and Detrending for Robust Time Series Anomaly Detection](https://arxiv.org/abs/2405.19823)
-- [MSSC-BiMamba: Multimodal Sleep Stage Classification and Early Diagnosis of Sleep Disorders with ](https://arxiv.org/abs/2405.20142)
-- [Chimera: Effectively Modeling Multivariate Time Series with 2-Dimensional State Space Models](https://arxiv.org/abs/2406.04320)
-- [TSCMamba: Mamba Meets Multi-View Learning for Time Series Classification](https://arxiv.org/abs/2406.04419)
-- [C-Mamba: Channel Correlation Enhanced State Space Models for Multivariate Time Series Forecastin](https://arxiv.org/abs/2406.05316)
-- [ECGMamba: Towards Efficient ECG Classification with BiSSM](https://arxiv.org/abs/2406.10098)
-- [Mamba Hawkes Process](https://arxiv.org/abs/2407.05302)
-- [MSegRNN:Enhanced SegRNN Model with Mamba for Long-Term Time Series Forecasting](https://arxiv.org/abs/2407.10768)
-- [EEG-SSM: Leveraging State-Space Model for Dementia Detection](https://arxiv.org/abs/2407.17801)
-- [RawBMamba: End-to-End Bidirectional State Space Model for Audio Deepfake Detection](https://arxiv.org/abs/2406.06086)
-- [Audio Mamba: Pretrained Audio State Space Model for Audio Tagging](https://arxiv.org/abs/2405.13636)
-- [Audio Mamba: Selective State Spaces for Self-Supervised Audio Representations](https://arxiv.org/abs/2406.02178)
-- [Audio Mamba: Bidirectional State Space Model for Audio Representation Learning](https://arxiv.org/abs/2406.03344)
-- [SSAMBA: Self-Supervised Audio Representation Learning with Mamba State Space Model](https://arxiv.org/abs/2405.11831)
-- [It’s Raw! Audio Generation with State-Space Models](https://arxiv.org/abs/2202.09729)
-- [Multichannel Long-Term Streaming Neural Speech Enhancement for Static and Moving Speakers](https://arxiv.org/abs/2403.07675)
-- [Dual-path Mamba: Short and Long-term Bidirectional Selective Structured State Space Models for S](https://arxiv.org/abs/2403.18257)
-- [SPMamba: State-Space Model is All You Need in Speech Separation](https://arxiv.org/abs/2404.02063)
-- [TRAMBA: A Hybrid Transformer and Mamba Architecture for Practical Audio and Bone Conduction Spee](https://arxiv.org/abs/2405.01242)
-- [An Investigation of Incorporating Mamba for Speech Enhancement](https://arxiv.org/abs/2405.06573)
-- [Mamba in Speech: Towards an Alternative to Self-Attention](https://arxiv.org/abs/2405.12609)
-- [Why Perturbing Symbolic Music is Necessary: Fitting the Distribution of Never-used Notes through](https://arxiv.org/abs/2408.01950)
-- [Exploring RWKV for Memory Efficient and Low Latency Streaming ASR](https://arxiv.org/abs/2309.14758)
+- [Long-LRM: Long-sequence Large Reconstruction Model for Wide-coverage Gaussian Splats](https://arxiv.org/pdf/2410.12781)
+- [Mesh Mamba: A Unified State Space Model for Saliency Prediction in Non-Textured and Textured Mes](https://arxiv.org/pdf/2504.01466)
+- [Video Mamba Suite: State Space Model as a Versatile Alternative for Video Understanding](https://arxiv.org/pdf/2403.09626) · [Code](https://github.com/opengvlab/video-mamba-suite)
+- [ST-MambaSync: The Confluence of Mamba Structure and Spatio-Temporal Transformers for Precipitous](https://arxiv.org/pdf/2404.15899)
+- [SpoT-Mamba: Learning Long-Range Dependency on Spatio-Temporal Graphs with Selective State Spaces](https://arxiv.org/pdf/2406.11244) · [Code](https://github.com/bdi-lab/SpoT-Mamba)
+- [VideoMambaPro: A Leap Forward for Mamba in Video Understanding](https://arxiv.org/pdf/2406.19006)
+- [VFIMamba: Video Frame Interpolation with State Space Models](https://arxiv.org/pdf/2407.02315) · [Code](https://github.com/MCG-NJU/VFIMamba)
+- [VideoMamba: Spatio-Temporal Selective State Space Model](https://arxiv.org/pdf/2407.08476) · [Code](https://github.com/jinyjelly/videomamba)
+- [MambaVT: Spatio-Temporal Contextual Modeling for robust RGB-T Tracking](https://arxiv.org/pdf/2408.07889)
+- [DemMamba: Alignment-free Raw Video Demoireing with Frequency-assisted Spatio-Temporal Mamba](https://arxiv.org/pdf/2408.10679)
+- [Self-Supervised State Space Model for Real-Time Traffic Accident Prediction Using eKAN Networks](https://arxiv.org/pdf/2409.05933) · [Code](http://github.com/KevinT618/SSL-eKamba)
+- [Graph-Mamba: Towards Long-Range Graph Sequence Modeling with Selective State Spaces](https://arxiv.org/pdf/2402.00789) · [Code](https://github.com/bowang-lab/Graph-Mamba)
+- [Graph Mamba: Towards Learning on Graphs with State Space Models](https://arxiv.org/pdf/2402.08678) · [Code](https://github.com/graphmamba/gmn)
+- [STG-Mamba: Spatial-Temporal Graph Learning via Selective State Space Model](https://arxiv.org/pdf/2403.12418)
+- [HeteGraph-Mamba: Heterogeneous Graph Learning via Selective State Space Model](https://arxiv.org/pdf/2405.13915)
+- [State Space Models on Temporal Graphs: A First-Principles Study](https://arxiv.org/pdf/2406.00943)
+- [Learning Long Range Dependencies on Graphs via Random Walks](https://arxiv.org/pdf/2406.03386) · [Code](https://github.com/BorgwardtLab/NeuralWalker)
+- [What Can We Learn from State Space Models for Machine Learning on Graphs?](https://arxiv.org/pdf/2406.05815) · [Code](https://github.com/Graph-COM/GSSC)
+- [DyGMamba: Efficiently Modeling Long-Term Temporal Dependency on Continuous-Time Dynamic Graphs w](https://arxiv.org/pdf/2408.04713)
+- [DyG-Mamba: Continuous State Space Modeling on Dynamic Graphs](https://arxiv.org/pdf/2408.06966)
+- [Geometry Informed Tokenization of Molecules for Language Model Generation](https://arxiv.org/pdf/2408.10120)
+- [Mamba Meets Financial Markets: A Graph-Mamba Approach for Stock Price Prediction](https://arxiv.org/pdf/2410.03707) · [Code](http://github.com/Ali-Meh619/SAMBA)
+- [DG-Mamba: Robust and Efficient Dynamic Graph Structure Learning with Selective State Space Model](https://arxiv.org/pdf/2412.08160)
+- [XYScanNet: An Interpretable State Space Model for Perceptual Image Deblurring](https://arxiv.org/pdf/2412.10338)
+- [Mamba-Based Graph Convolutional Networks: Tackling Over-smoothing with Selective State Space](https://arxiv.org/pdf/2501.15461)
+- [PointMamba: A Simple State Space Model for Point Cloud Analysis](https://arxiv.org/pdf/2402.10739)
+- [Point Could Mamba: Point Cloud Learning via State Space Model](https://arxiv.org/pdf/2403.00762) · [Code](https://github.com/zhang-tao-whu/pcm)
+- [3DMambaIPF: A State Space Model for Iterative Point Cloud Filtering via Differentiable Rendering](https://arxiv.org/pdf/2404.05522)
+- [3DMambaComplete: Exploring Structured State Space Model for Point Cloud Completion](https://arxiv.org/pdf/2404.07106)
+- [Mamba3D: Enhancing Local Features for 3D Point Cloud Analysis via State Space Model](https://arxiv.org/pdf/2404.14966) · [Code](https://github.com/xhanxu/Mamba3D)
+- [MAMBA4D: Efficient Long-Sequence Point Cloud Video Understanding with Disentangled Spatial-Tempo](https://arxiv.org/pdf/2405.14338)
+- [PoinTramba: A Hybrid Transformer-Mamba Framework for Point Cloud Analysis](https://arxiv.org/pdf/2405.15463) · [Code](https://github.com/xiaoyao3302/PoinTramba)
+- [LCM: Locally Constrained Compact Point Cloud Model for Masked Point Modeling](https://arxiv.org/pdf/2405.17149)
+- [PointABM:Integrating Bidirectional State Space Model with Multi-Head Self-Attention for Point Cl](https://arxiv.org/pdf/2406.06069)
+- [Mamba24/8D: Enhancing Global Interaction in Point Clouds via State Space Model](https://arxiv.org/pdf/2406.17442)
+- [Unleashing the Potential of Mamba: Boosting a LiDAR 3D Sparse Detector by Using Cross-Model Know](https://arxiv.org/pdf/2409.11018)
+- [Spectral Informed Mamba for Robust Point Cloud Processing](https://arxiv.org/pdf/2503.04953)
+- [TFDM: Time-Variant Frequency-Based Point Cloud Diffusion with Mamba](https://arxiv.org/pdf/2503.13004)
+- [PillarMamba: Learning Local-Global Context for Roadside Point Cloud via Hybrid State Space Model](https://arxiv.org/pdf/2505.05397)
+- [SRMamba: Mamba for Super-Resolution of LiDAR Point Clouds](https://arxiv.org/pdf/2505.10601)
+- [Latent Mamba Operator for Partial Differential Equations](https://arxiv.org/pdf/2505.19105)
+- [PointLAMA: Latent Attention meets Mamba for Efficient Point Cloud Pretraining](https://arxiv.org/pdf/2507.17296)
+- [MambaStock: Selective state space model for stock prediction](https://arxiv.org/pdf/2402.18959) · [Code](https://github.com/zshicode/MambaStock)
+- [TimeMachine: A Time Series is Worth 4 Mambas for Long-term Forecasting](https://arxiv.org/pdf/2403.09898) · [Code](https://github.com/atik-ahamed/timemachine)
+- [Is Mamba Effective for Time Series Forecasting?](https://arxiv.org/pdf/2403.11144) · [Code](https://github.com/wzhwzhwzh0921/S-D-Mamba)
+- [HARMamba: Efficient Wearable Sensor Human Activity Recognition Based on Bidirectional Selective ](https://arxiv.org/pdf/2403.20183)
+- [Integrating Mamba and Transformer for Long-Short Range Time Series Forecasting](https://arxiv.org/pdf/2404.14757) · [Code](https://github.com/XiongxiaoXu/Mambaformer-in-Time-Series)
+- [Bi-Mamba4TS: Bidirectional Mamba for Time Series Forecasting](https://arxiv.org/pdf/2404.15772) · [Code](https://github.com/davidwynter/Bi-Mamba4TS)
+- [MAMCA -- Optimal on Accuracy and Efficiency for Automatic Modulation Classification with Extende](https://arxiv.org/pdf/2405.11263) · [Code](https://github.com/ZhangYezhuo/MAMCA)
+- [MambaTS: Improved Selective State Space Models for Long-term Time Series Forecasting](https://arxiv.org/pdf/2405.16440) · [Code](https://github.com/XiudingCai/MambaTS-pytorch)
+- [Efficient Time Series Processing for Transformers and State-Space Models through Token Merging](https://arxiv.org/pdf/2405.17951)
+- [Joint Selective State Space Model and Detrending for Robust Time Series Anomaly Detection](https://arxiv.org/pdf/2405.19823)
+- [MSSC-BiMamba: Multimodal Sleep Stage Classification and Early Diagnosis of Sleep Disorders with ](https://arxiv.org/pdf/2405.20142)
+- [Chimera: Effectively Modeling Multivariate Time Series with 2-Dimensional State Space Models](https://arxiv.org/pdf/2406.04320)
+- [TSCMamba: Mamba Meets Multi-View Learning for Time Series Classification](https://arxiv.org/pdf/2406.04419)
+- [C-Mamba: Channel Correlation Enhanced State Space Models for Multivariate Time Series Forecastin](https://arxiv.org/pdf/2406.05316)
+- [ECGMamba: Towards Efficient ECG Classification with BiSSM](https://arxiv.org/pdf/2406.10098)
+- [Mamba Hawkes Process](https://arxiv.org/pdf/2407.05302)
+- [MSegRNN:Enhanced SegRNN Model with Mamba for Long-Term Time Series Forecasting](https://arxiv.org/pdf/2407.10768)
+- [EEG-SSM: Leveraging State-Space Model for Dementia Detection](https://arxiv.org/pdf/2407.17801)
+- [RawBMamba: End-to-End Bidirectional State Space Model for Audio Deepfake Detection](https://arxiv.org/pdf/2406.06086)
+- [Audio Mamba: Pretrained Audio State Space Model for Audio Tagging](https://arxiv.org/pdf/2405.13636)
+- [Audio Mamba: Selective State Spaces for Self-Supervised Audio Representations](https://arxiv.org/pdf/2406.02178)
+- [Audio Mamba: Bidirectional State Space Model for Audio Representation Learning](https://arxiv.org/pdf/2406.03344)
+- [SSAMBA: Self-Supervised Audio Representation Learning with Mamba State Space Model](https://arxiv.org/pdf/2405.11831)
+- [It’s Raw! Audio Generation with State-Space Models](https://arxiv.org/pdf/2202.09729)
+- [Multichannel Long-Term Streaming Neural Speech Enhancement for Static and Moving Speakers](https://arxiv.org/pdf/2403.07675)
+- [Dual-path Mamba: Short and Long-term Bidirectional Selective Structured State Space Models for S](https://arxiv.org/pdf/2403.18257)
+- [SPMamba: State-Space Model is All You Need in Speech Separation](https://arxiv.org/pdf/2404.02063)
+- [TRAMBA: A Hybrid Transformer and Mamba Architecture for Practical Audio and Bone Conduction Spee](https://arxiv.org/pdf/2405.01242)
+- [An Investigation of Incorporating Mamba for Speech Enhancement](https://arxiv.org/pdf/2405.06573)
+- [Mamba in Speech: Towards an Alternative to Self-Attention](https://arxiv.org/pdf/2405.12609)
+- [Why Perturbing Symbolic Music is Necessary: Fitting the Distribution of Never-used Notes through](https://arxiv.org/pdf/2408.01950)
+- [Exploring RWKV for Memory Efficient and Low Latency Streaming ASR](https://arxiv.org/pdf/2309.14758)
 
 </details>
 
@@ -2493,8 +2493,8 @@ CNN、GAN、RNN、GNN，以及让训练真正收敛的优化与调参经验。
 ### 从这里开始
 
 1. [Hugging Face LLM 课程](https://huggingface.co/learn/llm-course/zh-CN/chapter1/1)：中文，从分词、微调到部署，边学边跑。
-2. [Happy-LLM](https://github.com/datawhalechina/happy-llm)：Datawhale 的开源教程，从原理到亲手搭一个小模型。
-3. [A practical guide to building agents](https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf)（PDF）：OpenAI 写给第一次做智能体的团队。
+2. [Happy-LLM](library/happy-llm.pdf)：Datawhale 的开源教程，从原理到亲手搭一个小模型。
+3. [A practical guide to building agents](library/openai-practical-guide-to-building-agents.pdf)（PDF）：OpenAI 写给第一次做智能体的团队。
 
 ### 书架
 
@@ -2503,9 +2503,9 @@ CNN、GAN、RNN、GNN，以及让训练真正收敛的优化与调参经验。
 <p align="center">
 <a href="library/foundations-of-llms.pdf"><img src="assets/readme/books/5-1-1.webp" width="25%" align="top" alt="Foundations of Large Language Models" title="Foundations of Large Language Models"></a><a href="https://web.stanford.edu/class/cs224n/"><img src="assets/readme/books/5-1-2.webp" width="25%" align="top" alt="CS224N: NLP with Deep Learning" title="CS224N: NLP with Deep Learning"></a><a href="https://github.com/FudanNLP/nlp-beginner"><img src="assets/readme/books/5-1-3.webp" width="25%" align="top" alt="NLP-Beginner" title="NLP-Beginner"></a><a href="library/chain-of-thought-2022.pdf"><img src="assets/readme/books/5-1-4.webp" width="25%" align="top" alt="Chain-of-Thought Prompting" title="Chain-of-Thought Prompting"></a>
 <a href="library/react-2022.pdf"><img src="assets/readme/books/5-2-1.webp" width="25%" align="top" alt="ReAct" title="ReAct"></a><a href="library/dpo-2023.pdf"><img src="assets/readme/books/5-2-2.webp" width="25%" align="top" alt="Direct Preference Optimization" title="Direct Preference Optimization"></a><a href="library/swe-bench-2023.pdf"><img src="assets/readme/books/5-2-3.webp" width="25%" align="top" alt="SWE-bench" title="SWE-bench"></a><a href="library/glm-5-2026.pdf"><img src="assets/readme/books/5-2-4.webp" width="25%" align="top" alt="GLM-5: from Vibe Coding to Agentic Engineering" title="GLM-5: from Vibe Coding to Agentic Engineering"></a>
-<a href="https://web.stanford.edu/~jurafsky/slp3/"><img src="assets/readme/books/5-3-1.webp" width="25%" align="top" alt="Speech and Language Processing (3e 草稿)" title="Speech and Language Processing (3e 草稿)"></a><a href="https://llmbook-zh.github.io/"><img src="assets/readme/books/5-3-2.webp" width="25%" align="top" alt="大语言模型" title="大语言模型"></a><a href="https://intro-llm.github.io/"><img src="assets/readme/books/5-3-3.webp" width="25%" align="top" alt="大规模语言模型：从理论到实践" title="大规模语言模型：从理论到实践"></a><a href="https://github.com/rasbt/LLMs-from-scratch"><img src="assets/readme/books/5-3-4.webp" width="25%" align="top" alt="LLMs from Scratch" title="LLMs from Scratch"></a>
-<a href="https://cs336.stanford.edu/"><img src="assets/readme/books/5-4-1.webp" width="25%" align="top" alt="CS336: Language Modeling from Scratch" title="CS336: Language Modeling from Scratch"></a><a href="https://github.com/datawhalechina/happy-llm"><img src="assets/readme/books/5-4-2.webp" width="25%" align="top" alt="Happy-LLM" title="Happy-LLM"></a><a href="https://huggingface.co/learn/llm-course/zh-CN/chapter1/1"><img src="assets/readme/books/5-4-3.webp" width="25%" align="top" alt="Hugging Face LLM 课程" title="Hugging Face LLM 课程"></a><a href="https://arxiv.org/abs/2106.09685"><img src="assets/readme/books/5-4-4.webp" width="25%" align="top" alt="LoRA" title="LoRA"></a>
-<a href="https://arxiv.org/abs/2005.11401"><img src="assets/readme/books/5-5-1.webp" width="25%" align="top" alt="Retrieval-Augmented Generation" title="Retrieval-Augmented Generation"></a><a href="https://arxiv.org/abs/2501.12948"><img src="assets/readme/books/5-5-2.webp" width="25%" align="top" alt="DeepSeek-R1" title="DeepSeek-R1"></a><a href="https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf"><img src="assets/readme/books/5-5-3.webp" width="25%" align="top" alt="A practical guide to building agents" title="A practical guide to building agents"></a><a href="https://github.com/datawhalechina/hello-agents"><img src="assets/readme/books/5-5-4.webp" width="25%" align="top" alt="Hello-Agents" title="Hello-Agents"></a>
+<a href="https://web.stanford.edu/~jurafsky/slp3/"><img src="assets/readme/books/5-3-1.webp" width="25%" align="top" alt="Speech and Language Processing (3e 草稿)" title="Speech and Language Processing (3e 草稿)"></a><a href="library/llmbook-zh.pdf"><img src="assets/readme/books/5-3-2.webp" width="25%" align="top" alt="大语言模型" title="大语言模型"></a><a href="https://intro-llm.github.io/"><img src="assets/readme/books/5-3-3.webp" width="25%" align="top" alt="大规模语言模型：从理论到实践" title="大规模语言模型：从理论到实践"></a><a href="https://github.com/rasbt/LLMs-from-scratch"><img src="assets/readme/books/5-3-4.webp" width="25%" align="top" alt="LLMs from Scratch" title="LLMs from Scratch"></a>
+<a href="https://cs336.stanford.edu/"><img src="assets/readme/books/5-4-1.webp" width="25%" align="top" alt="CS336: Language Modeling from Scratch" title="CS336: Language Modeling from Scratch"></a><a href="library/happy-llm.pdf"><img src="assets/readme/books/5-4-2.webp" width="25%" align="top" alt="Happy-LLM" title="Happy-LLM"></a><a href="https://huggingface.co/learn/llm-course/zh-CN/chapter1/1"><img src="assets/readme/books/5-4-3.webp" width="25%" align="top" alt="Hugging Face LLM 课程" title="Hugging Face LLM 课程"></a><a href="library/lora.pdf"><img src="assets/readme/books/5-4-4.webp" width="25%" align="top" alt="LoRA" title="LoRA"></a>
+<a href="library/rag.pdf"><img src="assets/readme/books/5-5-1.webp" width="25%" align="top" alt="Retrieval-Augmented Generation" title="Retrieval-Augmented Generation"></a><a href="library/deepseek-r1.pdf"><img src="assets/readme/books/5-5-2.webp" width="25%" align="top" alt="DeepSeek-R1" title="DeepSeek-R1"></a><a href="library/openai-practical-guide-to-building-agents.pdf"><img src="assets/readme/books/5-5-3.webp" width="25%" align="top" alt="A practical guide to building agents" title="A practical guide to building agents"></a><a href="https://github.com/datawhalechina/hello-agents/releases/download/V1.0.3/Hello-Agents-V1.0.3-20260717.pdf"><img src="assets/readme/books/5-5-4.webp" width="25%" align="top" alt="Hello-Agents" title="Hello-Agents"></a>
 </p>
 
 ### 教材与课程
@@ -2514,29 +2514,29 @@ CNN、GAN、RNN、GNN，以及让训练真正收敛的优化与调参经验。
 | --- | --- | --- |
 | [Speech and Language Processing (3e 草稿)](https://web.stanford.edu/~jurafsky/slp3/) | Jurafsky & Martin | NLP 标准教材，持续更新，含对话系统章节 |
 | [Foundations of Large Language Models](https://arxiv.org/abs/2501.09223) | 肖桐、朱靖波 | 系统读一本讲预训练、提示与对齐的书（[本仓库 PDF](library/foundations-of-llms.pdf)） |
-| [大语言模型](https://llmbook-zh.github.io/) | 赵鑫等，中国人民大学 | 中文教材，官网提供 PDF |
+| [大语言模型](library/llmbook-zh.pdf) | 赵鑫等，中国人民大学 | 中文教材，官网提供 PDF |
 | [大规模语言模型：从理论到实践](https://intro-llm.github.io/) | 张奇等，复旦大学 | 偏训练与工程实现的中文教材 |
 | [CS336: Language Modeling from Scratch](https://cs336.stanford.edu/) | 斯坦福大学 | 想从零写出并训练一个语言模型 |
 | [LLMs from Scratch](https://github.com/rasbt/LLMs-from-scratch) | Sebastian Raschka | 用 PyTorch 逐步实现类 GPT 模型 |
 | [开源大模型食用指南](https://github.com/datawhalechina/self-llm) | Datawhale | 在自己的机器上部署和微调开源模型 |
-| [A Survey of Large Language Models](https://arxiv.org/abs/2303.18223) | 赵鑫等 | 需要一份全景综述 |
+| [A Survey of Large Language Models](library/llm-survey.pdf) | 赵鑫等 | 需要一份全景综述 |
 
 ### 奠基论文
 
 | 论文 | 年份 | 带来了什么 |
 | --- | :---: | --- |
-| [Attention Is All You Need](https://arxiv.org/abs/1706.03762) | 2017 | Transformer |
-| [BERT](https://arxiv.org/abs/1810.04805) | 2018 | 预训练加微调的范式 |
-| [Scaling Laws for Neural Language Models](https://arxiv.org/abs/2001.08361) | 2020 | 规模、数据与算力如何决定损失 |
-| [Language Models are Few-Shot Learners (GPT-3)](https://arxiv.org/abs/2005.14165) | 2020 | 上下文学习 |
-| [Retrieval-Augmented Generation](https://arxiv.org/abs/2005.11401) | 2020 | 让模型先检索再回答；另见 [RAG 综述](https://arxiv.org/abs/2312.10997) |
-| [CLIP](https://arxiv.org/abs/2103.00020) | 2021 | 用文字监督学习图像表示 |
-| [LoRA](https://arxiv.org/abs/2106.09685) | 2021 | 低成本微调 |
+| [Attention Is All You Need](library/attention-is-all-you-need.pdf) | 2017 | Transformer |
+| [BERT](library/bert.pdf) | 2018 | 预训练加微调的范式 |
+| [Scaling Laws for Neural Language Models](library/scaling-laws.pdf) | 2020 | 规模、数据与算力如何决定损失 |
+| [Language Models are Few-Shot Learners (GPT-3)](library/gpt-3.pdf) | 2020 | 上下文学习 |
+| [Retrieval-Augmented Generation](library/rag.pdf) | 2020 | 让模型先检索再回答；另见 [RAG 综述](library/rag-survey.pdf) |
+| [CLIP](https://arxiv.org/pdf/2103.00020) | 2021 | 用文字监督学习图像表示 |
+| [LoRA](library/lora.pdf) | 2021 | 低成本微调 |
 | [Chain-of-Thought Prompting](https://arxiv.org/abs/2201.11903) | 2022 | 让模型写出推理步骤（[PDF](library/chain-of-thought-2022.pdf)） |
-| [InstructGPT](https://arxiv.org/abs/2203.02155) | 2022 | 用人类反馈对齐模型，ChatGPT 的前身 |
-| [Training Compute-Optimal LLMs (Chinchilla)](https://arxiv.org/abs/2203.15556) | 2022 | 重新平衡参数量与数据量 |
-| [FlashAttention](https://arxiv.org/abs/2205.14135) | 2022 | 更快、更省显存的精确注意力 |
-| [Constitutional AI](https://arxiv.org/abs/2212.08073) | 2022 | 用成文原则和 AI 反馈做对齐 |
+| [InstructGPT](library/instructgpt.pdf) | 2022 | 用人类反馈对齐模型，ChatGPT 的前身 |
+| [Training Compute-Optimal LLMs (Chinchilla)](library/chinchilla.pdf) | 2022 | 重新平衡参数量与数据量 |
+| [FlashAttention](library/flashattention.pdf) | 2022 | 更快、更省显存的精确注意力 |
+| [Constitutional AI](library/constitutional-ai.pdf) | 2022 | 用成文原则和 AI 反馈做对齐 |
 | [Direct Preference Optimization](https://arxiv.org/abs/2305.18290) | 2023 | 不训练奖励模型的偏好对齐（[PDF](library/dpo-2023.pdf)） |
 | [vLLM / PagedAttention](https://arxiv.org/abs/2309.06180) | 2023 | 高吞吐的推理服务（[PDF](library/vllm-pagedattention-2023.pdf)） |
 
@@ -2546,30 +2546,30 @@ CNN、GAN、RNN、GNN，以及让训练真正收敛的优化与调参经验。
 
 | 报告 | 机构 | 时间 |
 | --- | --- | :---: |
-| [GPT-4 Technical Report](https://arxiv.org/abs/2303.08774) | OpenAI | 2023-03 |
-| [The Llama 3 Herd of Models](https://arxiv.org/abs/2407.21783) | Meta | 2024-07 |
-| [DeepSeek-V3 Technical Report](https://arxiv.org/abs/2412.19437) | DeepSeek | 2024-12 |
-| [DeepSeek-R1](https://arxiv.org/abs/2501.12948) | DeepSeek | 2025-01 |
-| [Qwen3 Technical Report](https://arxiv.org/abs/2505.09388) | 阿里巴巴 | 2025-05 |
-| [Gemini 2.5](https://arxiv.org/abs/2507.06261) | Google | 2025-07 |
-| [Kimi K2: Open Agentic Intelligence](https://arxiv.org/abs/2507.20534) | 月之暗面 | 2025-07 |
-| [gpt-oss-120b & gpt-oss-20b Model Card](https://arxiv.org/abs/2508.10925) | OpenAI | 2025-08 |
-| [Kimi K2.5: Visual Agentic Intelligence](https://arxiv.org/abs/2602.02276) | 月之暗面 | 2026-02 |
+| [GPT-4 Technical Report](library/gpt-4-technical-report.pdf) | OpenAI | 2023-03 |
+| [The Llama 3 Herd of Models](library/llama-3.pdf) | Meta | 2024-07 |
+| [DeepSeek-V3 Technical Report](library/deepseek-v3.pdf) | DeepSeek | 2024-12 |
+| [DeepSeek-R1](library/deepseek-r1.pdf) | DeepSeek | 2025-01 |
+| [Qwen3 Technical Report](library/qwen3.pdf) | 阿里巴巴 | 2025-05 |
+| [Gemini 2.5](https://arxiv.org/pdf/2507.06261) | Google | 2025-07 |
+| [Kimi K2: Open Agentic Intelligence](https://arxiv.org/pdf/2507.20534) | 月之暗面 | 2025-07 |
+| [gpt-oss-120b & gpt-oss-20b Model Card](https://arxiv.org/pdf/2508.10925) | OpenAI | 2025-08 |
+| [Kimi K2.5: Visual Agentic Intelligence](https://arxiv.org/pdf/2602.02276) | 月之暗面 | 2026-02 |
 | [GLM-5: from Vibe Coding to Agentic Engineering](https://arxiv.org/abs/2602.15763)（[PDF](library/glm-5-2026.pdf)） | 智谱 | 2026-02 |
-| [DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence](https://arxiv.org/abs/2606.19348) | DeepSeek | 2026 |
+| [DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence](library/deepseek-v4.pdf) | DeepSeek | 2026 |
 | [GPT-5.6 System Card](https://deploymentsafety.openai.com/gpt-5-6) | OpenAI | 2026 |
-| [Kimi K3: Open Frontier Intelligence](https://arxiv.org/abs/2607.24653) | 月之暗面 | 2026-07 |
+| [Kimi K3: Open Frontier Intelligence](library/kimi-k3.pdf) | 月之暗面 | 2026-07 |
 | [GPT-6.3 Astra System Card](https://deploymentsafety.openai.com/gpt-6-3-astra) | OpenAI | 2026 |
 | [LLaMA](https://arxiv.org/abs/2302.13971)（[PDF](library/llama-2023.pdf)） | Meta | 2023-02 |
-| [Qwen Technical Report](https://arxiv.org/abs/2309.16609) | 阿里巴巴 | 2023-09 |
-| [Gemini 1.5](https://arxiv.org/abs/2403.05530) | Google | 2024-03 |
+| [Qwen Technical Report](https://arxiv.org/pdf/2309.16609) | 阿里巴巴 | 2023-09 |
+| [Gemini 1.5](https://arxiv.org/pdf/2403.05530) | Google | 2024-03 |
 | [Phi-3 Technical Report](https://arxiv.org/abs/2404.14219)（[PDF](library/phi-3-2024.pdf)） | Microsoft | 2024-04 |
-| [DeepSeek-V2](https://arxiv.org/abs/2405.04434) | DeepSeek | 2024-05 |
+| [DeepSeek-V2](library/deepseek-v2.pdf) | DeepSeek | 2024-05 |
 | [Tulu 3](https://arxiv.org/abs/2411.15124)（[PDF](library/tulu3-2024.pdf)） | AI2 | 2024-11 |
 | [Phi-4 Technical Report](https://arxiv.org/abs/2412.08905)（[PDF](library/phi-4-2024.pdf)） | Microsoft | 2024-12 |
 | [2 OLMo 2 Furious](https://arxiv.org/abs/2501.00656)（[PDF](library/olmo-2-2025.pdf)） | AI2 | 2025-01 |
-| [Gemma 3 Technical Report](https://arxiv.org/abs/2503.19786) | Google | 2025-03 |
-| [Qwen2.5-VL](https://arxiv.org/abs/2502.13923) | 阿里巴巴 | 2025-02 |
+| [Gemma 3 Technical Report](library/gemma3.pdf) | Google | 2025-03 |
+| [Qwen2.5-VL](https://arxiv.org/pdf/2502.13923) | 阿里巴巴 | 2025-02 |
 
 更多 OpenAI 系统卡见 [Deployment Safety Hub](https://deploymentsafety.openai.com/)。
 
@@ -2577,10 +2577,10 @@ CNN、GAN、RNN、GNN，以及让训练真正收敛的优化与调参经验。
 
 | 文档 | 机构 | 讲什么 |
 | --- | --- | --- |
-| [A practical guide to building agents](https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf)（PDF） | OpenAI | 何时该用智能体，如何设计工具、编排与护栏 |
-| [Identifying and scaling AI use cases](https://cdn.openai.com/business-guides-and-resources/identifying-and-scaling-ai-use-cases.pdf)（PDF） | OpenAI | 怎样在组织里找到值得做的 AI 场景 |
-| [AI in the Enterprise](https://cdn.openai.com/business-guides-and-resources/ai-in-the-enterprise.pdf)（PDF） | OpenAI | 企业落地案例与经验 |
-| [A business leader's guide to working with agents](https://cdn.openai.com/business-guides-and-resources/a-business-leaders-guide-to-working-with-agents.pdf)（PDF） | OpenAI | 写给管理者的智能体入门 |
+| [A practical guide to building agents](library/openai-practical-guide-to-building-agents.pdf)（PDF） | OpenAI | 何时该用智能体，如何设计工具、编排与护栏 |
+| [Identifying and scaling AI use cases](library/openai-identifying-and-scaling-ai-use-cases.pdf)（PDF） | OpenAI | 怎样在组织里找到值得做的 AI 场景 |
+| [AI in the Enterprise](library/openai-ai-in-the-enterprise.pdf)（PDF） | OpenAI | 企业落地案例与经验 |
+| [A business leader's guide to working with agents](library/openai-leaders-guide-to-agents.pdf)（PDF） | OpenAI | 写给管理者的智能体入门 |
 | [Model Spec](https://model-spec.openai.com/) | OpenAI | 模型应当如何表现的公开规范 |
 | [OpenAI Cookbook](https://developers.openai.com/cookbook) | OpenAI | 可直接运行的示例 |
 | [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents) | Anthropic | 从简单工作流到智能体的常用模式 |
@@ -2595,7 +2595,7 @@ CNN、GAN、RNN、GNN，以及让训练真正收敛的优化与调参经验。
 | 资源 | 作者 | 适合什么时候读 |
 | --- | --- | --- |
 | [ReAct](https://arxiv.org/abs/2210.03629) | Yao 等 | 推理与行动交替，大多数智能体的原型（[PDF](library/react-2022.pdf)） |
-| [Toolformer](https://arxiv.org/abs/2302.04761) | Meta | 模型怎样学会调用工具 |
+| [Toolformer](library/toolformer.pdf) | Meta | 模型怎样学会调用工具 |
 | [SWE-bench](https://arxiv.org/abs/2310.06770) | Jimenez 等 | 用真实 GitHub 问题评测编程能力（[PDF](library/swe-bench-2023.pdf)） |
 | [Model Context Protocol](https://modelcontextprotocol.io/) | 开放标准 | 把工具和数据接入模型 |
 | [Hello-Agents](https://github.com/datawhalechina/hello-agents) | Datawhale | 中文，从零构建智能体 |
@@ -2608,12 +2608,12 @@ CNN、GAN、RNN、GNN，以及让训练真正收敛的优化与调参经验。
 
 | 资源 | 年份 | 适合什么时候读 |
 | --- | :---: | --- |
-| [Neural Approaches to Conversational AI](https://arxiv.org/abs/1809.08267) | 2018 | 先弄清问答、任务型与闲聊三类对话系统 |
-| [Recipes for Building an Open-Domain Chatbot](https://arxiv.org/abs/2004.13637) | 2020 | 开放域聊天需要哪些能力 |
-| [LaMDA](https://arxiv.org/abs/2201.08239) | 2022 | 对话模型的质量、安全与事实性 |
-| [MT-Bench 与 Chatbot Arena](https://arxiv.org/abs/2306.05685) | 2023 | 用模型和人来评判对话质量 |
-| [τ-bench](https://arxiv.org/abs/2406.12045) | 2024 | 评测会调用工具、要遵守规则的客服智能体 |
-| [Moshi](https://arxiv.org/abs/2410.00037) | 2024 | 实时、全双工的语音对话 |
+| [Neural Approaches to Conversational AI](https://arxiv.org/pdf/1809.08267) | 2018 | 先弄清问答、任务型与闲聊三类对话系统 |
+| [Recipes for Building an Open-Domain Chatbot](https://arxiv.org/pdf/2004.13637) | 2020 | 开放域聊天需要哪些能力 |
+| [LaMDA](https://arxiv.org/pdf/2201.08239) | 2022 | 对话模型的质量、安全与事实性 |
+| [MT-Bench 与 Chatbot Arena](https://arxiv.org/pdf/2306.05685) | 2023 | 用模型和人来评判对话质量 |
+| [τ-bench](library/tau-bench.pdf) | 2024 | 评测会调用工具、要遵守规则的客服智能体 |
+| [Moshi](https://arxiv.org/pdf/2410.00037) | 2024 | 实时、全双工的语音对话 |
 
 ### 安全与治理
 
@@ -2643,17 +2643,17 @@ CNN、GAN、RNN、GNN，以及让训练真正收敛的优化与调参经验。
 - [nanoGPT (Karpathy)](https://github.com/karpathy/nanoGPT)：最简洁的 GPT 训练与微调实现
 - [llm-course (mlabonne)](https://github.com/mlabonne/llm-course)：高星 LLM 完整路线图与 Colab 实践
 - [Awesome-LLM (Hannibal046)](https://github.com/Hannibal046/Awesome-LLM)：大模型论文、工具与开源模型总览
-- [Llama 3.1](https://arxiv.org/abs/2307.09288)
+- [Llama 3.1](https://arxiv.org/pdf/2307.09288)
 - [FineWeb](https://huggingface.co/spaces/HuggingFaceFW/blogpost-fineweb-v1)
 - [RedPajama v2](https://www.together.ai/blog/redpajama-data-v2)
 - [nanotron](https://github.com/huggingface/nanotron)
 - [SmolLM2](https://github.com/huggingface/smollm)
 - [Parallel training](https://www.andrew.cmu.edu/course/11-667/lectures/W10L2%20Scaling%20Up%20Parallel%20Training.pdf)
-- [Distributed training](https://arxiv.org/abs/2407.20018)
+- [Distributed training](https://arxiv.org/pdf/2407.20018)
 - [OLMo 2](https://allenai.org/olmo)
 - [LLM360](https://www.llm360.ai)
 - [💾 LLM Datasets](https://github.com/mlabonne/llm-datasets)
-- [Auto-Evol](https://arxiv.org/abs/2406.00770)
+- [Auto-Evol](https://arxiv.org/pdf/2406.00770)
 - [Synthetic Data Generator](https://huggingface.co/spaces/argilla/synthetic-data-generator)
 - [NeMo-Curator](https://github.com/NVIDIA/NeMo-Curator)
 - [Distilabel](https://distilabel.argilla.io/dev/sections/pipeline_samples)
@@ -2681,11 +2681,11 @@ CNN、GAN、RNN、GNN，以及让训练真正收敛的优化与调参经验。
 <summary><b>微调、偏好对齐与强化学习后训练（SFT / LoRA / RLHF / DPO）</b>（46 个链接）</summary>
 
 - [DoRA (arXiv:2402.09353)](https://arxiv.org/abs/2402.09353)：权重分解低秩自适应微调（[PDF](library/dora-2024.pdf)）
-- [GaLore (arXiv:2403.03507)](https://arxiv.org/abs/2403.03507)：梯度低秩投影大幅省显存
-- [NEFTune (arXiv:2310.05914)](https://arxiv.org/abs/2310.05914)：嵌入加噪提升指令微调质量
-- [KTO (arXiv:2402.01306)](https://arxiv.org/abs/2402.01306)：无需成对数据的前景理论对齐
-- [ORPO (arXiv:2403.07691)](https://arxiv.org/abs/2403.07691)：无参考模型的单阶段偏好优化
-- [SimPO (arXiv:2405.14831)](https://arxiv.org/abs/2405.14831)：平均对数概率无参考偏好对齐
+- [GaLore (arXiv:2403.03507)](https://arxiv.org/pdf/2403.03507)：梯度低秩投影大幅省显存
+- [NEFTune (arXiv:2310.05914)](https://arxiv.org/pdf/2310.05914)：嵌入加噪提升指令微调质量
+- [KTO (arXiv:2402.01306)](library/kto.pdf)：无需成对数据的前景理论对齐
+- [ORPO (arXiv:2403.07691)](library/orpo.pdf)：无参考模型的单阶段偏好优化
+- [SimPO (arXiv:2405.14831)](library/simpo.pdf)：平均对数概率无参考偏好对齐
 - [LLaMA-Factory](https://github.com/hiyouga/LLaMA-Factory)：一站式开源大模型微调与对齐平台
 - [Unsloth](https://github.com/unslothai/unsloth)：极速低显存单卡微调与 GRPO 训练
 - [Axolotl](https://github.com/axolotl-ai-cloud/axolotl)：配置驱动的 LLM 后训练框架
@@ -2709,8 +2709,8 @@ CNN、GAN、RNN、GNN，以及让训练真正收敛的优化与调参经验。
 - [Axolotl - Documentation](https://axolotl-ai-cloud.github.io/axolotl)
 - [Mastering LLMs](https://parlance-labs.com/education)
 - [LoRA insights](https://lightning.ai/pages/community/lora-insights)
-- [GRPO](https://arxiv.org/abs/2402.03300)
-- [PPO](https://arxiv.org/abs/1707.06347)
+- [GRPO](library/deepseekmath-grpo.pdf)
+- [PPO](https://arxiv.org/pdf/1707.06347)
 - [Illustrating RLHF](https://huggingface.co/blog/rlhf)
 - [LLM Training: RLHF and Its Alternatives](https://magazine.sebastianraschka.com/p/llm-training-rlhf-and-its-alternatives)
 - [Preference Tuning LLMs](https://huggingface.co/blog/pref-tuning)
@@ -2718,9 +2718,9 @@ CNN、GAN、RNN、GNN，以及让训练真正收敛的优化与调参经验。
 - [Fine-tune with GRPO](https://huggingface.co/learn/llm-course/en/chapter12/5)
 - [DPO Wandb logs](https://wandb.ai/alexander-vishnevskiy/dpo/reports/TRL-Original-DPO--Vmlldzo1NjI4MTc4)
 - [llama.cpp](https://github.com/ggerganov/llama.cpp)
-- [GPTQ](https://arxiv.org/abs/2210.17323)
+- [GPTQ](library/gptq.pdf)
 - [EXL2](https://github.com/turboderp/exllamav2)
-- [AWQ](https://arxiv.org/abs/2306.00978)
+- [AWQ](library/awq.pdf)
 - [4-bit LLM Quantization with GPTQ](https://mlabonne.github.io/blog/posts/4_bit_Quantization_with_GPTQ.html)
 - [Understanding Activation-Aware Weight Quantization](https://medium.com/friendliai/understanding-activation-aware-weight-quantization-awq-boosting-inference-serving-efficiency-in-10bb0faf63a8)
 - [SmoothQuant on Llama 2 7B](https://github.com/mit-han-lab/smoothquant/blob/main/examples/smoothquant_llama_demo.ipynb)
@@ -2731,10 +2731,10 @@ CNN、GAN、RNN、GNN，以及让训练真正收敛的优化与调参经验。
 <details>
 <summary><b>推理大模型与测试时计算扩展（Reasoning / CoT / RLVR）</b>（4 个链接）</summary>
 
-- [s1: Simple test-time scaling (arXiv:2501.19393)](https://arxiv.org/abs/2501.19393)：极简预算强制测试时扩展推理
-- [Self-Rewarding Language Models (arXiv:2401.10020)](https://arxiv.org/abs/2401.10020)：模型自我迭代生成偏好数据
+- [s1: Simple test-time scaling (arXiv:2501.19393)](library/s1-test-time-scaling.pdf)：极简预算强制测试时扩展推理
+- [Self-Rewarding Language Models (arXiv:2401.10020)](https://arxiv.org/pdf/2401.10020)：模型自我迭代生成偏好数据
 - [Open-R1 (Hugging Face)](https://github.com/huggingface/open-r1)：完全开源复现 DeepSeek-R1 流水线
-- [LLaDA (arXiv:2502.09992)](https://arxiv.org/abs/2502.09992)：掩码扩散大语言模型探索
+- [LLaDA (arXiv:2502.09992)](library/llada.pdf)：掩码扩散大语言模型探索
 
 </details>
 
@@ -2742,7 +2742,7 @@ CNN、GAN、RNN、GNN，以及让训练真正收敛的优化与调参经验。
 <summary><b>检索增强生成与知识系统（RAG / GraphRAG）</b>（71 个链接）</summary>
 
 - [GraphRAG (arXiv:2404.16130)](https://arxiv.org/abs/2404.16130)：基于知识图谱社区摘要的全局 RAG（[PDF](library/graphrag-2024.pdf)）
-- [CRAG (arXiv:2401.15884)](https://arxiv.org/abs/2401.15884)：带检索评估纠错的自适应 RAG
+- [CRAG (arXiv:2401.15884)](https://arxiv.org/pdf/2401.15884)：带检索评估纠错的自适应 RAG
 - [LlamaIndex](https://www.llamaindex.ai/)：数据连接与 Agentic RAG 核心框架
 - [Haystack](https://haystack.deepset.ai/)：模块化企业级 RAG 与流水线引擎
 - [RAGAS](https://docs.ragas.io/)：无标注自动化 RAG 评测框架
@@ -2818,14 +2818,14 @@ CNN、GAN、RNN、GNN，以及让训练真正收敛的优化与调参经验。
 <summary><b>智能体架构、协议与编程/GUI 智能体（Agents / MCP）</b>（100 个链接）</summary>
 
 - [Voyager (arXiv:2305.16291)](https://arxiv.org/abs/2305.16291)：持续学习技能库的开放世界智能体（[PDF](library/voyager-2023.pdf)）
-- [Reflexion (arXiv:2304.05128)](https://arxiv.org/abs/2304.05128)：语言自我反思强化学习智能体
-- [Generative Agents (arXiv:2304.03442)](https://arxiv.org/abs/2304.03442)：斯坦福 AI 小镇记忆与规划架构
-- [SWE-agent (arXiv:2405.15793)](https://arxiv.org/abs/2405.15793)：面向代码仓的智能体-计算机接口
-- [OpenHands (arXiv:2407.16741)](https://arxiv.org/abs/2407.16741)：开源通用软件开发智能体平台
-- [MetaGPT (arXiv:2308.00352)](https://arxiv.org/abs/2308.00352)：SOP 驱动的多智能体协作框架
-- [OSWorld (arXiv:2404.07972)](https://arxiv.org/abs/2404.07972)：真实桌面操作系统多模态评测
-- [WebArena (arXiv:2307.13854)](https://arxiv.org/abs/2307.13854)：可复现真实网页任务评测环境
-- [GAIA (arXiv:2311.12983)](https://arxiv.org/abs/2311.12983)：通用 AI 助手真实世界基准
+- [Reflexion (arXiv:2304.05128)](library/reflexion.pdf)：语言自我反思强化学习智能体
+- [Generative Agents (arXiv:2304.03442)](library/generative-agents.pdf)：斯坦福 AI 小镇记忆与规划架构
+- [SWE-agent (arXiv:2405.15793)](library/swe-agent.pdf)：面向代码仓的智能体-计算机接口
+- [OpenHands (arXiv:2407.16741)](library/openhands.pdf)：开源通用软件开发智能体平台
+- [MetaGPT (arXiv:2308.00352)](https://arxiv.org/pdf/2308.00352)：SOP 驱动的多智能体协作框架
+- [OSWorld (arXiv:2404.07972)](https://arxiv.org/pdf/2404.07972)：真实桌面操作系统多模态评测
+- [WebArena (arXiv:2307.13854)](https://arxiv.org/pdf/2307.13854)：可复现真实网页任务评测环境
+- [GAIA (arXiv:2311.12983)](library/gaia.pdf)：通用 AI 助手真实世界基准
 - [MCP Official Python SDK](https://github.com/modelcontextprotocol/python-sdk)：模型上下文协议官方 Python SDK
 - [LangGraph](https://langchain-ai.github.io/langgraph/)：有状态图编排的可靠智能体框架
 - [PydanticAI](https://ai.pydantic.dev/)：类型安全的生产级 Python Agent 框架
@@ -2922,33 +2922,33 @@ CNN、GAN、RNN、GNN，以及让训练真正收敛的优化与调参经验。
 <details>
 <summary><b>开源大模型与前沿里程碑索引</b>（90 个链接）</summary>
 
-- [2017-06](https://arxiv.org/pdf/1706.03762.pdf)
+- [2017-06](library/attention-is-all-you-need.pdf)
 - [2018-06](https://www.cs.ubc.ca/~amuham01/LING530/papers/radford2018improving.pdf)
 - [2018-10](https://aclanthology.org/N19-1423.pdf)
 - [2019-02](https://d4mucfpksywv.cloudfront.net/better-language-models/language_models_are_unsupervised_multitask_learners.pdf)
 - [2019-09](https://arxiv.org/pdf/1909.08053.pdf)
 - [2019-10](https://jmlr.org/papers/v21/20-074.html)
-- [2019-10](https://arxiv.org/pdf/1910.02054.pdf)
-- [2020-01](https://arxiv.org/pdf/2001.08361.pdf)
+- [2019-10](library/zero-memory-opt.pdf)
+- [2020-01](library/scaling-laws.pdf)
 - [2020-05](https://papers.nips.cc/paper/2020/file/1457c0d6bfcb4967418bfb8ac142f64a-Paper.pdf)
-- [2021-01](https://arxiv.org/pdf/2101.03961.pdf)
+- [2021-01](library/switch-transformer.pdf)
 - [2021-08](https://arxiv.org/pdf/2107.03374.pdf)
 - [2021-08](https://arxiv.org/pdf/2108.07258.pdf)
 - [2021-09](https://openreview.net/forum?id=gEZrGCozdqR)
-- [2021-10](https://arxiv.org/abs/2110.08207)
+- [2021-10](https://arxiv.org/pdf/2110.08207)
 - [2021-12](https://arxiv.org/pdf/2112.06905.pdf)
 - [2021-12](https://www.semanticscholar.org/paper/WebGPT%3A-Browser-assisted-question-answering-with-Nakano-Hilton/2f3efe44083af91cef562c1a3451eee2f8601d22)
 - [2021-12](https://www.deepmind.com/publications/improving-language-models-by-retrieving-from-trillions-of-tokens)
 - [2021-12](https://arxiv.org/pdf/2112.11446.pdf)
-- [2022-01](https://arxiv.org/pdf/2201.11903.pdf)
+- [2022-01](library/chain-of-thought-2022.pdf)
 - [2022-01](https://arxiv.org/pdf/2201.08239.pdf)
-- [2022-01](https://arxiv.org/abs/2206.14858)
+- [2022-01](https://arxiv.org/pdf/2206.14858)
 - [2022-01](https://arxiv.org/pdf/2201.11990.pdf)
-- [2022-03](https://arxiv.org/pdf/2203.02155.pdf)
+- [2022-03](library/instructgpt.pdf)
 - [2022-04](https://arxiv.org/pdf/2204.02311.pdf)
-- [2022-04](https://arxiv.org/pdf/2203.15556)
+- [2022-04](library/chinchilla.pdf)
 - [2022-05](https://arxiv.org/pdf/2205.01068.pdf)
-- [2022-05](https://arxiv.org/abs/2205.05131v1)
+- [2022-05](https://arxiv.org/pdf/2205.05131v1)
 - [2022-06](https://openreview.net/pdf?id=yzkSU5zdwD)
 - [2022-06](https://github.com/google/BIG-bench)
 - [2022-06](https://arxiv.org/pdf/2206.06336.pdf)
@@ -2961,26 +2961,26 @@ CNN、GAN、RNN、GNN，以及让训练真正收敛的优化与调参经验。
 - [2022-12](https://arxiv.org/pdf/2212.12017)
 - [2023-01](https://arxiv.org/pdf/2301.13688.pdf)
 - [2023-02](https://research.facebook.com/publications/llama-open-and-efficient-foundation-language-models)
-- [2023-02](https://arxiv.org/abs/2302.14045)
-- [2023-03](https://arxiv.org/abs/2303.06349)
+- [2023-02](https://arxiv.org/pdf/2302.14045)
+- [2023-03](https://arxiv.org/pdf/2303.06349)
 - [2023-03](https://palm-e.github.io)
 - [2023-03](https://openai.com/research/gpt-4)
-- [2023-04](https://arxiv.org/abs/2304.08485)
-- [2023-04](https://arxiv.org/abs/2304.01373)
-- [2023-05](https://arxiv.org/abs/2305.03047)
+- [2023-04](https://arxiv.org/pdf/2304.08485)
+- [2023-04](https://arxiv.org/pdf/2304.01373)
+- [2023-05](https://arxiv.org/pdf/2305.03047)
 - [2023-05](https://ai.google/static/documents/palm2techreport.pdf)
-- [2023-05](https://arxiv.org/abs/2305.13048)
-- [2023-05](https://arxiv.org/pdf/2305.18290.pdf)
+- [2023-05](library/rwkv-2023.pdf)
+- [2023-05](library/dpo-2023.pdf)
 - [2023-05](https://arxiv.org/pdf/2305.10601.pdf)
 - [2023-07](https://arxiv.org/pdf/2307.09288.pdf)
 - [2023-10](https://arxiv.org/pdf/2310.06825.pdf)
-- [2023-12](https://arxiv.org/pdf/2312.00752)
-- [2024-02](https://arxiv.org/abs/2402.00838)
-- [2024-05](https://arxiv.org/abs/2405.21060)
-- [2024-06](https://arxiv.org/abs/2406.17557)
-- [2024-09](https://arxiv.org/abs/2409.02060)
-- [2024-12](https://arxiv.org/abs/2412.15115)
-- [2024-12](https://arxiv.org/abs/2412.19437v1)
+- [2023-12](library/mamba-2023.pdf)
+- [2024-02](https://arxiv.org/pdf/2402.00838)
+- [2024-05](library/mamba2-2024.pdf)
+- [2024-06](https://arxiv.org/pdf/2406.17557)
+- [2024-09](https://arxiv.org/pdf/2409.02060)
+- [2024-12](https://arxiv.org/pdf/2412.15115)
+- [2024-12](library/deepseek-v3.pdf)
 - [Chatbot Arena Leaderboard](https://huggingface.co/spaces/lmsys/chatbot-arena-leaderboard)
 - [LiveBench](https://livebench.ai)
 - [Open LLM Leaderboard](https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard)
@@ -3019,8 +3019,8 @@ CNN、GAN、RNN、GNN，以及让训练真正收敛的优化与调参经验。
 <summary><b>评测基准与机制可解释性</b>（75 个链接）</summary>
 
 - [GPQA (arXiv:2311.12022)](https://arxiv.org/abs/2311.12022)：博士级防搜索科学推理基准（[PDF](library/gpqa-2023.pdf)）
-- [MMLU-Pro (arXiv:2405.18392)](https://arxiv.org/abs/2405.18392)：更难更稳健的多学科推理基准
-- [LiveCodeBench (arXiv:2403.07974)](https://arxiv.org/abs/2403.07974)：持续更新防污染代码评测基准
+- [MMLU-Pro (arXiv:2405.18392)](https://arxiv.org/pdf/2405.18392)：更难更稳健的多学科推理基准
+- [LiveCodeBench (arXiv:2403.07974)](https://arxiv.org/pdf/2403.07974)：持续更新防污染代码评测基准
 - [lm-evaluation-harness](https://github.com/EleutherAI/lm-evaluation-harness)：EleutherAI 标准大模型评测框架
 - [OpenCompass](https://github.com/open-compass/opencompass)：司南：开源全面中文/多模态评测平台
 - [Transformer Circuits (Anthropic)](https://transformer-circuits.pub/)：机制可解释性电路与稀疏自编码器论文集
@@ -3038,51 +3038,51 @@ CNN、GAN、RNN、GNN，以及让训练真正收敛的优化与调参经验。
 - [pyvene](https://github.com/stanfordnlp/pyvene)
 - [ViT-Prisma](https://github.com/soniajoseph/ViT-Prisma)
 - [pyreft](https://github.com/stanfordnlp/pyreft)
-- [🌟Locate, Steer, and Improve: A Practical Survey of Actionable Mechanistic Interpretability in La](https://arxiv.org/abs/2601.14004)
-- [A Survey on Sparse Autoencoders: Interpreting the Internal Mechanisms of Large Language Models](https://arxiv.org/abs/2503.05613)
-- [Representation Engineering for Large-Language Models: Survey and Research Challenges](http://arxiv.org/abs/2502.17601)
+- [🌟Locate, Steer, and Improve: A Practical Survey of Actionable Mechanistic Interpretability in La](https://arxiv.org/pdf/2601.14004)
+- [A Survey on Sparse Autoencoders: Interpreting the Internal Mechanisms of Large Language Models](https://arxiv.org/pdf/2503.05613)
+- [Representation Engineering for Large-Language Models: Survey and Research Challenges](https://arxiv.org/pdf/2502.17601)
 - [Toward Transparent AI: A Survey on Interpreting the Inner Structures of Deep Neural Networks](https://ieeexplore.ieee.org/abstract/document/10136140)
 - [Neuron-level Interpretation of Deep NLP Models: A Survey](https://aclanthology.org/2022.tacl-1.74)
 - [Explainability for Large Language Models: A Survey](https://dl.acm.org/doi/10.1145/3639372)
-- [Opening the Black Box of Large Language Models: Two Views on Holistic Interpretability](http://arxiv.org/abs/2402.10688)
-- [Usable XAI: 10 Strategies Towards Exploiting Explainability in the LLM Era](http://arxiv.org/abs/2403.08946)
-- [Mechanistic Interpretability for AI Safety -- A Review](http://arxiv.org/abs/2404.14082)
-- [A Primer on the Inner Workings of Transformer-based Language Models](https://arxiv.org/abs/2405.00208)
-- [🌟A Practical Review of Mechanistic Interpretability for Transformer-Based Language Models](http://arxiv.org/abs/2407.02646)
-- [Internal Consistency and Self-Feedback in Large Language Models: A Survey](https://arxiv.org/abs/2407.14507)
-- [The Quest for the Right Mediator: A History, Survey, and Theoretical Grounding of Causal Interpr](https://arxiv.org/abs/2408.01416)
-- [Attention Heads of Large Language Models: A Survey](https://arxiv.org/abs/2409.03752) · [Code](https://github.com/IAAR-Shanghai/Awesome-Attention-Heads)
+- [Opening the Black Box of Large Language Models: Two Views on Holistic Interpretability](https://arxiv.org/pdf/2402.10688)
+- [Usable XAI: 10 Strategies Towards Exploiting Explainability in the LLM Era](https://arxiv.org/pdf/2403.08946)
+- [Mechanistic Interpretability for AI Safety -- A Review](https://arxiv.org/pdf/2404.14082)
+- [A Primer on the Inner Workings of Transformer-based Language Models](https://arxiv.org/pdf/2405.00208)
+- [🌟A Practical Review of Mechanistic Interpretability for Transformer-Based Language Models](https://arxiv.org/pdf/2407.02646)
+- [Internal Consistency and Self-Feedback in Large Language Models: A Survey](https://arxiv.org/pdf/2407.14507)
+- [The Quest for the Right Mediator: A History, Survey, and Theoretical Grounding of Causal Interpr](https://arxiv.org/pdf/2408.01416)
+- [Attention Heads of Large Language Models: A Survey](https://arxiv.org/pdf/2409.03752) · [Code](https://github.com/IAAR-Shanghai/Awesome-Attention-Heads)
 - [Large Language Model Alignment: A Survey](https://arxiv.org/abs//2309.15025)
-- [AI Alignment: A Comprehensive Survey](https://arxiv.org/abs/2310.19852) · [Code](https://github.com/PKU-Alignment/AlignmentSurvey)
-- [Patchscopes: A Unifying Framework for Inspecting Hidden Representations of Language Models](http://arxiv.org/abs/2401.06102)
-- [LatentQA: Teaching LLMs to Decode Activations Into Natural Language](https://arxiv.org/abs/2412.08686)
-- [Activation Oracles: Training and Evaluating LLMs as General-Purpose Activation Explainers](https://arxiv.org/abs/2512.15674)
-- [Predictive Concept Decoders: Training Scalable End-to-End Interpretability Assistants](https://arxiv.org/abs/2512.15712)
+- [AI Alignment: A Comprehensive Survey](https://arxiv.org/pdf/2310.19852) · [Code](https://github.com/PKU-Alignment/AlignmentSurvey)
+- [Patchscopes: A Unifying Framework for Inspecting Hidden Representations of Language Models](https://arxiv.org/pdf/2401.06102)
+- [LatentQA: Teaching LLMs to Decode Activations Into Natural Language](https://arxiv.org/pdf/2412.08686)
+- [Activation Oracles: Training and Evaluating LLMs as General-Purpose Activation Explainers](https://arxiv.org/pdf/2512.15674)
+- [Predictive Concept Decoders: Training Scalable End-to-End Interpretability Assistants](https://arxiv.org/pdf/2512.15712)
 - [🌟interpreting GPT: the logit lens](https://www.lesswrong.com/posts/AcKRB8wDpdaN6v6ru/interpreting-gpt-the-logit-lens)
 - [🌟Analyzing Transformers in Embedding Space](https://aclanthology.org/2023.acl-long.893)
-- [Eliciting Latent Predictions from Transformers with the Tuned Lens](https://arxiv.org/abs/2303.08112)
-- [arxiv 2310](http://arxiv.org/abs/2310.07325)
+- [Eliciting Latent Predictions from Transformers with the Tuned Lens](https://arxiv.org/pdf/2303.08112)
+- [arxiv 2310](https://arxiv.org/pdf/2310.07325)
 - [Future Lens: Anticipating Subsequent Tokens from a Single Hidden State](https://aclanthology.org/2023.conll-1.37)
-- [SelfIE: Self-Interpretation of Large Language Model Embeddings](https://arxiv.org/abs/2403.10949)
+- [SelfIE: Self-Interpretation of Large Language Model Embeddings](https://arxiv.org/pdf/2403.10949)
 - [InversionView: A General-Purpose Method for Reading Information from Neural Activations](https://openreview.net/forum?id=P7MW0FahEq)
-- [Enhancing Neural Network Transparency through Representation Analysis](https://arxiv.org/abs/2310.01405)
-- [Analyzing And Editing Inner Mechanisms of Backdoored Language Models](http://arxiv.org/abs/2302.12461)
-- [Finding Alignments Between Interpretable Causal Variables and Distributed Neural Representations](https://arxiv.org/abs/2303.02536)
-- [Localizing Model Behavior with Path Patching](https://arxiv.org/abs/2304.05969)
+- [Enhancing Neural Network Transparency through Representation Analysis](https://arxiv.org/pdf/2310.01405)
+- [Analyzing And Editing Inner Mechanisms of Backdoored Language Models](https://arxiv.org/pdf/2302.12461)
+- [Finding Alignments Between Interpretable Causal Variables and Distributed Neural Representations](https://arxiv.org/pdf/2303.02536)
+- [Localizing Model Behavior with Path Patching](https://arxiv.org/pdf/2304.05969)
 - [Interpretability at Scale: Identifying Causal Mechanisms in Alpaca](https://proceedings.neurips.cc/paper_files/paper/2023/hash/f6a8b109d4d4fd64c75e94aaf85d9697-Abstract-Conference.html)
 - [Towards Best Practices of Activation Patching in Language Models: Metrics and Methods](https://openreview.net/forum?id=Hf17y6u9BC)
 - [Is This the Subspace You Are Looking for? An Interpretability Illusion for Subspace Activation P](https://openreview.net/forum?id=Ebt7JgMHv1)
-- [CausalGym: Benchmarking causal interpretability methods on linguistic tasks](http://arxiv.org/abs/2402.12560)
-- [🌟How to use and interpret activation patching](http://arxiv.org/abs/2404.15255)
+- [CausalGym: Benchmarking causal interpretability methods on linguistic tasks](https://arxiv.org/pdf/2402.12560)
+- [🌟How to use and interpret activation patching](https://arxiv.org/pdf/2404.15255)
 - [Towards Automated Circuit Discovery for Mechanistic Interpretability](https://proceedings.neurips.cc/paper_files/paper/2023/hash/34e1dbe95d34d7ebaf99b9bcaeb5b2be-Abstract-Conference.html)
-- [Neuron to Graph: Interpreting Language Model Neurons at Scale](https://arxiv.org/abs/2305.19911)
-- [Discovering Variable Binding Circuitry with Desiderata](http://arxiv.org/abs/2307.03637)
+- [Neuron to Graph: Interpreting Language Model Neurons at Scale](https://arxiv.org/pdf/2305.19911)
+- [Discovering Variable Binding Circuitry with Desiderata](https://arxiv.org/pdf/2307.03637)
 - [Discovering Knowledge-Critical Subnetworks in Pretrained Language Models](https://openreview.net/forum?id=Mkdwvl3Y8L)
-- [Attribution Patching Outperforms Automated Circuit Discovery](https://arxiv.org/abs/2310.10348)
-- [Have Faith in Faithfulness: Going Beyond Circuit Overlap When Finding Model Mechanisms](http://arxiv.org/abs/2403.17806)
-- [Sparse Feature Circuits: Discovering and Editing Interpretable Causal Graphs in Language Models](https://arxiv.org/abs/2403.19647)
-- [Automatically Identifying Local and Global Circuits with Linear Computation Graphs](https://arxiv.org/abs/2405.13868)
-- [Sparse Autoencoders Enable Scalable and Reliable Circuit Identification in Language Models](http://arxiv.org/abs/2405.12522)
+- [Attribution Patching Outperforms Automated Circuit Discovery](https://arxiv.org/pdf/2310.10348)
+- [Have Faith in Faithfulness: Going Beyond Circuit Overlap When Finding Model Mechanisms](https://arxiv.org/pdf/2403.17806)
+- [Sparse Feature Circuits: Discovering and Editing Interpretable Causal Graphs in Language Models](https://arxiv.org/pdf/2403.19647)
+- [Automatically Identifying Local and Global Circuits with Linear Computation Graphs](https://arxiv.org/pdf/2405.13868)
+- [Sparse Autoencoders Enable Scalable and Reliable Circuit Identification in Language Models](https://arxiv.org/pdf/2405.12522)
 - [Hypothesis Testing the Circuit Hypothesis in LLMs](https://openreview.net/forum?id=ibSNv9cldu)
 - [Sparse Autoencoders Find Highly Interpretable Features in Language Models](https://openreview.net/forum?id=F76bwRSLeK)
 - [Open Source Sparse Autoencoders for all Residual Stream Layers of GPT2-Small](https://www.alignmentforum.org/posts/f9EgfLSurAiqRJySD/open-source-sparse-autoencoders-for-all-residual-stream)
@@ -3115,7 +3115,7 @@ CNN、GAN、RNN、GNN，以及让训练真正收敛的优化与调参经验。
 
 <p align="center">
 <a href="library/nist-sp-800-145-cloud-definition.pdf"><img src="assets/readme/books/6-1-1.webp" width="25%" align="top" alt="The NIST Definition of Cloud Computing" title="The NIST Definition of Cloud Computing"></a><a href="library/vllm-pagedattention-2023.pdf"><img src="assets/readme/books/6-1-2.webp" width="25%" align="top" alt="vLLM / PagedAttention" title="vLLM / PagedAttention"></a><a href="https://sre.google/books/"><img src="assets/readme/books/6-1-3.webp" width="25%" align="top" alt="Google SRE 系列图书" title="Google SRE 系列图书"></a><a href="https://mlsysbook.ai/"><img src="assets/readme/books/6-1-4.webp" width="25%" align="top" alt="Machine Learning Systems" title="Machine Learning Systems"></a>
-<a href="https://jax-ml.github.io/scaling-book/"><img src="assets/readme/books/6-2-1.webp" width="25%" align="top" alt="How to Scale Your Model" title="How to Scale Your Model"></a><a href="https://huggingface.co/spaces/nanotron/ultrascale-playbook"><img src="assets/readme/books/6-2-2.webp" width="25%" align="top" alt="The Ultra-Scale Playbook" title="The Ultra-Scale Playbook"></a><a href="https://github.com/stas00/ml-engineering"><img src="assets/readme/books/6-2-3.webp" width="25%" align="top" alt="Machine Learning Engineering Open Book" title="Machine Learning Engineering Open Book"></a><a href="https://services.google.com/fh/files/misc/practitioners_guide_to_mlops_whitepaper.pdf"><img src="assets/readme/books/6-2-4.webp" width="25%" align="top" alt="Practitioners Guide to MLOps" title="Practitioners Guide to MLOps"></a>
+<a href="https://jax-ml.github.io/scaling-book/"><img src="assets/readme/books/6-2-1.webp" width="25%" align="top" alt="How to Scale Your Model" title="How to Scale Your Model"></a><a href="https://huggingface.co/spaces/nanotron/ultrascale-playbook"><img src="assets/readme/books/6-2-2.webp" width="25%" align="top" alt="The Ultra-Scale Playbook" title="The Ultra-Scale Playbook"></a><a href="https://github.com/stas00/ml-engineering"><img src="assets/readme/books/6-2-3.webp" width="25%" align="top" alt="Machine Learning Engineering Open Book" title="Machine Learning Engineering Open Book"></a><a href="library/google-practitioners-guide-to-mlops.pdf"><img src="assets/readme/books/6-2-4.webp" width="25%" align="top" alt="Practitioners Guide to MLOps" title="Practitioners Guide to MLOps"></a>
 </p>
 
 ### 云计算
@@ -3123,20 +3123,20 @@ CNN、GAN、RNN、GNN，以及让训练真正收敛的优化与调参经验。
 | 资源 | 机构 / 作者 | 适合什么时候读 |
 | --- | --- | --- |
 | [Above the Clouds: A Berkeley View of Cloud Computing](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2009/EECS-2009-28.html) | 加州大学伯克利分校，2009 | 了解云计算为什么会出现 |
-| [Cloud Programming Simplified](https://arxiv.org/abs/1902.03383) | 加州大学伯克利分校，2019 | 上一篇的续作，讲 Serverless |
-| [From Cloud Computing to Sky Computing](https://sigops.org/s/conferences/hotos/2021/papers/hotos21-s02-stoica.pdf)（PDF） | Stoica & Shenker，2021 | 多云之后会是什么 |
+| [Cloud Programming Simplified](library/cloud-programming-simplified.pdf) | 加州大学伯克利分校，2019 | 上一篇的续作，讲 Serverless |
+| [From Cloud Computing to Sky Computing](library/sky-computing.pdf)（PDF） | Stoica & Shenker，2021 | 多云之后会是什么 |
 | [The Datacenter as a Computer](https://doi.org/10.1007/978-3-031-01761-2) | Barroso, Hölzle & Ranganathan | 把整座数据中心当成一台计算机来设计 |
 | [Overview of Amazon Web Services](https://docs.aws.amazon.com/whitepapers/latest/aws-overview/introduction.html) | AWS | 快速认识各类云服务 |
 | [Google Cloud Well-Architected Framework](https://docs.cloud.google.com/architecture/framework) | Google Cloud | 设计可靠、安全、省钱的系统 |
 | [Azure Architecture Center](https://learn.microsoft.com/en-us/azure/architecture/) | Microsoft | 查参考架构 |
-| [Synopsis and Recommendations (SP 800-146)](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-146.pdf)（PDF） | NIST | 各种云模式的取舍 |
+| [Synopsis and Recommendations (SP 800-146)](library/nist-sp-800-146.pdf)（PDF） | NIST | 各种云模式的取舍 |
 
 #### 分布式系统经典论文
 
 | 论文 | 机构 | 带来了什么 |
 | --- | --- | --- |
 | [MapReduce](https://research.google/pubs/mapreduce-simplified-data-processing-on-large-clusters/) | Google | 大规模数据处理的编程模型 |
-| [Dynamo](https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf)（PDF） | Amazon | 高可用键值存储 |
+| [Dynamo](library/dynamo.pdf)（PDF） | Amazon | 高可用键值存储 |
 | [Borg](https://research.google/pubs/large-scale-cluster-management-at-google-with-borg/) | Google | 集群调度，Kubernetes 的前身 |
 
 ### 云原生与运维
@@ -3152,7 +3152,7 @@ CNN、GAN、RNN、GNN，以及让训练真正收敛的优化与调参经验。
 
 | 资源 | 机构 / 作者 | 适合什么时候读 |
 | --- | --- | --- |
-| [Practitioners Guide to MLOps](https://services.google.com/fh/files/misc/practitioners_guide_to_mlops_whitepaper.pdf)（PDF） | Google Cloud | MLOps 白皮书，梳理完整流程 |
+| [Practitioners Guide to MLOps](library/google-practitioners-guide-to-mlops.pdf)（PDF） | Google Cloud | MLOps 白皮书，梳理完整流程 |
 | [MLOps: Continuous delivery and automation pipelines](https://docs.cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning) | Google Cloud | 判断团队处在哪个成熟度 |
 | [Machine Learning Lens](https://docs.aws.amazon.com/wellarchitected/latest/machine-learning-lens/machine-learning-lens.html) | AWS | 对照检查机器学习架构 |
 | [Machine Learning Systems](https://mlsysbook.ai/) | 哈佛大学 | 从算法到硬件的开源教材 |
@@ -3185,7 +3185,7 @@ CNN、GAN、RNN、GNN，以及让训练真正收敛的优化与调参经验。
 - [Ray](https://www.ray.io/)：分布式计算、数据与 RL 调度底座
 - [Hugging Face Accelerate](https://huggingface.co/docs/accelerate/)：一行代码切换单卡/多卡/FSDP/DeepSpeed
 - [NCCL 官方文档](https://docs.nvidia.com/deeplearning/nccl/)：GPU 集合通信原语与调优
-- [ZeRO (arXiv:1910.02054)](https://arxiv.org/abs/1910.02054)：内存优化的数据并行基石
+- [ZeRO (arXiv:1910.02054)](library/zero-memory-opt.pdf)：内存优化的数据并行基石
 - [Meta Lingua](https://github.com/facebookresearch/lingua)
 - [Litgpt](https://github.com/Lightning-AI/litgpt)
 - [nanotron](https://github.com/huggingface/nanotron)
@@ -3211,16 +3211,16 @@ CNN、GAN、RNN、GNN，以及让训练真正收敛的优化与调参经验。
 <summary><b>大模型推理引擎与服务化</b>（71 个链接）</summary>
 
 - [vLLM](https://docs.vllm.ai/)：PagedAttention 高吞吐标准推理引擎
-- [SGLang (arXiv:2312.07104)](https://arxiv.org/abs/2312.07104)：RadixAttention 前缀复用与结构化输出加速
+- [SGLang (arXiv:2312.07104)](library/sglang.pdf)：RadixAttention 前缀复用与结构化输出加速
 - [TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM)：NVIDIA 极致优化 GPU 推理库
 - [LMDeploy](https://github.com/InternLM/lmdeploy)：TurboMind 高效部署与量化套件
 - [llama.cpp](https://github.com/ggerganov/llama.cpp)：GGUF 本地跨平台 C/C++ 推理
 - [Ollama](https://ollama.com/)：一键拉取运行本地开源大模型
 - [Apple MLX](https://github.com/ml-explore/mlx)：Apple Silicon 统一内存机器学习框架
-- [DistServe (arXiv:2406.03838)](https://arxiv.org/abs/2406.03838)：Prefill 与 Decode 分离调度
-- [Mooncake (arXiv:2407.00079)](https://arxiv.org/abs/2407.00079)：以 KV Cache 为中心的分离式架构
-- [Medusa (arXiv:2401.10774)](https://arxiv.org/abs/2401.10774)：多解码头投机解码加速
-- [EAGLE (arXiv:2401.15077)](https://arxiv.org/abs/2401.15077)：特征级自回归投机采样
+- [DistServe (arXiv:2406.03838)](library/distserve.pdf)：Prefill 与 Decode 分离调度
+- [Mooncake (arXiv:2407.00079)](library/mooncake.pdf)：以 KV Cache 为中心的分离式架构
+- [Medusa (arXiv:2401.10774)](library/medusa.pdf)：多解码头投机解码加速
+- [EAGLE (arXiv:2401.15077)](library/eagle.pdf)：特征级自回归投机采样
 - [llm-inference-solutions](https://github.com/mani-kantap/llm-inference-solutions)
 - [SGLang](https://github.com/sgl-project/sglang)
 - [vLLM](https://github.com/vllm-project/vllm)
@@ -3246,52 +3246,52 @@ CNN、GAN、RNN、GNN，以及让训练真正收敛的优化与调参经验。
 - [(https://github.com/mit-han-lab/streaming-llm) :star: Efficient Streaming Language Models with A](https://github.com/mit-han-lab/streaming-llm)
 - [(https://github.com/SafeAILab/EAGLE):star: EAGLE: Lossless Acceleration of LLM Decoding by Featu](https://github.com/SafeAILab/EAGLE)
 - [(https://github.com/FasterDecoding/Medusa) :star: Medusa: Simple LLM Inference Acceleration Fram](https://github.com/FasterDecoding/Medusa)
-- [Speculative Decoding with CTC-based Draft Model for LLM Inference Acceleration (https://arxiv.or](https://arxiv.org/abs/2412.00061)
-- [PLD+: Accelerating LLM inference by leveraging Language Model Artifacts (https://arxiv.org/abs/2](https://arxiv.org/abs/2412.01447)
-- [() FastDraft: How to Train Your Draft (https://arxiv.org/abs/2411.11055) Ofir Zafrir, Igor Margu](https://arxiv.org/abs/2411.11055)
+- [Speculative Decoding with CTC-based Draft Model for LLM Inference Acceleration (https://arxiv.or](https://arxiv.org/pdf/2412.00061)
+- [PLD+: Accelerating LLM inference by leveraging Language Model Artifacts (https://arxiv.org/abs/2](https://arxiv.org/pdf/2412.01447)
+- [() FastDraft: How to Train Your Draft (https://arxiv.org/abs/2411.11055) Ofir Zafrir, Igor Margu](https://arxiv.org/pdf/2411.11055)
 - [(https://github.com/David-Li0406/SMoA) SMoA: Improving Multi-agent Large Language Models with Sp](https://github.com/David-Li0406/SMoA)
-- [The N-Grammys: Accelerating Autoregressive Inference with Learning-Free Batched Speculation (htt](https://arxiv.org/abs/2411.03786)
-- [Accelerated AI Inference via Dynamic Execution Methods (https://arxiv.org/abs/2411.00853) Haim B](https://arxiv.org/abs/2411.00853)
-- [SuffixDecoding: A Model-Free Approach to Speeding Up Large Language Model Inference (https://arx](https://arxiv.org/abs/2411.04975)
-- [Dynamic Strategy Planning for Efficient Question Answering with Large Language Models (https://a](https://arxiv.org/abs/2410.23511)
+- [The N-Grammys: Accelerating Autoregressive Inference with Learning-Free Batched Speculation (htt](https://arxiv.org/pdf/2411.03786)
+- [Accelerated AI Inference via Dynamic Execution Methods (https://arxiv.org/abs/2411.00853) Haim B](https://arxiv.org/pdf/2411.00853)
+- [SuffixDecoding: A Model-Free Approach to Speeding Up Large Language Model Inference (https://arx](https://arxiv.org/pdf/2411.04975)
+- [Dynamic Strategy Planning for Efficient Question Answering with Large Language Models (https://a](https://arxiv.org/pdf/2410.23511)
 - [(https://github.com/Infini-AI-Lab/MagicPIG) MagicPIG: LSH Sampling for Efficient LLM Generation ](https://github.com/Infini-AI-Lab/MagicPIG)
-- [Faster Language Models with Better Multi-Token Prediction Using Tensor Decomposition (https://ar](https://arxiv.org/abs/2410.17765)
-- [Efficient Inference for Augmented Large Language Models (https://arxiv.org/abs/2410.18248) Rana ](https://arxiv.org/abs/2410.18248)
+- [Faster Language Models with Better Multi-Token Prediction Using Tensor Decomposition (https://ar](https://arxiv.org/pdf/2410.17765)
+- [Efficient Inference for Augmented Large Language Models (https://arxiv.org/abs/2410.18248) Rana ](https://arxiv.org/pdf/2410.18248)
 - [(https://github.com/MatteoNulli/Vocabulary_pruning) Dynamic Vocabulary Pruning in Early-Exit LLM](https://github.com/MatteoNulli/Vocabulary_pruning)
 - [(https://github.com/wangqinsi1/CoreInfer) CoreInfer: Accelerating Large Language Model Inference](https://github.com/wangqinsi1/CoreInfer)
 - [(https://github.com/mit-han-lab/duo-attention) DuoAttention: Efficient Long-Context LLM Inferenc](https://github.com/mit-han-lab/duo-attention)
-- [DySpec: Faster Speculative Decoding with Dynamic Token Tree Structure (https://arxiv.org/abs/241](https://arxiv.org/abs/2410.11744)
-- [QSpec: Speculative Decoding with Complementary Quantization Schemes (https://arxiv.org/abs/2410.](https://arxiv.org/abs/2410.11305)
-- [TidalDecode: Fast and Accurate LLM Decoding with Position Persistent Sparse Attention (https://a](https://arxiv.org/abs/2410.05076)
-- [ParallelSpec: Parallel Drafter for Efficient Speculative Decoding (https://arxiv.org/abs/2410.05](https://arxiv.org/abs/2410.05589)
+- [DySpec: Faster Speculative Decoding with Dynamic Token Tree Structure (https://arxiv.org/abs/241](https://arxiv.org/pdf/2410.11744)
+- [QSpec: Speculative Decoding with Complementary Quantization Schemes (https://arxiv.org/abs/2410.](https://arxiv.org/pdf/2410.11305)
+- [TidalDecode: Fast and Accurate LLM Decoding with Position Persistent Sparse Attention (https://a](https://arxiv.org/pdf/2410.05076)
+- [ParallelSpec: Parallel Drafter for Efficient Speculative Decoding (https://arxiv.org/abs/2410.05](https://arxiv.org/pdf/2410.05589)
 - [(https://github.com/hemingkx/SWIFT) SWIFT: On-the-Fly Self-Speculative Decoding for LLM Inferenc](https://github.com/hemingkx/SWIFT)
 - [(https://github.com/MooreThreads/TurboRAG) TurboRAG: Accelerating Retrieval-Augmented Generation](https://github.com/MooreThreads/TurboRAG)
-- [A Little Goes a Long Way: Efficient Long Context Training and Inference with Partial Contexts (h](https://arxiv.org/abs/2410.01485)
+- [A Little Goes a Long Way: Efficient Long Context Training and Inference with Partial Contexts (h](https://arxiv.org/pdf/2410.01485)
 - [() Cache-Craft: Managing Chunk-Caches for Efficient Retrieval-Augmented Generation (https://www.](https://www.arxiv.org/pdf/2502.15734)
-- [Mamba Drafters for Speculative Decoding (https://arxiv.org/abs/2506.01206) Daewon Choi, Seunghyu](https://arxiv.org/abs/2506.01206)
-- [Accelerated Test-Time Scaling with Model-Free Speculative Sampling (https://arxiv.org/abs/2506.0](https://arxiv.org/abs/2506.04708)
-- [:star: Model Tells You What to Discard: Adaptive KV Cache Compression for LLMs (https://arxiv.or](https://arxiv.org/abs/2310.01801)
-- [ClusterKV: Manipulating LLM KV Cache in Semantic Space for Recallable Compression (https://arxiv](https://arxiv.org/abs/2412.03213)
-- [Unifying KV Cache Compression for Large Language Models with LeanKV (https://arxiv.org/abs/2412.](https://arxiv.org/abs/2412.03131)
-- [Compressing KV Cache for Long-Context LLM Inference with Inter-Layer Attention Similarity (https](https://arxiv.org/abs/2412.02252)
-- [MiniKV: Pushing the Limits of LLM Inference via 2-Bit Layer-Discriminative KV Cache (https://arx](https://arxiv.org/abs/2411.18077)
-- [TokenSelect: Efficient Long-Context Inference and Length Extrapolation for LLMs via Dynamic Toke](https://arxiv.org/abs/2411.02886)
+- [Mamba Drafters for Speculative Decoding (https://arxiv.org/abs/2506.01206) Daewon Choi, Seunghyu](https://arxiv.org/pdf/2506.01206)
+- [Accelerated Test-Time Scaling with Model-Free Speculative Sampling (https://arxiv.org/abs/2506.0](https://arxiv.org/pdf/2506.04708)
+- [:star: Model Tells You What to Discard: Adaptive KV Cache Compression for LLMs (https://arxiv.or](https://arxiv.org/pdf/2310.01801)
+- [ClusterKV: Manipulating LLM KV Cache in Semantic Space for Recallable Compression (https://arxiv](https://arxiv.org/pdf/2412.03213)
+- [Unifying KV Cache Compression for Large Language Models with LeanKV (https://arxiv.org/abs/2412.](https://arxiv.org/pdf/2412.03131)
+- [Compressing KV Cache for Long-Context LLM Inference with Inter-Layer Attention Similarity (https](https://arxiv.org/pdf/2412.02252)
+- [MiniKV: Pushing the Limits of LLM Inference via 2-Bit Layer-Discriminative KV Cache (https://arx](https://arxiv.org/pdf/2411.18077)
+- [TokenSelect: Efficient Long-Context Inference and Length Extrapolation for LLMs via Dynamic Toke](https://arxiv.org/pdf/2411.02886)
 - [(https://github.com/FYYFU/HeadKV) Not All Heads Matter: A Head-Level KV Cache Compression Method](https://github.com/FYYFU/HeadKV)
 - [(https://github.com/JunqiZhao888/buzz-llm) BUZZ: Beehive-structured Sparse KV Cache with Segment](https://github.com/JunqiZhao888/buzz-llm)
 - [(https://github.com/whyNLP/LCKV) A Systematic Study of Cross-Layer KV Sharing for Efficient LLM ](https://github.com/whyNLP/LCKV)
-- [Lossless KV Cache Compression to 2% (https://arxiv.org/abs/2410.15252) Zhen Yang, J.N.Han, Kan W](https://arxiv.org/abs/2410.15252)
-- [MatryoshkaKV: Adaptive KV Compression via Trainable Orthogonal Projection (https://arxiv.org/abs](https://arxiv.org/abs/2410.14731)
+- [Lossless KV Cache Compression to 2% (https://arxiv.org/abs/2410.15252) Zhen Yang, J.N.Han, Kan W](https://arxiv.org/pdf/2410.15252)
+- [MatryoshkaKV: Adaptive KV Compression via Trainable Orthogonal Projection (https://arxiv.org/abs](https://arxiv.org/pdf/2410.14731)
 
 </details>
 
 <details>
 <summary><b>模型量化、压缩与端侧部署</b>（48 个链接）</summary>
 
-- [GPTQ (arXiv:2210.17323)](https://arxiv.org/abs/2210.17323)：二阶近似的 4-bit 训练后量化
-- [AWQ (arXiv:2306.00978)](https://arxiv.org/abs/2306.00978)：激活感知的显著权重量化
-- [BitNet b1.58 (arXiv:2402.17764)](https://arxiv.org/abs/2402.17764)：原生 1.58-bit 三值大模型
-- [QuaRot (arXiv:2404.00456)](https://arxiv.org/abs/2404.00456)：旋转消除离群值的全 INT4 量化
-- [SpinQuant (arXiv:2406.07592)](https://arxiv.org/abs/2406.07592)：可学习旋转矩阵提升低比特量化
+- [GPTQ (arXiv:2210.17323)](library/gptq.pdf)：二阶近似的 4-bit 训练后量化
+- [AWQ (arXiv:2306.00978)](library/awq.pdf)：激活感知的显著权重量化
+- [BitNet b1.58 (arXiv:2402.17764)](library/bitnet-158.pdf)：原生 1.58-bit 三值大模型
+- [QuaRot (arXiv:2404.00456)](https://arxiv.org/pdf/2404.00456)：旋转消除离群值的全 INT4 量化
+- [SpinQuant (arXiv:2406.07592)](https://arxiv.org/pdf/2406.07592)：可学习旋转矩阵提升低比特量化
 - [ONNX Runtime](https://onnxruntime.ai/)：跨硬件统一推理运行时
 - [ExecuTorch](https://pytorch.org/executorch/)：PyTorch 官方移动端与边缘部署方案
 - [MLC-LLM](https://llm.mlc.ai/)：通用编译器驱动的端侧 LLM 部署
@@ -3302,34 +3302,34 @@ CNN、GAN、RNN、GNN，以及让训练真正收敛的优化与调参经验。
 - [(https://github.com/NVlabs/MaskLLM) () () :star: MaskLLM: Learnable Semi-Structured Sparsity for](https://github.com/NVlabs/MaskLLM)
 - [(https://github.com/IntelLabs/Hardware-Aware-Automated-Machine-Learning/tree/main/Mamba-Shedder)](https://github.com/IntelLabs/Hardware-Aware-Automated-Machine-Learning/tree/main/Mamba-Shedder)
 - [(https://github.com/IntelLabs/Hardware-Aware-Automated-Machine-Learning/tree/main/MultiPruner) (](https://github.com/IntelLabs/Hardware-Aware-Automated-Machine-Learning/tree/main/MultiPruner)
-- [HashAttention: Semantic Sparsity for Faster Inference (https://arxiv.org/abs/2412.14468) Aditya ](https://arxiv.org/abs/2412.14468)
-- [Adaptive Pruning for Large Language Models with Structural Importance Awareness (https://arxiv.o](https://arxiv.org/abs/2412.15127)
-- [SlimGPT: Layer-wise Structured Pruning for Large Language Models (https://arxiv.org/abs/2412.181](https://arxiv.org/abs/2412.18110)
-- [Less is More: Towards Green Code Large Language Models via Unified Structural Pruning (https://a](https://arxiv.org/abs/2412.15921)
-- [Efficient LLM Inference using Dynamic Input Pruning and Cache-Aware Masking (https://arxiv.org/a](https://arxiv.org/abs/2412.01380)
-- [Puzzle: Distillation-Based NAS for Inference-Optimized LLMs (https://arxiv.org/abs/2411.19146) A](https://arxiv.org/abs/2411.19146)
+- [HashAttention: Semantic Sparsity for Faster Inference (https://arxiv.org/abs/2412.14468) Aditya ](https://arxiv.org/pdf/2412.14468)
+- [Adaptive Pruning for Large Language Models with Structural Importance Awareness (https://arxiv.o](https://arxiv.org/pdf/2412.15127)
+- [SlimGPT: Layer-wise Structured Pruning for Large Language Models (https://arxiv.org/abs/2412.181](https://arxiv.org/pdf/2412.18110)
+- [Less is More: Towards Green Code Large Language Models via Unified Structural Pruning (https://a](https://arxiv.org/pdf/2412.15921)
+- [Efficient LLM Inference using Dynamic Input Pruning and Cache-Aware Masking (https://arxiv.org/a](https://arxiv.org/pdf/2412.01380)
+- [Puzzle: Distillation-Based NAS for Inference-Optimized LLMs (https://arxiv.org/abs/2411.19146) A](https://arxiv.org/pdf/2411.19146)
 - [(https://github.com/yaolu-zjut/Navigation-LLM-layer-pruning) Reassessing Layer Pruning in LLMs: ](https://github.com/yaolu-zjut/Navigation-LLM-layer-pruning)
-- [Layer Importance and Hallucination Analysis in Large Language Models via Enhanced Activation Var](https://arxiv.org/abs/2411.10069)
+- [Layer Importance and Hallucination Analysis in Large Language Models via Enhanced Activation Var](https://arxiv.org/pdf/2411.10069)
 - [(https://github.com/GATECH-EIC/AmoebaLLM) () AmoebaLLM: Constructing Any-Shape Large Language Mo](https://github.com/GATECH-EIC/AmoebaLLM)
-- [Scaling Law for Post-training after Model Pruning (https://arxiv.org/abs/2411.10272) Xiaodong Ch](https://arxiv.org/abs/2411.10272)
+- [Scaling Law for Post-training after Model Pruning (https://arxiv.org/abs/2411.10272) Xiaodong Ch](https://arxiv.org/pdf/2411.10272)
 - [(https://github.com/hexuandeng/DRPruning) DRPruning: Efficient Large Language Model Pruning thro](https://github.com/hexuandeng/DRPruning)
 - [(https://github.com/thunlp/SparsingLaw) Sparsing Law: Towards Large Language Models with Greater](https://github.com/thunlp/SparsingLaw)
-- [AVSS: Layer Importance Evaluation in Large Language Models via Activation Variance-Sparsity Anal](https://arxiv.org/abs/2411.02117)
-- [Tailored-LLaMA: Optimizing Few-Shot Learning in Pruned LLaMA Models with Task-Specific Prompts (](https://arxiv.org/abs/2410.19185)
+- [AVSS: Layer Importance Evaluation in Large Language Models via Activation Variance-Sparsity Anal](https://arxiv.org/pdf/2411.02117)
+- [Tailored-LLaMA: Optimizing Few-Shot Learning in Pruned LLaMA Models with Task-Specific Prompts (](https://arxiv.org/pdf/2410.19185)
 - [(https://github.com/AboveParadise/LLMCBench) LLMCBench: Benchmarking Large Language Model Compre](https://github.com/AboveParadise/LLMCBench)
-- [Beyond 2:4: exploring V:N:M sparsity for efficient transformer inference on GPUs (https://arxiv.](https://arxiv.org/abs/2410.16135)
+- [Beyond 2:4: exploring V:N:M sparsity for efficient transformer inference on GPUs (https://arxiv.](https://arxiv.org/pdf/2410.16135)
 - [(https://github.com/IST-DASLab/EvoPress) EvoPress: Towards Optimal Dynamic Model Compression via](https://github.com/IST-DASLab/EvoPress)
-- [FedSpaLLM: Federated Pruning of Large Language Models (https://arxiv.org/abs/2410.14852) Guangji](https://arxiv.org/abs/2410.14852)
+- [FedSpaLLM: Federated Pruning of Large Language Models (https://arxiv.org/abs/2410.14852) Guangji](https://arxiv.org/pdf/2410.14852)
 - [(https://github.com/piuzha/APT) Pruning Foundation Models for High Accuracy without Retraining (](https://github.com/piuzha/APT)
-- [Self-calibration for Language Model Quantization and Pruning (https://arxiv.org/abs/2410.17170) ](https://arxiv.org/abs/2410.17170)
-- [Beware of Calibration Data for Pruning Large Language Models (https://arxiv.org/abs/2410.17711) ](https://arxiv.org/abs/2410.17711)
+- [Self-calibration for Language Model Quantization and Pruning (https://arxiv.org/abs/2410.17170) ](https://arxiv.org/pdf/2410.17170)
+- [Beware of Calibration Data for Pruning Large Language Models (https://arxiv.org/abs/2410.17711) ](https://arxiv.org/pdf/2410.17711)
 - [(https://github.com/haiquanlu/AlphaPruning) () AlphaPruning: Using Heavy-Tailed Self Regularizat](https://github.com/haiquanlu/AlphaPruning)
-- [Beyond Linear Approximations: A Novel Pruning Approach for Attention Matrix (https://arxiv.org/a](https://arxiv.org/abs/2410.11261)
+- [Beyond Linear Approximations: A Novel Pruning Approach for Attention Matrix (https://arxiv.org/a](https://arxiv.org/pdf/2410.11261)
 - [(https://github.com/ZhengaoLi/DISP-LLM-Dimension-Independent-Structural-Pruning) () DISP-LLM: Di](https://github.com/ZhengaoLi/DISP-LLM-Dimension-Independent-Structural-Pruning)
-- [() Self-Data Distillation for Recovering Quality in Pruned Large Language Models (https://arxiv.](https://arxiv.org/abs/2410.09982)
-- [LLM-Rank: A Graph Theoretical Approach to Pruning Large Language Models (https://arxiv.org/abs/2](https://arxiv.org/abs/2410.13299)
+- [() Self-Data Distillation for Recovering Quality in Pruned Large Language Models (https://arxiv.](https://arxiv.org/pdf/2410.09982)
+- [LLM-Rank: A Graph Theoretical Approach to Pruning Large Language Models (https://arxiv.org/abs/2](https://arxiv.org/pdf/2410.13299)
 - [(https://github.com/abx393/llm-pruning-calibration-data) () Is C4 Dataset Optimal for Pruning? A](https://github.com/abx393/llm-pruning-calibration-data)
-- [Mitigating Copy Bias in In-Context Learning through Neuron Pruning (https://arxiv.org/abs/2410.0](https://arxiv.org/abs/2410.01288)
+- [Mitigating Copy Bias in In-Context Learning through Neuron Pruning (https://arxiv.org/abs/2410.0](https://arxiv.org/pdf/2410.01288)
 - [(https://github.com/IntelLabs/Hardware-Aware-Automated-Machine-Learning/tree/main/SQFT) () () ()](https://github.com/IntelLabs/Hardware-Aware-Automated-Machine-Learning/tree/main/SQFT)
 - [(https://github.com/PiotrNawrot/sparse-frontier) The Sparse Frontier: Sparse Attention Trade-off](https://github.com/PiotrNawrot/sparse-frontier)
 - [(https://github.com/woominsong/Simba) () Sparsified State-Space Models are Efficient Highway Net](https://github.com/woominsong/Simba)
@@ -3500,7 +3500,7 @@ CNN、GAN、RNN、GNN，以及让训练真正收敛的优化与调参经验。
 
 ### 从这里开始
 
-1. [How to Read a Paper](http://ccr.sigcomm.org/online/files/p83-keshavA.pdf)（PDF）：三遍读论文法，只有两页。
+1. [How to Read a Paper](library/how-to-read-a-paper.pdf)（PDF）：三遍读论文法，只有两页。
 2. [Reinforcement Learning: An Introduction](http://incompleteideas.net/book/the-book-2nd.html)：Sutton 与 Barto 的经典，官网提供全文。
 3. [AI Index](https://hai.stanford.edu/ai-index)：斯坦福的年度报告，看清领域在往哪走。
 
@@ -3509,9 +3509,9 @@ CNN、GAN、RNN、GNN，以及让训练真正收敛的优化与调参经验。
 点封面打开。
 
 <p align="center">
-<a href="http://incompleteideas.net/book/the-book-2nd.html"><img src="assets/readme/books/7-1-1.webp" width="25%" align="top" alt="Reinforcement Learning: An Introduction" title="Reinforcement Learning: An Introduction"></a><a href="https://spinningup.openai.com/"><img src="assets/readme/books/7-1-2.webp" width="25%" align="top" alt="Spinning Up in Deep RL" title="Spinning Up in Deep RL"></a><a href="https://arxiv.org/abs/2304.12210"><img src="assets/readme/books/7-1-3.webp" width="25%" align="top" alt="A Cookbook of Self-Supervised Learning" title="A Cookbook of Self-Supervised Learning"></a><a href="http://ccr.sigcomm.org/online/files/p83-keshavA.pdf"><img src="assets/readme/books/7-1-4.webp" width="25%" align="top" alt="How to Read a Paper" title="How to Read a Paper"></a>
+<a href="http://incompleteideas.net/book/RLbook2020.pdf"><img src="assets/readme/books/7-1-1.webp" width="25%" align="top" alt="Reinforcement Learning: An Introduction" title="Reinforcement Learning: An Introduction"></a><a href="https://spinningup.openai.com/"><img src="assets/readme/books/7-1-2.webp" width="25%" align="top" alt="Spinning Up in Deep RL" title="Spinning Up in Deep RL"></a><a href="library/ssl-cookbook.pdf"><img src="assets/readme/books/7-1-3.webp" width="25%" align="top" alt="A Cookbook of Self-Supervised Learning" title="A Cookbook of Self-Supervised Learning"></a><a href="library/how-to-read-a-paper.pdf"><img src="assets/readme/books/7-1-4.webp" width="25%" align="top" alt="How to Read a Paper" title="How to Read a Paper"></a>
 <a href="https://github.com/MathFoundationRL/Book-Mathematical-Foundation-of-RL"><img src="assets/readme/books/7-2-1.webp" width="25%" align="top" alt="Mathematical Foundations of Reinforcement Learning" title="Mathematical Foundations of Reinforcement Learning"></a><a href="https://www.distributional-rl.org/"><img src="assets/readme/books/7-2-2.webp" width="25%" align="top" alt="Distributional Reinforcement Learning" title="Distributional Reinforcement Learning"></a><a href="https://geometricdeeplearning.com/"><img src="assets/readme/books/7-2-3.webp" width="25%" align="top" alt="Geometric Deep Learning" title="Geometric Deep Learning"></a><a href="https://matheusfacure.github.io/python-causality-handbook/"><img src="assets/readme/books/7-2-4.webp" width="25%" align="top" alt="Causal Inference for the Brave and True" title="Causal Inference for the Brave and True"></a>
-<a href="https://www.nature.com/articles/s41586-021-03819-2"><img src="assets/readme/books/7-3-1.webp" width="25%" align="top" alt="AlphaFold" title="AlphaFold"></a><a href="https://arxiv.org/abs/2212.12794"><img src="assets/readme/books/7-3-2.webp" width="25%" align="top" alt="GraphCast" title="GraphCast"></a><a href="https://arxiv.org/abs/2405.13063"><img src="assets/readme/books/7-3-3.webp" width="25%" align="top" alt="Aurora: A Foundation Model for the Earth System" title="Aurora: A Foundation Model for the Earth System"></a><a href="library/nist-ai-100-1-risk-management-framework.pdf"><img src="assets/readme/books/7-3-4.webp" width="25%" align="top" alt="AI Risk Management Framework 1.0" title="AI Risk Management Framework 1.0"></a>
+<a href="https://www.nature.com/articles/s41586-021-03819-2.pdf"><img src="assets/readme/books/7-3-1.webp" width="25%" align="top" alt="AlphaFold" title="AlphaFold"></a><a href="https://arxiv.org/pdf/2212.12794"><img src="assets/readme/books/7-3-2.webp" width="25%" align="top" alt="GraphCast" title="GraphCast"></a><a href="library/aurora.pdf"><img src="assets/readme/books/7-3-3.webp" width="25%" align="top" alt="Aurora: A Foundation Model for the Earth System" title="Aurora: A Foundation Model for the Earth System"></a><a href="library/nist-ai-100-1-risk-management-framework.pdf"><img src="assets/readme/books/7-3-4.webp" width="25%" align="top" alt="AI Risk Management Framework 1.0" title="AI Risk Management Framework 1.0"></a>
 </p>
 
 ### 开放资源
@@ -3519,7 +3519,7 @@ CNN、GAN、RNN、GNN，以及让训练真正收敛的优化与调参经验。
 | 资源 | 作者 | 适合什么时候读 |
 | --- | --- | --- |
 | [Spinning Up in Deep RL](https://spinningup.openai.com/) | OpenAI | 动手实现深度强化学习 |
-| [A Cookbook of Self-Supervised Learning](https://arxiv.org/abs/2304.12210) | Balestriero 等 | 进入自监督与对比学习 |
+| [A Cookbook of Self-Supervised Learning](library/ssl-cookbook.pdf) | Balestriero 等 | 进入自监督与对比学习 |
 | [A Gentle Introduction to Graph Neural Networks](https://distill.pub/2021/gnn-intro/) | Distill | 用交互图理解图神经网络 |
 | [Mathematical Foundations of Reinforcement Learning](https://github.com/MathFoundationRL/Book-Mathematical-Foundation-of-RL) | 赵世钰 | 强化学习数学基础中文/英文开源书与视频 |
 | [Distributional Reinforcement Learning](https://www.distributional-rl.org/) | Bellemare 等 | 分布式强化学习理论权威开源书 |
@@ -3532,17 +3532,17 @@ CNN、GAN、RNN、GNN，以及让训练真正收敛的优化与调参经验。
 | 论文 | 年份 | 带来了什么 |
 | --- | :---: | --- |
 | [AlphaFold](https://www.nature.com/articles/s41586-021-03819-2) | 2021 | 高精度预测蛋白质结构 |
-| [Pangu-Weather](https://www.nature.com/articles/s41586-023-06185-3)（[预印本](https://arxiv.org/abs/2211.02556)） | 2023 | 三维神经网络做中期天气预报 |
-| [GraphCast](https://arxiv.org/abs/2212.12794) | 2022 | 用图神经网络做全球预报 |
-| [Aurora: A Foundation Model for the Earth System](https://arxiv.org/abs/2405.13063) | 2024 | 天气、海浪与空气质量共用一个基础模型 |
-| [AlphaEarth Foundations](https://arxiv.org/abs/2507.22291) | 2025 | 把多源遥感数据压缩成通用嵌入 |
+| [Pangu-Weather](https://www.nature.com/articles/s41586-023-06185-3)（[预印本](library/pangu-weather.pdf)） | 2023 | 三维神经网络做中期天气预报 |
+| [GraphCast](https://arxiv.org/pdf/2212.12794) | 2022 | 用图神经网络做全球预报 |
+| [Aurora: A Foundation Model for the Earth System](library/aurora.pdf) | 2024 | 天气、海浪与空气质量共用一个基础模型 |
+| [AlphaEarth Foundations](library/alphaearth.pdf) | 2025 | 把多源遥感数据压缩成通用嵌入 |
 | [AlphaFold 3](https://www.nature.com/articles/s41586-024-07487-w) | 2024 | 预测蛋白质/核酸/配体复合结构 |
-| [FourCastNet](https://arxiv.org/abs/2202.11214) | 2022 | 自适应傅里叶神经算子全球气象预报 |
-| [ClimaX](https://arxiv.org/abs/2301.10343) | 2023 | 通用天气与气候多任务基础模型 |
+| [FourCastNet](library/fourcastnet.pdf) | 2022 | 自适应傅里叶神经算子全球气象预报 |
+| [ClimaX](library/climax.pdf) | 2023 | 通用天气与气候多任务基础模型 |
 | [NeuralGCM](https://www.nature.com/articles/s41586-024-07744-y) | 2024 | 可微大气环流物理+AI 混合模型 |
-| [GenCast](https://arxiv.org/abs/2412.15863) | 2024 | 概率集合扩散全球气象预报 |
-| [Prithvi WxC](https://arxiv.org/abs/2411.05420) | 2024 | NASA/IBM 23 亿参数气象气候基础模型 |
-| [Fourier Neural Operator (FNO)](https://arxiv.org/abs/2010.08895) | 2020 | 学习偏微分方程解算子的神经网络 |
+| [GenCast](library/gencast.pdf) | 2024 | 概率集合扩散全球气象预报 |
+| [Prithvi WxC](library/prithvi-wxc.pdf) | 2024 | NASA/IBM 23 亿参数气象气候基础模型 |
+| [Fourier Neural Operator (FNO)](library/fno.pdf) | 2020 | 学习偏微分方程解算子的神经网络 |
 | [DeepONet](https://arxiv.org/abs/1910.03193) | 2019 | 基于通用算子逼近定理的神经算子（[PDF](library/deeponet-2019.pdf)） |
 | [Chronos](https://arxiv.org/abs/2403.07815) | 2024 | 通用时间序列基础模型（[PDF](library/chronos-2024.pdf)） |
 
@@ -3686,37 +3686,37 @@ CNN、GAN、RNN、GNN，以及让训练真正收敛的优化与调参经验。
 
 - [CleanRL](https://github.com/vwxyzjn/cleanrl)：高可读单文件 PPO/SAC/DQN/TD3 实现
 - [Gymnasium](https://gymnasium.farama.org/)：标准强化学习环境接口
-- [DreamerV3 (arXiv:2301.04104)](https://arxiv.org/abs/2301.04104)：无需调参的通用世界模型智能体
-- [Decision Transformer (arXiv:2106.01345)](https://arxiv.org/abs/2106.01345)：将离线强化学习建模为序列预测
+- [DreamerV3 (arXiv:2301.04104)](library/dreamerv3.pdf)：无需调参的通用世界模型智能体
+- [Decision Transformer (arXiv:2106.01345)](https://arxiv.org/pdf/2106.01345)：将离线强化学习建模为序列预测
 - [Stable-Baselines3](https://stable-baselines3.readthedocs.io/)：可靠的 PyTorch 强化学习算法库
 - [Ray RLlib](https://docs.ray.io/en/latest/rllib/)：可扩展分布式强化学习框架
-- [Decision Mamba: Reinforcement Learning via Sequence Modeling with Selective State Spaces](https://arxiv.org/abs/2403.19925) · [Code](https://github.com/toshihiro-ota/decision-mamba)
-- [Hierarchical Decision Mamba](https://arxiv.org/abs/2405.07943) · [Code](https://github.com/meowatthemoon/HierarchicalDecisionMamba)
-- [Is Mamba Compatible with Trajectory Optimization in Offline Reinforcement Learning?](https://arxiv.org/abs/2405.12094)
-- [Deciphering Movement: Unified Trajectory Generation Model for Multi-Agent](https://arxiv.org/abs/2405.17680) · [Code](https://github.com/colorfulfuture/UniTraj-pytorch)
-- [Decision Mamba: Reinforcement Learning via Hybrid Selective Sequence Modeling](https://arxiv.org/abs/2406.00079)
-- [Mamba as Decision Maker: Exploring Multi-scale Sequence Modeling in Offline Reinforcement Learni](https://arxiv.org/abs/2406.02013) · [Code](https://github.com/AndyCao1125/MambaDM)
-- [RoboMamba: Multimodal State Space Model for Efficient Robot Reasoning and Manipulation](https://arxiv.org/abs/2406.04339) · [Code](https://github.com/lmzpai/roboMamba)
-- [Decision Mamba: A Multi-Grained State Space Model with Self-Evolution Regularization for Offline](https://arxiv.org/abs/2406.05427)
-- [MaIL: Improving Imitation Learning with Mamba](https://arxiv.org/abs/2406.08234)
-- [KalMamba: Towards Efficient Probabilistic State Space Models for RL under Uncertainty](https://arxiv.org/abs/2406.15131)
-- [Context-aware Mamba-based Reinforcement Learning for social robot navigation](https://arxiv.org/abs/2408.02661)
-- [PTrajM: Efficient and Semantic-rich Trajectory Learning with Pretrained Trajectory-Mamba](https://arxiv.org/abs/2408.04916)
-- [Mamba as a motion encoder for robotic imitation learning](https://arxiv.org/abs/2409.02636)
-- [Uncertainty Representations in State-Space Layers for Deep Reinforcement Learning under Partial ](https://arxiv.org/abs/2409.16824)
-- [Decision Transformer vs. Decision Mamba: Analysing the Complexity of Sequential Decision Making ](https://arxiv.org/abs/2412.00725)
-- [Learning Local Causal World Models with State Space Models and Attention](https://arxiv.org/abs/2505.02074)
-- [MTIL: Encoding Full History with Mamba for Temporal Imitation Learning](https://arxiv.org/abs/2505.12410) · [Code](https://github.com/yulinzhouZYL/MTIL)
+- [Decision Mamba: Reinforcement Learning via Sequence Modeling with Selective State Spaces](https://arxiv.org/pdf/2403.19925) · [Code](https://github.com/toshihiro-ota/decision-mamba)
+- [Hierarchical Decision Mamba](https://arxiv.org/pdf/2405.07943) · [Code](https://github.com/meowatthemoon/HierarchicalDecisionMamba)
+- [Is Mamba Compatible with Trajectory Optimization in Offline Reinforcement Learning?](https://arxiv.org/pdf/2405.12094)
+- [Deciphering Movement: Unified Trajectory Generation Model for Multi-Agent](https://arxiv.org/pdf/2405.17680) · [Code](https://github.com/colorfulfuture/UniTraj-pytorch)
+- [Decision Mamba: Reinforcement Learning via Hybrid Selective Sequence Modeling](https://arxiv.org/pdf/2406.00079)
+- [Mamba as Decision Maker: Exploring Multi-scale Sequence Modeling in Offline Reinforcement Learni](https://arxiv.org/pdf/2406.02013) · [Code](https://github.com/AndyCao1125/MambaDM)
+- [RoboMamba: Multimodal State Space Model for Efficient Robot Reasoning and Manipulation](https://arxiv.org/pdf/2406.04339) · [Code](https://github.com/lmzpai/roboMamba)
+- [Decision Mamba: A Multi-Grained State Space Model with Self-Evolution Regularization for Offline](https://arxiv.org/pdf/2406.05427)
+- [MaIL: Improving Imitation Learning with Mamba](https://arxiv.org/pdf/2406.08234)
+- [KalMamba: Towards Efficient Probabilistic State Space Models for RL under Uncertainty](https://arxiv.org/pdf/2406.15131)
+- [Context-aware Mamba-based Reinforcement Learning for social robot navigation](https://arxiv.org/pdf/2408.02661)
+- [PTrajM: Efficient and Semantic-rich Trajectory Learning with Pretrained Trajectory-Mamba](https://arxiv.org/pdf/2408.04916)
+- [Mamba as a motion encoder for robotic imitation learning](https://arxiv.org/pdf/2409.02636)
+- [Uncertainty Representations in State-Space Layers for Deep Reinforcement Learning under Partial ](https://arxiv.org/pdf/2409.16824)
+- [Decision Transformer vs. Decision Mamba: Analysing the Complexity of Sequential Decision Making ](https://arxiv.org/pdf/2412.00725)
+- [Learning Local Causal World Models with State Space Models and Attention](https://arxiv.org/pdf/2505.02074)
+- [MTIL: Encoding Full History with Mamba for Temporal Imitation Learning](https://arxiv.org/pdf/2505.12410) · [Code](https://github.com/yulinzhouZYL/MTIL)
 
 </details>
 
 <details>
 <summary><b>具身智能、机器人与世界模型（Embodied AI &amp; World Models）</b>（42 个链接）</summary>
 
-- [OpenVLA (arXiv:2406.09246)](https://arxiv.org/abs/2406.09246)：开源 7B 视觉-语言-动作机器人模型
+- [OpenVLA (arXiv:2406.09246)](library/openvla.pdf)：开源 7B 视觉-语言-动作机器人模型
 - [LeRobot (Hugging Face)](https://github.com/huggingface/lerobot)：开源真实世界机器人学习工具包
 - [Diffusion Policy](https://github.com/real-stanford/diffusion_policy)：将机器人动作策略建模为条件扩散
-- [pi0 (arXiv:2410.24164)](https://arxiv.org/abs/2410.24164)：Physical Intelligence 通用机器人流模型
+- [pi0 (arXiv:2410.24164)](library/pi0.pdf)：Physical Intelligence 通用机器人流模型
 - [MuJoCo](https://mujoco.org/)：高效开源物理仿真引擎
 - [NVIDIA Isaac Lab](https://isaac-sim.github.io/IsaacLab/)：GPU 并行机器人强化学习仿真
 - [Awesome-LLM-Robotics](https://github.com/GT-RIPL/Awesome-LLM-Robotics)：大模型驱动机器人论文总览
@@ -3761,12 +3761,12 @@ CNN、GAN、RNN、GNN，以及让训练真正收敛的优化与调参经验。
 <details>
 <summary><b>天气、气候与地球系统基础模型论文</b>（85 个链接）</summary>
 
-- [WeatherGFM: Learning A Weather Generalist Foundation Model via In-context Learning (2024)](https://arxiv.org/abs/2409.13598)
-- [W-MAE: Pre-Trained Weather Model with Masked Autoencoder for Multi-Variable Weather Forecasting (2023)](https://arxiv.org/abs/2304.08754)
-- [FengWu: Pushing the Skillful Global Medium-range Weather Forecast beyond 10 Days Lead (2023)](https://arxiv.org/abs/2304.02948)
-- [FuXi: A cascade machine learning forecasting system for 15-day global weather forecast (2023)](https://arxiv.org/abs/2306.12873)
-- [OceanGPT: A Large Language Model for Ocean Science Tasks (2023)](https://arxiv.org/abs/2310.02031)
-- [MotionRNN: A Flexible Model for Video Prediction with Spacetime-Varying Motions (2021)](https://arxiv.org/abs/2103.02243)
+- [WeatherGFM: Learning A Weather Generalist Foundation Model via In-context Learning (2024)](https://arxiv.org/pdf/2409.13598)
+- [W-MAE: Pre-Trained Weather Model with Masked Autoencoder for Multi-Variable Weather Forecasting (2023)](https://arxiv.org/pdf/2304.08754)
+- [FengWu: Pushing the Skillful Global Medium-range Weather Forecast beyond 10 Days Lead (2023)](https://arxiv.org/pdf/2304.02948)
+- [FuXi: A cascade machine learning forecasting system for 15-day global weather forecast (2023)](https://arxiv.org/pdf/2306.12873)
+- [OceanGPT: A Large Language Model for Ocean Science Tasks (2023)](https://arxiv.org/pdf/2310.02031)
+- [MotionRNN: A Flexible Model for Video Prediction with Spacetime-Varying Motions (2021)](https://arxiv.org/pdf/2103.02243)
 - [Convolutional LSTM Network: A Machine Learning Approach for Precipitation Nowcasting (2015)](https://proceedings.neurips.cc/paper/2015/hash/07563a3fe3bbe7e3ba84431ad9d055af-Abstract.html)
 - [Understanding the role of weather data for earth surface forecasting using a convlstm-based mode (2023)](https://openaccess.thecvf.com/content/CVPR2022W/EarthVision/papers/Diaconu_Understanding_the_Role_of_Weather_Data_for_Earth_Surface_Forecasting_CVPRW_2022_paper.pdf)
 - [Spatio-temporal weather forecasting and attention mechanism on convolutional lstms (2021)](https://www.academia.edu/download/93935645/2102.00696v1.pdf)
@@ -3777,75 +3777,75 @@ CNN、GAN、RNN、GNN，以及让训练真正收敛的优化与调参经验。
 - [A generative adversarial gated recurrent unit model for precipitation nowcasting (2019)](https://ieeexplore.ieee.org/abstract/document/8777193)
 - [Stochastic Super-Resolution for Downscaling Time-Evolving Atmospheric Fields With a Generative A (2020)](https://ieeexplore.ieee.org/abstract/document/9246532)
 - [Swin Transformer: Hierarchical Vision Transformer Using Shifted Windows (2021)](https://openaccess.thecvf.com/content/ICCV2021/html/Liu_Swin_Transformer_Hierarchical_Vision_Transformer_Using_Shifted_Windows_ICCV_2021_paper)
-- [SEEDS: Emulation of Weather Forecast Ensembles with Diffusion Models (2023)](https://arxiv.org/abs/2306.14066)
-- [DiTTO: Diffusion-inspired Temporal Transformer Operator (2023)](https://arxiv.org/abs/2307.09072)
-- [PreDiff: Precipitation Nowcasting with Latent Diffusion Models (2023)](https://arxiv.org/abs/2307.10422)
-- [Latent diffusion models for generative precipitation nowcasting with accurate uncertainty quanti (2023)](https://arxiv.org/abs/2304.12891)
-- [ClimART: A Benchmark Dataset for Emulating Atmospheric Radiative Transfer in Weather and Climate (2021)](https://arxiv.org/abs/2111.14671)
-- [PDE-Refiner: Achieving Accurate Long Rollouts with Neural PDE Solvers (2023)](https://arxiv.org/abs/2308.05732)
-- [Diffusion Models for High-Resolution Solar Forecasts (2023)](https://arxiv.org/abs/2302.00170)
-- [Generative Residual Diffusion Modeling for Km-scale Atmospheric Downscaling (2023)](https://arxiv.org/abs/2309.15214)
-- [Unsupervised Representation Learning with Deep Convolutional Generative Adversarial Networks (2015)](https://arxiv.org/abs/1511.06434)
-- [Large Scale GAN Training for High Fidelity Natural Image Synthesis (2018)](https://arxiv.org/abs/1809.11096)
-- [Progressive Growing of GANs for Improved Quality, Stability, and Variation (2018)](https://arxiv.org/abs/1710.10196)
-- [Generative modeling of spatio-temporal weather patterns with extreme event conditioning (2021)](https://arxiv.org/abs/2104.12469)
+- [SEEDS: Emulation of Weather Forecast Ensembles with Diffusion Models (2023)](https://arxiv.org/pdf/2306.14066)
+- [DiTTO: Diffusion-inspired Temporal Transformer Operator (2023)](https://arxiv.org/pdf/2307.09072)
+- [PreDiff: Precipitation Nowcasting with Latent Diffusion Models (2023)](https://arxiv.org/pdf/2307.10422)
+- [Latent diffusion models for generative precipitation nowcasting with accurate uncertainty quanti (2023)](https://arxiv.org/pdf/2304.12891)
+- [ClimART: A Benchmark Dataset for Emulating Atmospheric Radiative Transfer in Weather and Climate (2021)](https://arxiv.org/pdf/2111.14671)
+- [PDE-Refiner: Achieving Accurate Long Rollouts with Neural PDE Solvers (2023)](https://arxiv.org/pdf/2308.05732)
+- [Diffusion Models for High-Resolution Solar Forecasts (2023)](https://arxiv.org/pdf/2302.00170)
+- [Generative Residual Diffusion Modeling for Km-scale Atmospheric Downscaling (2023)](https://arxiv.org/pdf/2309.15214)
+- [Unsupervised Representation Learning with Deep Convolutional Generative Adversarial Networks (2015)](https://arxiv.org/pdf/1511.06434)
+- [Large Scale GAN Training for High Fidelity Natural Image Synthesis (2018)](https://arxiv.org/pdf/1809.11096)
+- [Progressive Growing of GANs for Improved Quality, Stability, and Variation (2018)](https://arxiv.org/pdf/1710.10196)
+- [Generative modeling of spatio-temporal weather patterns with extreme event conditioning (2021)](https://arxiv.org/pdf/2104.12469)
 - [Skilful precipitation nowcasting using deep generative models of radar (2021)](https://www.nature.com/articles/s41586-021-03854-z)
 - [SPATE-GAN: Improved Generative Modeling of Dynamic Spatio-Temporal Patterns with an Autoregressi (2022)](https://ojs.aaai.org/index.php/AAAI/article/view/20375)
 - [Physically constrained generative adversarial networks for improving precipitation fields from E (2022)](https://www.nature.com/articles/s42256-022-00540-1)
 - [Producing realistic climate data with generative adversarial networks (2021)](https://npg.copernicus.org/articles/28/347/2021/npg-28-347-2021-discussion.html)
-- [TemperatureGAN: Generative Modeling of Regional Atmospheric Temperatures (2023)](https://arxiv.org/abs/2306.17248)
-- [A Generative Adversarial Network for Climate Tipping Point Discovery (TIP-GAN) (2023)](https://arxiv.org/abs/2302.10274)
-- [Physically-Consistent Generative Adversarial Networks for Coastal Flood Visualization (2021)](https://arxiv.org/abs/2104.04785)
-- [Transformer-based nowcasting of radar composites from satellite images for severe weather (2023)](https://arxiv.org/abs/2310.19515)
-- [Towards physically consistent data-driven weather forecasting: Integrating data assimilation wit (2021)](https://arxiv.org/abs/2103.09360)
-- [TENT: Tensorized Encoder Transformer for Temperature Forecasting (2021)](https://arxiv.org/abs/2106.14742)
-- [Improving medium-range ensemble weather forecasts with hierarchical ensemble transformers (2023)](https://arxiv.org/abs/2303.17195)
-- [CliMedBERT: A Pre-trained Language Model for Climate and Health-related Text (2022)](https://arxiv.org/abs/2212.00689)
-- [ClimateBERT-NetZero: Detecting and Assessing Net Zero and Reduction Targets (2023)](https://arxiv.org/abs/2310.08096)
-- [Fine-tuning ClimateBert transformer with ClimaText for the disclosure analysis of climate-relate (2023)](https://arxiv.org/abs/2303.13373)
-- [ClimateNLP: Analyzing Public Sentiment Towards Climate Change Using Natural Language Processing (2023)](https://arxiv.org/abs/2310.08099)
-- [Evaluating TCFD Reporting: A New Application of Zero-Shot Analysis to Climate-Related Financial  (2023)](https://arxiv.org/abs/2302.00326)
-- [Enhancing Large Language Models with Climate Resources (2023)](https://arxiv.org/abs/2304.00116)
+- [TemperatureGAN: Generative Modeling of Regional Atmospheric Temperatures (2023)](https://arxiv.org/pdf/2306.17248)
+- [A Generative Adversarial Network for Climate Tipping Point Discovery (TIP-GAN) (2023)](https://arxiv.org/pdf/2302.10274)
+- [Physically-Consistent Generative Adversarial Networks for Coastal Flood Visualization (2021)](https://arxiv.org/pdf/2104.04785)
+- [Transformer-based nowcasting of radar composites from satellite images for severe weather (2023)](https://arxiv.org/pdf/2310.19515)
+- [Towards physically consistent data-driven weather forecasting: Integrating data assimilation wit (2021)](https://arxiv.org/pdf/2103.09360)
+- [TENT: Tensorized Encoder Transformer for Temperature Forecasting (2021)](https://arxiv.org/pdf/2106.14742)
+- [Improving medium-range ensemble weather forecasts with hierarchical ensemble transformers (2023)](https://arxiv.org/pdf/2303.17195)
+- [CliMedBERT: A Pre-trained Language Model for Climate and Health-related Text (2022)](https://arxiv.org/pdf/2212.00689)
+- [ClimateBERT-NetZero: Detecting and Assessing Net Zero and Reduction Targets (2023)](https://arxiv.org/pdf/2310.08096)
+- [Fine-tuning ClimateBert transformer with ClimaText for the disclosure analysis of climate-relate (2023)](https://arxiv.org/pdf/2303.13373)
+- [ClimateNLP: Analyzing Public Sentiment Towards Climate Change Using Natural Language Processing (2023)](https://arxiv.org/pdf/2310.08099)
+- [Evaluating TCFD Reporting: A New Application of Zero-Shot Analysis to Climate-Related Financial  (2023)](https://arxiv.org/pdf/2302.00326)
+- [Enhancing Large Language Models with Climate Resources (2023)](https://arxiv.org/pdf/2304.00116)
 - [ENSO-GTC: ENSO Deep Learning Forecast Model With a Global Spatial-Temporal Teleconnection Couple (2022)](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2022MS003132)
-- [Forecasting Global Weather with Graph Neural Networks (2022)](https://arxiv.org/abs/2202.07575)
+- [Forecasting Global Weather with Graph Neural Networks (2022)](https://arxiv.org/pdf/2202.07575)
 - [GE-STDGN: a novel spatio-temporal weather prediction model based on graph evolution (2022)](https://link.springer.com/article/10.1007/s10489-021-02824-2)
-- [Convolutional GRU Network for Seasonal Prediction of the El Niño-Southern Oscillation (2023)](https://arxiv.org/abs/2306.10443)
+- [Convolutional GRU Network for Seasonal Prediction of the El Niño-Southern Oscillation (2023)](https://arxiv.org/pdf/2306.10443)
 - [A Low Rank Weighted Graph Convolutional Approach to Weather Prediction (2018)](https://ieeexplore.ieee.org/abstract/document/8594887)
-- [Graph-based Neural Weather Prediction for Limited Area Modeling (2023)](https://arxiv.org/abs/2309.17370)
-- [Prompt Federated Learning for Weather Forecasting: Toward Foundation Models on Meteorological Da (2023)](https://arxiv.org/abs/2301.09152)
-- [Spatial-temporal Prompt Learning for Federated Weather Forecasting (2023)](https://arxiv.org/abs/2305.14244)
-- [An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale (2020)](https://arxiv.org/abs/2010.11929)
+- [Graph-based Neural Weather Prediction for Limited Area Modeling (2023)](https://arxiv.org/pdf/2309.17370)
+- [Prompt Federated Learning for Weather Forecasting: Toward Foundation Models on Meteorological Da (2023)](https://arxiv.org/pdf/2301.09152)
+- [Spatial-temporal Prompt Learning for Federated Weather Forecasting (2023)](https://arxiv.org/pdf/2305.14244)
+- [An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale (2020)](library/vit.pdf)
 - [TeleViT: Teleconnection-Driven Transformers Improve Subseasonal to Seasonal Wildfire Forecasting (2023)](https://openaccess.thecvf.com/content/ICCV2023W/AIHADR/html/Prapas_TeleViT_Teleconnection-Driven_Transformers_Improve_Subseasonal_to_Seasonal_Wildfire_Forecasting_ICCVW_2023_paper.html)
-- [FuXi-Extreme: Improving extreme rainfall and wind forecasts with diffusion model (2023)](https://arxiv.org/abs/2310.19822)
+- [FuXi-Extreme: Improving extreme rainfall and wind forecasts with diffusion model (2023)](https://arxiv.org/pdf/2310.19822)
 - [Denoising Diffusion Probabilistic Models (2020)](https://proceedings.neurips.cc/paper/2020/hash/4c5bcfec8584af0d967f1ab10179ca4b-Abstract.html)
 - [Masked Autoencoders Are Scalable Vision Learners (2022)](https://openaccess.thecvf.com/content/CVPR2022/html/He_Masked_Autoencoders_Are_Scalable_Vision_Learners_CVPR_2022_paper)
 - [Masked Autoencoders As Spatiotemporal Learners (2022)](https://proceedings.neurips.cc/paper_files/paper/2022/hash/e97d1081481a4017df96b51be31001d3-Abstract-Conference.html)
-- [DYffusion: A Dynamics-informed Diffusion Model for Spatiotemporal Forecasting (2023)](https://arxiv.org/abs/2306.01984)
+- [DYffusion: A Dynamics-informed Diffusion Model for Spatiotemporal Forecasting (2023)](https://arxiv.org/pdf/2306.01984)
 - [Enhancing Spatial Variability Representation of Radar Nowcasting with Generative Adversarial Net (2023)](https://www.mdpi.com/2072-4292/15/13/3306)
 - [NowCasting-Nets: Representation Learning to Mitigate Latency Gap of Satellite Precipitation Prod (2022)](https://ieeexplore.ieee.org/abstract/document/9732949)
 - [Broad-UNet: Multi-scale feature learning for nowcasting tasks (2021)](https://www.sciencedirect.com/science/article/pii/S089360802100349X)
 - [PFST-LSTM: A SpatioTemporal LSTM Model With Pseudoflow Prediction for Precipitation Nowcasting (2020)](https://github.com/luochuyao/PFST-LSTM)
-- [TempEE: Temporal-Spatial Parallel Transformer for Radar Echo Extrapolation Beyond Auto-Regressio (2023)](https://arxiv.org/abs/2304.14131)
+- [TempEE: Temporal-Spatial Parallel Transformer for Radar Echo Extrapolation Beyond Auto-Regressio (2023)](https://arxiv.org/pdf/2304.14131)
 - [Rainformer: Features Extraction Balanced Network for Radar-Based Precipitation Nowcasting (2022)](https://ieeexplore.ieee.org/abstract/document/9743916)
-- [PTCT: Patches with 3D-Temporal Convolutional Transformer Network for Precipitation Nowcasting (2021)](https://arxiv.org/abs/2112.01085)
-- [Metnet: A neural weather model for precipitation forecasting (2020)](https://arxiv.org/abs/2003.12140)
-- [BRIGHT: A globally distributed multimodal building damage assessment dataset with very-high-reso (2025)](https://arxiv.org/abs/2501.06019)
-- [WEATHER-5K: A Large-scale Global Station Weather Dataset Towards Comprehensive Time-series Forec (2024)](https://arxiv.org/abs/2406.14399)
-- [ClimateSet: A Large-Scale Climate Model Dataset for Machine Learning (2023)](https://arxiv.org/abs/2311.03721)
-- [Weather2K: A Multivariate Spatio-Temporal Benchmark Dataset for Meteorological Forecasting Based (2023)](https://arxiv.org/abs/2302.10493)
+- [PTCT: Patches with 3D-Temporal Convolutional Transformer Network for Precipitation Nowcasting (2021)](https://arxiv.org/pdf/2112.01085)
+- [Metnet: A neural weather model for precipitation forecasting (2020)](https://arxiv.org/pdf/2003.12140)
+- [BRIGHT: A globally distributed multimodal building damage assessment dataset with very-high-reso (2025)](https://arxiv.org/pdf/2501.06019)
+- [WEATHER-5K: A Large-scale Global Station Weather Dataset Towards Comprehensive Time-series Forec (2024)](https://arxiv.org/pdf/2406.14399)
+- [ClimateSet: A Large-Scale Climate Model Dataset for Machine Learning (2023)](https://arxiv.org/pdf/2311.03721)
+- [Weather2K: A Multivariate Spatio-Temporal Benchmark Dataset for Meteorological Forecasting Based (2023)](https://arxiv.org/pdf/2302.10493)
 - [ClimateBench v1.0: A Benchmark for Data-Driven Climate Projections (2022)](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2021MS002954)
 - [WeatherBench: A Benchmark Data Set for Data-Driven Weather Forecasting (2020)](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2020MS002203)
-- [WeatherBench 2: A benchmark for the next generation of data-driven global weather models (2023)](https://arxiv.org/abs/2308.15560)
-- [ClimateLearn: Benchmarking Machine Learning for Weather and Climate Modeling (2023)](https://arxiv.org/abs/2307.01909)
-- [Digital Typhoon: Long-term Satellite Image Dataset for the Spatio-Temporal Modeling of Tropical  (2023)](https://arxiv.org/abs/2311.02665)
+- [WeatherBench 2: A benchmark for the next generation of data-driven global weather models (2023)](https://arxiv.org/pdf/2308.15560)
+- [ClimateLearn: Benchmarking Machine Learning for Weather and Climate Modeling (2023)](https://arxiv.org/pdf/2307.01909)
+- [Digital Typhoon: Long-term Satellite Image Dataset for the Spatio-Temporal Modeling of Tropical  (2023)](https://arxiv.org/pdf/2311.02665)
 - [EarthNet2021: A Large-Scale Dataset and Challenge for Earth Surface Forecasting as a Guided Vide (2021)](https://openaccess.thecvf.com/content/CVPR2021W/EarthVision/html/Requena-Mesa_EarthNet2021_A_Large-Scale_Dataset_and_Challenge_for_Earth_Surface_Forecasting_CVPRW_2021_paper.html)
-- [IowaRain: A Statewide Rain Event Dataset Based on Weather Radars and Quantitative Precipitation  (2021)](https://arxiv.org/abs/2107.03432)
+- [IowaRain: A Statewide Rain Event Dataset Based on Weather Radars and Quantitative Precipitation  (2021)](https://arxiv.org/pdf/2107.03432)
 - [ExtremeWeather: A large-scale climate dataset for semi-supervised detection, localization, and u (2017)](https://proceedings.neurips.cc/paper_files/paper/2017/hash/519c84155964659375821f7ca576f095-Abstract.html)
-- [Benchmark Dataset for Precipitation Forecasting by Post-Processing the Numerical Weather Predict (2022)](https://arxiv.org/abs/2206.15241)
-- [PostRainBench: A comprehensive benchmark and a new model for precipitation forecasting (2023)](https://arxiv.org/abs/2310.02676)
+- [Benchmark Dataset for Precipitation Forecasting by Post-Processing the Numerical Weather Predict (2022)](https://arxiv.org/pdf/2206.15241)
+- [PostRainBench: A comprehensive benchmark and a new model for precipitation forecasting (2023)](https://arxiv.org/pdf/2310.02676)
 - [RAIN-F+: The Data-Driven Precipitation Prediction Model for Integrated Weather Observations (2021)](https://www.mdpi.com/2072-4292/13/18/3627)
-- [CLIMATE-FEVER: A Dataset for Verification of Real-World Climate Claims (2021)](https://arxiv.org/abs/2012.00614)
-- [ClimaText: A Dataset for Climate Change Topic Detection (2020)](https://arxiv.org/abs/2012.00483)
+- [CLIMATE-FEVER: A Dataset for Verification of Real-World Climate Claims (2021)](https://arxiv.org/pdf/2012.00614)
+- [ClimaText: A Dataset for Climate Change Topic Detection (2020)](https://arxiv.org/pdf/2012.00483)
 
 </details>
 
@@ -3858,19 +3858,19 @@ CNN、GAN、RNN、GNN，以及让训练真正收敛的优化与调参经验。
 - [Flower 联邦学习框架](https://flower.ai/)：易用可扩展的联邦学习平台
 - [ESM (Meta Protein LM)](https://github.com/facebookresearch/esm)：蛋白质语言模型与结构预测
 - [RFdiffusion](https://github.com/RosettaCommons/RFdiffusion)：基于扩散的从头蛋白质设计
-- [:star: Knowledge Distillation of Large Language Models (https://arxiv.org/abs/2306.08543) Yuxian](https://arxiv.org/abs/2306.08543) · [Code](https://github.com/microsoft/LMOps/tree/main/minillm)
-- [() Self-Evolution Knowledge Distillation for LLM-based Machine Translation (https://arxiv.org/ab](https://arxiv.org/abs/2412.15303)
-- [Large Language Models Compression via Low-Rank Feature Distillation (https://arxiv.org/abs/2412.](https://arxiv.org/abs/2412.16719)
+- [:star: Knowledge Distillation of Large Language Models (https://arxiv.org/abs/2306.08543) Yuxian](https://arxiv.org/pdf/2306.08543) · [Code](https://github.com/microsoft/LMOps/tree/main/minillm)
+- [() Self-Evolution Knowledge Distillation for LLM-based Machine Translation (https://arxiv.org/ab](https://arxiv.org/pdf/2412.15303)
+- [Large Language Models Compression via Low-Rank Feature Distillation (https://arxiv.org/abs/2412.](https://arxiv.org/pdf/2412.16719)
 - [(https://github.com/HITSZ-HLT/FSA-Distillation) Distilling Fine-grained Sentiment Understanding ](https://github.com/HITSZ-HLT/FSA-Distillation)
 - [(https://github.com/alonso130r/knowledge-distillation) Enhancing Knowledge Distillation for LLMs](https://github.com/alonso130r/knowledge-distillation)
-- [Improving Mathematical Reasoning Capabilities of Small Language Models via Feedback-Driven Disti](https://arxiv.org/abs/2411.14698)
+- [Improving Mathematical Reasoning Capabilities of Small Language Models via Feedback-Driven Disti](https://arxiv.org/pdf/2411.14698)
 - [(https://github.com/kaistai/GenPI) Generative Prompt Internalization (https://arxiv.org/abs/2411](https://github.com/kaistai/GenPI)
-- [SWITCH: Studying with Teacher for Knowledge Distillation of Large Language Models (https://arxiv](https://arxiv.org/abs/2410.19503)
+- [SWITCH: Studying with Teacher for Knowledge Distillation of Large Language Models (https://arxiv](https://arxiv.org/pdf/2410.19503)
 - [(https://github.com/jdeschena/sdtt) Beyond Autoregression: Fast LLMs via Self-Distillation Throu](https://github.com/jdeschena/sdtt)
-- [Pre-training Distillation for Large Language Models: A Design Space Exploration (https://arxiv.o](https://arxiv.org/abs/2410.16215)
+- [Pre-training Distillation for Large Language Models: A Design Space Exploration (https://arxiv.o](https://arxiv.org/pdf/2410.16215)
 - [(https://github.com/thu-coai/MiniPLM) MiniPLM: Knowledge Distillation for Pre-Training Language ](https://github.com/thu-coai/MiniPLM)
-- [Speculative Knowledge Distillation: Bridging the Teacher-Student Gap Through Interleaved Samplin](https://arxiv.org/abs/2410.11325)
-- [Evolutionary Contrastive Distillation for Language Model Alignment (https://arxiv.org/abs/2410.0](https://arxiv.org/abs/2410.07513)
+- [Speculative Knowledge Distillation: Bridging the Teacher-Student Gap Through Interleaved Samplin](https://arxiv.org/pdf/2410.11325)
+- [Evolutionary Contrastive Distillation for Language Model Alignment (https://arxiv.org/abs/2410.0](https://arxiv.org/pdf/2410.07513)
 - [2 Minute Papers](https://www.youtube.com/user/keeroyz)
 - [alphaXiv](https://www.alphaxiv.org)
 - [arXiv Paper Repository](https://arxiv.org)
@@ -3999,7 +3999,7 @@ CNN、GAN、RNN、GNN，以及让训练真正收敛的优化与调参经验。
 
 ## 把资料带走
 
-[`library/`](library/) 收录了许可允许转载的论文与报告。OpenAI 白皮书、DeepSeek 与 Qwen 报告、经典教材等大多不允许转载，用脚本从官方地址下载：
+[`library/`](library/) 与 [`books/`](books/) 直接收录了 **200+ 份** 教材、讲义、白皮书与核心论文 PDF（单文件均 ≤ 32 MB，点击书架封面或正文标题即可直接打开）。少数超过 32 MB 的超大卷教材和论文保留了官方 PDF 直链，也可用脚本按主题批量下载：
 
 ```bash
 git clone --depth 1 --filter=blob:none --sparse https://github.com/GISWLH/DataScience-master.git
